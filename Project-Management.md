@@ -15,7 +15,9 @@ names for all the components, component properties, css selector names, mixin na
 
 ### Times
 Sprint times are determined with poker cards for each component the total time for each component spread over days is the sprint time.
-If tests are falling behind a test and tidy up sprint will be inserted
+
+### Tidy-up
+If unit testing is falling behind or CSS is getting bloated a mini tidy up sprint will be inserted, this will often fall over a weekend and a good opportunity for new contributors to get involved.
 
 ### Issues
 Issues are first discussed and approved on github before development.
