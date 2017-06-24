@@ -1,4 +1,3 @@
-# Project Management
 A technical style will be applied with a “measure twice cut once” ethos
  
 ### Sprints
