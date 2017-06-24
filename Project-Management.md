@@ -26,11 +26,12 @@ The dev who completes the issue assigns the PR to another dev to install, check 
 Before merging all PR are built and deployed to staging, tested then merged.
  
 ### Testing
-All tests are divided into page, display and data tests
-Linting is tested with eslint to the google standard 
-Continuous integration is checked with [Travis CI](https://travis-ci.org/swarmcity/sc-boardwalk-production/branches) and must pass before merging any branch.
-All public and private data methods for data components need automated tests with 100% coverage.
-Data components are tested with native promises .
-All automated unit test are written in [Chai’s Assert](http://chaijs.com/api/assert/)
-Testing on mobile should be conducted on as many devices as possible check out [Broswe Stack](https://www.browserstack.com)
+All tests are divided into Page, Display & Data
+
+* Linting is tested with eslint to the google standard 
+* Continuous integration is checked with [Travis CI](https://travis-ci.org/swarmcity/sc-boardwalk-production/branches) and must pass before merging any branch.
+* All public and private data methods for data components need automated tests with 100% coverage.
+* Data components are tested with native promises .
+* All automated unit test are written in [Chai’s Assert](http://chaijs.com/api/assert/)
+* Testing on mobile should be conducted on as many devices as possible check out [Broswe Stack](https://www.browserstack.com)
 
