@@ -12,6 +12,9 @@
 * Unused properties 
 * Unused CSS selectors 
 * Dependencies with the ^ greater than version
+* Any more CSS classes than is absolutely needed
+* Imported fonts
+* Any more images than we need use sprites in SVG or WEBP
  
 ## Master branch and version releases do have
 * Component descriptions and examples
