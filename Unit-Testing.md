@@ -14,3 +14,7 @@ If you were to remove the element, would the app stop working? If so it needs a 
 
 ### Data components
 * Test everything in every way possible 
+
+### Useful reference 
+[Chai Assert](http://chaijs.com/api/assert/)
+[Sinon spies, stubs and mocks](http://sinonjs.org/)
