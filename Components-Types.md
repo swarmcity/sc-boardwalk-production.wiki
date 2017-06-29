@@ -1,15 +1,15 @@
 ## Component Types
 **1. Dapp**
-The dapp controls routing and global layout, there is only 1 dapp component that is loaded from index.html. 
+The dapp controls routing and global layout, there is only 1 dapp component.
 
 **2. Page**
-Page components have page specific styles and animations, they position and style all display components they import.
+Page component's position and style all display components they import. Pages also control all navigation.
 
 **3. Display**
-Display components do a specific task, they handle all events, react to properties passed to them and make calls to data components for specific tasks to be done. 
+Display components react to properties passed to them and make calls to singular or multiple data components.
 
 **3. Data**
-Data components provides public methods that can be called from any display component, these components are created around a group of similar tasks.
+Data components expose public methods to display components, they are created around a group of similar tasks.
 
 ### Dapp
 * All page components are lazy loaded, all routes are defined.
