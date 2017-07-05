@@ -48,11 +48,7 @@ A component for creating, restoring, encrypting wallets
 
     Returns false or the entire wallet object
 
-**walletRestore(json, password)**
-
-    Returns false or the entire wallet object
-
-**walletDelete(backupFile, password)**
+**walletRestore(backupJSON, password)**
 
     Returns false or the entire wallet object
 
@@ -60,7 +56,7 @@ A component for creating, restoring, encrypting wallets
 
     Returns false or the entire wallet object
 
-**walletUnlock(password, newPassword)**
+**walletUnlock(password)**
 
     Returns false or the privateKey
 
