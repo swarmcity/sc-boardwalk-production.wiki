@@ -130,6 +130,21 @@ A component to interact with public geth nodes
 
 **_txNonce(publicKey)**
 
+### Objects
+**providers**
+
+    [{
+        provider: 1,
+        name: 'etherscan',
+        apiCalls:[
+                  {
+                  name:'balance', 
+                  method: 'GET', 
+                  url: 'https://api.etherscan.io/api'
+                  params: 'module=account&action=balance'
+                  }
+                  ]
+    }]
 
 # IPFS
 A component to interact with public IPFS gateways
