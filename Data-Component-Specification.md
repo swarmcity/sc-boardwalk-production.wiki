@@ -111,10 +111,11 @@ A component to interact with public geth nodes
 ### Private Functions
 
 **_web3Connect**
- - connect to a random provider
+ - connect to the first provider from provider array
 
 **_web3TestConnect**
  - test providers health
+ - if health check fails connect to next in array
 
 **_gasPrice**
  - get the gas price
