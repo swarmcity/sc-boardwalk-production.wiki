@@ -1,4 +1,4 @@
-Data components always return a promise and are made up of public and private functions, the are only access from display components and are independent of any page.
+Data components always return a promise and are made up of public and private functions, the are only access from display components and are independent of any page. All data components have loading property that always returns a boolean.
 
 ## Local Account Storage
 A component to allow reading and writing of the account object, to and from local storage
@@ -64,6 +64,22 @@ A component for creating, restoring, encrypting wallets
 
     Returns false or the privateKey
 
+### Private Functions
+**_loadHelpers**
+ - load browserified/rollup ("aes-js": "^3.1.0", "owasp-password-strength-test": "^1.3.0")
+ - load browserified/rollup "ethereumjs-util": "^5.1.1"
+
+**_encrypt(data, password)**
+ - encrypt the data with the password
+
+**_decrypt(data, password)**
+ - decrypt the data with the password
+
+**_strengthTest(password, strength)**
+ - test the password matches the strength
+
+**_keyTest(data, password)**
+ - is the private key well formed
 
 
 ### Objects
@@ -95,13 +111,18 @@ A component to interact with public geth nodes
 ### Private Functions
 
 **_web3Connect**
-**_gasPrice**
-**_byteLimit**
-**_txBuild**
-**_txSign**
-**_txSend**
-**_txNonce**
 
+**_gasPrice**
+
+**_byteLimit**
+
+**_txBuild**
+
+**_txSign**
+
+**_txSend**
+
+**_txNonce**
 
 
 ## IPFS
