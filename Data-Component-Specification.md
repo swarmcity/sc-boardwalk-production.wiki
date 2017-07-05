@@ -8,7 +8,7 @@ A component to allow reading and writing of the account object, to and from loca
 
     Returns false or the entire account object
 
-**accountSave()**
+**accountSave(account)**
     
     Returns error or the entire account object
 
@@ -77,6 +77,31 @@ A component for creating, restoring, encrypting wallets
 
 ## Web3
 A component to interact with public geth nodes
+
+### Public Functions
+
+**web3EthBalance(publicKey)**
+
+    Returns false or the balance of the token
+
+**web3TokenBalance(publicKey, token)**
+
+    Returns false or the balance of the token
+
+**web3TokenTransfer(fromKey, toKey, privateKey, amount, token)**
+
+    Returns false or the balance of the token
+
+### Private Functions
+
+**_web3Connect**
+**_gasPrice**
+**_byteLimit**
+**_txBuild**
+**_txSign**
+**_txSend**
+**_txNonce**
+
 
 
 ## IPFS
