@@ -9,7 +9,7 @@ Page component's position and style all display components they import. Pages al
 Display components react to properties passed to them and make calls to singular or multiple data components.
 
 **3. Data**
-Data components expose public methods to display components, they are created around a group of similar tasks.
+Data components expose public methods to display components, they are created around a group of [similar tasks.](https://github.com/swarmcity/sc-boardwalk-production/wiki/Data-Component-Specification)
 
 ### Dapp
 * All page components are lazy loaded, all routes are defined.
