@@ -104,25 +104,30 @@ A component to interact with public geth nodes
 
     Returns false or the balance of the token
 
-**web3TokenTransfer(fromKey, toKey, privateKey, amount, token)**
+**web3TokenTransfer(fromPublicKey, toPublicKey, privateKey, amount, token)**
 
     Returns false or the balance of the token
 
 ### Private Functions
 
 **_web3Connect**
+ - connect to a random provider
+
+**_web3TestConnect**
+ - test providers health
 
 **_gasPrice**
+ - get the gas price
 
-**_byteLimit**
+**_byteLimit(string, maxBytes)**
 
-**_txBuild**
+**_txBuild(nonce, toPublicKey, gasPrice, amount)**
 
-**_txSign**
+**_txSign(rawTx, privateKey)**
 
-**_txSend**
+**_txSend(signedTx)**
 
-**_txNonce**
+**_txNonce(publicKey)**
 
 
 # IPFS
