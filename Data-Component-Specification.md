@@ -36,6 +36,10 @@ A component to allow reading and writing of the account object, to and from loca
 
     {
         language: 'en'
+        vault:{
+               publicKey: '0xd988fd8sdfg78sdgf876gdf876dfsgn',
+               vault: 'd8w3m47v60d3n47tivjuw74itofmwh249tmfnsyqu73950708lgjfdbxgtw6ekwow3o4i5hrh'
+              }
     }
 ***
 
