@@ -1,6 +1,6 @@
 Data components always return a promise and are made up of public and private functions, the are only access from display components and are independent of any page. All data components have loading property that always returns a boolean.
 
-## Local Account Storage
+# Local Account Storage
 A component to allow reading and writing of the account object, to and from local storage
 ### Public Functions
 
@@ -43,7 +43,7 @@ A component to allow reading and writing of the account object, to and from loca
     }
 ***
 
-## Wallet
+# Wallet
 A component for creating, restoring, encrypting wallets
 
 ### Public Functions
@@ -91,7 +91,7 @@ A component for creating, restoring, encrypting wallets
     }
 ***
 
-## Web3
+# Web3
 A component to interact with public geth nodes
 
 ### Public Functions
@@ -125,5 +125,5 @@ A component to interact with public geth nodes
 **_txNonce**
 
 
-## IPFS
+# IPFS
 A component to interact with public IPFS gateways
