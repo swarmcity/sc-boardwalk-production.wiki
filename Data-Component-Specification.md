@@ -42,12 +42,42 @@ A component to allow reading and writing of the account object, to and from loca
 ## Wallet
 A component for creating, restoring, encrypting wallets
 
+### Public Functions
 
+**walletCreate(password)**
+
+    Returns false or the entire wallet object
+
+**walletRestore(json, password)**
+
+    Returns false or the entire wallet object
+
+**walletDelete(backupFile, password)**
+
+    Returns false or the entire wallet object
+
+**walletChangePassword(password, newPassword)**
+
+    Returns false or the entire wallet object
+
+**walletUnlock(password, newPassword)**
+
+    Returns false or the privateKey
+
+
+
+### Objects
+**wallet**
+
+    {
+        publicKey: '0xd988fd8sdfg78sdgf876gdf876dfsgn',
+        vault: 'd8w3m47v60d3n47tivjuw74itofmwh249tmfnsyqu73950708lgjfdbxgtw6ekwow3o4i5hrh'
+    }
 ***
 
 ## Web3
-A component to interact with geth
+A component to interact with public geth nodes
 
 
 ## IPFS
-A component to interact with IPFS
+A component to interact with public IPFS gateways
