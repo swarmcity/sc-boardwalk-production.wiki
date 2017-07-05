@@ -1,7 +1,7 @@
 Data components always return a promise and are made up of public and private functions, the are only access from display components and are independent of any page.
 
-## Local Storage
-A component to allow reading and writing of javascript objects to the local storage
+## Local Account Storage
+A component to allow reading and writing of the account object, to and from local storage
 ### Public Functions
 
 **accountExists()**
