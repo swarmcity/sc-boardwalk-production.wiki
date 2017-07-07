@@ -35,6 +35,12 @@ A component to allow reading and writing of the account object, to and from loca
 **account**
 
     {
+        profileID: 's90s8d09fs8df90s8d90fsf89',
+        avatarIPFSHash: 's90s8d09fs8df90s8d90fsf89',
+        jobTitle: 'Javascriipt Monkey',
+        rep: [{hashtag:123, balance:123}...],
+        lastVisitedHashtag: hashtagId,
+        visitedHashtags: [hashtagId, hashtagId...],
         language: 'en'
         wallet:{
                publicKey: '0xd988fd8sdfg78sdgf876gdf876dfsgn',
@@ -148,3 +154,21 @@ A component to interact with public geth nodes
 
 # IPFS
 A component to interact with public IPFS gateways
+
+### Public Functions
+
+*postFile(base64)**
+
+    Returns Error or IPFS Hash
+
+*postObject(JSON)**
+
+    Returns Error or IPFS Hash
+
+*getFile(IPFSHash)**
+
+    Returns Error or Base64
+
+*getObject(IPFSHash)**
+
+    Returns Error or Object
