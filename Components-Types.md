@@ -3,7 +3,7 @@
 The dapp controls routing and global layout, there is only 1 dapp component.
 
 **2. Page**
-Page component's position and style all display components they import. Pages also control all navigation.
+Page components position and style all display components they import. Pages also control all navigation.
 
 **3. Display**
 Display components react to properties passed to them and make calls to singular or multiple data components.
