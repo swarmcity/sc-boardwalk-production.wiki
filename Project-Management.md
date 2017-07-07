@@ -36,4 +36,5 @@ All tests are divided into Page, Display & Data
 * Data components are tested with native promises 
 * All automated unit test are written in [Chai’s Assert](http://chaijs.com/api/assert/)
 * Testing on mobile should be conducted on as many devices as possible check out [Broswer Stack](https://www.browserstack.com)
+* Before releasing a new version on Swarm.city, it goes to a group of testusers. Anyone can sign up to become a tester in slackchannel [testersignup] (https://swarmcity.slack.com/messages/C3QHWAYKH/convo/G5N8W912L-1499423154.890432/)
 
