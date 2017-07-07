@@ -1,14 +1,14 @@
 A technical style will be applied with a “measure twice cut once” ethos
  
 ### Sprints
-All sprints are to complete a page component (Page components are detailed below)
-Each sprint is built on a branch from master which results in a minor tagged release.
+All sprints are to complete a story. Each story is limited to a single page/view.
 
-Each story is split into ..
+Each story is split into:
 1. Page component
 2. Display component/s
 3. Data component/s 
 
+Each sprint is built on a branch from master which results in a minor tagged release.
 
 ### Names
 names for all the components, component properties, css selector names, mixin names and function names and arguments names.
