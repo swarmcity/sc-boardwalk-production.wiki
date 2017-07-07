@@ -7,6 +7,7 @@ Each story is split into:
 1. Page component
 2. Display component/s
 3. Data component/s 
+
 [Components Types](https://github.com/swarmcity/sc-boardwalk-production/wiki/Components-Types)
 
 Each sprint is built on a branch from master which results in a minor tagged release.
