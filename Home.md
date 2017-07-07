@@ -1,5 +1,4 @@
-# Welcome to the Swarm City 
-### production wiki
+# Welcome to the Swarm City production wiki
 
 ***
 
