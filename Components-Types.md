@@ -30,8 +30,7 @@ Data components expose public methods to display components, they are created ar
 ### Display
 * Display components do a specific task, they handle all events, react to properties passed to them and make calls to data components for specific tasks to be done
 * Display components do not change the route, instead they pass route changes to the page
-* CSS values are not set but mixins expose CSS selectors for styling from the page components. As an example a display component may have a paper-input with a class of .password, in the css we would only have a mixin like “font-size: --login-font-size” we would not have “font-size: 13px” if we need to apply large amounts of css to a single selector we can use the @apply(--login-styles)
-* Div’s can be added around installed components but again mixins are applied not css
+* CSS values can be set but they must be component specific not site specific, mixins expose CSS selectors for styling from the page components. 
 * Display components are named display-name.htm and and are located in /display
 * Display and data components mimic the Polymer 1.0 behavior pattern
 * CSS selectors are always styles not ID’d and have a 2 word name with a dash, such as class=”save-button”
