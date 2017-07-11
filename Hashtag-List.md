@@ -19,4 +19,4 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 * 46px from left
 * The hashtag has a Weight Bold, Size 30px rgba(52,53,52,100)
 * The deals done has Weight of Light, Size 10px
-* Routing: If the user has not previously granted access to the user's location then clicking a hashtag will the the user to accept location
+* Routing: If the user has not previously granted access to the user's location then clicking a hashtag will the the user to [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location)
