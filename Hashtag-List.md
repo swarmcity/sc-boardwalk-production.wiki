@@ -9,8 +9,9 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
      * SWT balance, Weight: Bold, Size 24px Color: rgba(239,217,111,100) padding left 21px
 
 ### Back Icon
-37px down from My User Info
-46px from left, 34px x 20px height rgba(153,153,153,100)
+* Position: 37px down from My User Info
+* 46px from left, 34px x 20px height rgba(153,153,153,100)
+* Routes to '/'
 
 ### Filter List
 
