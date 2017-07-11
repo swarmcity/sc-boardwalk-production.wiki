@@ -10,5 +10,5 @@
 
 # Site
 * [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
-* [Change Language]
+* [Change Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Change-Language)
 * [Hashtag List]
