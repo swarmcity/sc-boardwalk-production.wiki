@@ -9,4 +9,4 @@
 * [Routing Table](https://github.com/swarmcity/sc-boardwalk-production/wiki/Routing-Table)
 
 # Site
-* Home
+* [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
