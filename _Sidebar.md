@@ -12,4 +12,5 @@
 * [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 * [Change Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Change-Language)
 * [Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)
+* [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 * [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
