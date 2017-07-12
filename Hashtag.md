@@ -16,4 +16,4 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 
 * `<display-deal>`
 
-### Plus Button
+* Paper Fab
