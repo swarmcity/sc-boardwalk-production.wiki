@@ -1,14 +1,17 @@
-The page is split into 2 section top and Bottom. A + Fab is floating bottom right
+* Route: /hashtag/<selected>
+* File Name: page-hashtag.html
+
+The page is split into 2 section top and Bottom. And a paper Fab is floating bottom right
 
 ### Top
 
-* My Account
+* <display-my-info>
 * Back
 * About Hashtag
 * Filter List
 
 ### Bottom
 
-* List of requests
+* `<display-deal>`
 
 ### Plus Button
