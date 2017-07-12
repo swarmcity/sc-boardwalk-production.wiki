@@ -7,7 +7,7 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 
 ### Top
 
-* <display-my-info>
+* `<display-my-info>`
 * Back
 * About Hashtag
 * Filter List
