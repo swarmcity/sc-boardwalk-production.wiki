@@ -1,6 +1,6 @@
 The Page allows the user to change language, thepage is made up from a title and and multiple rectangular buttons stacked one on top of another
 
-![](http://i.imgur.com/i6trI3F.png)
+![](http://i.imgur.com/OUZWvOc.png)
 
 ### X Esc
 * Color: D8D8D8, Positioned 29px from the top and right
