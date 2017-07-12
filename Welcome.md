@@ -14,6 +14,7 @@ The top section has a yellow background, The middle section has a white backgrou
      * Routing: [Change Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Change-Language)
      * Animation: Loading animation
 * Logo is centered
+     * Logo is loaded from sprites.png
 * 3 Lines of text in 1 div is centered
      * Text: 'welcome to' 
      * Text: 'swarm.city' 
