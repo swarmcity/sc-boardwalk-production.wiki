@@ -13,7 +13,6 @@ The top section has a yellow background, The middle section has a white backgrou
 * Top right corner fixed with 2 letter ISO language display
      * Component:  `<display-language display="selected">`
      * Routing: [Change Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Change-Language)
-     * Animation: Loading animation
 * Logo is centered
      * Logo is loaded from /images/swarm-city-sprite.png
 * 3 Lines of text in 1 div is centered
@@ -24,6 +23,7 @@ The top section has a yellow background, The middle section has a white backgrou
 * Rectangle Button
      * Text: 'enter here'
      * Routing: [Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)
+     * Animation: Loading animation
 
 ### Middle
 
