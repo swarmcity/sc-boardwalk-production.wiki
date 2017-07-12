@@ -3,6 +3,8 @@
 
 The page is split into 2 section top and Bottom. And a paper Fab is floating bottom right
 
+![](http://i.imgur.com/umHLolk.png)
+
 ### Top
 
 * <display-my-info>
