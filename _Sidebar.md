@@ -16,7 +16,7 @@
 * [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 * [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location)
 * [`<display-my-info>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
-* [`<display-language>`](https:)
+* [`<display-language>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Language)
 * [`<display-hashtag-list>`](https:)
 * [`<display-deal>`](https:)
 * [`<display-location>`](https:)
