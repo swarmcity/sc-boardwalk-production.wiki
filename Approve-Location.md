@@ -1,13 +1,14 @@
 A blue rgba(49,178,252,1) screen that requests access to the users location
 
-### Title
-* Text 'Can we ask for your location'
-* Weight: Bold, Color: White, 35px
+![](http://i.imgur.com/awmff1U.png)
+[Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909874/preview)
 
-### Sub Title
-* Text 'When accepting your browser will ask you to enable location-services'
-* Weight: 300, Color: White, Size 12px, 
+* Title
+     * Text 'Can we ask for your location'
 
-### Circular Buttons
-* X, 16x16px
-* Tick, 76x76px, White Circle with blue tick rgba(49,178,252,1)
+* Sub Title
+     * Text 'When accepting your browser will ask you to enable location-services'
+
+* Circular Buttons
+     * Routing: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+     * Tick, Action: request location access
