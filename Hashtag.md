@@ -14,6 +14,6 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 
 ### Bottom
 
-* `<display-deal>`
+* `<display-deal-list>`
 
 * Paper Fab
