@@ -1,3 +1,7 @@
+* Route: /hashtag-list
+* File Name: page-hashtag-list.html
+
+
 The hashtag list presents a list of hashtags and for each hashtag the number of deals done is shown.
 
 ![](http://i.imgur.com/bA2KerQ.png)
