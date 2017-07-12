@@ -10,5 +10,4 @@ The Page allows the user to change language, thepage is made up from a title and
      * Text: 'Choose a language'
 
 * Buttons are centered
-     * Text: Language
-     * Routing: [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
+     * <display-internationalization display="buttons">
