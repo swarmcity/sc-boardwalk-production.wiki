@@ -11,7 +11,7 @@
 # Site
 ### Entry
 * [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
-* [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Change-Language)
+* [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language)
 * [Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)
 * [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 * [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location)
