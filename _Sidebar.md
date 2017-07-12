@@ -9,9 +9,29 @@
 * [Routing Table](https://github.com/swarmcity/sc-boardwalk-production/wiki/Routing-Table)
 
 # Site
+### Entry
 * [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 * [Change Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Change-Language)
 * [Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)
 * [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 * [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
 * [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location)
+
+### New Account
+* [New Here](https:/)
+* [Create Account](https:/)
+* [Restore Account](https:/)
+* [Choose Username](https:/)
+* [Password Warning](https:/)
+* [Enter Password](https:/)
+* [Account Complete](https:/)
+* [Backup account](https:/)
+* [My Keys](https:/)
+* [Backup Complete](https:/)
+
+### Convert ARC
+* [Convert ARC](https:/)
+* [ARC Balance](https:/)
+* [Confirm Conversion ](https:/)
+* [Process Conversion ](https:/)
+* [Conversion Complete](https:/)
