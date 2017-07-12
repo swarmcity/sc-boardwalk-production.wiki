@@ -4,11 +4,11 @@ If the user selects a language save the selection to local storage.
 
 Change the display based on the display property set.
 
-`<display-language display="selected" language="{{language}}">`
+`<display-language selected language="{{language}}">`
 
 ![](http://i.imgur.com/NDKhxaV.png)
 
-`<display-language display="buttons" language="{{language}}">`
+`<display-language buttons language="{{language}}">`
 
 ![](http://i.imgur.com/xtnm20s.png)
 
