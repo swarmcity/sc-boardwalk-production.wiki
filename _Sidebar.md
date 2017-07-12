@@ -18,7 +18,7 @@
 * [`<display-my-info>`](https:)
 * [`<display-language>`](https:)
 * [`<display-hashtag-list>`](https:)
-
+* [`<display-deal>`](https:)
 
 
 ### New Account
