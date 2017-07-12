@@ -10,4 +10,4 @@ The Page allows the user to change language, thepage is made up from a title and
      * Text: 'Choose a language'
 
 * Buttons are centered
-     * <display-internationalization display="buttons">
+     * `<display-internationalization display="buttons">`
