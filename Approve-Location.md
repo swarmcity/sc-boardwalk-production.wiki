@@ -4,10 +4,10 @@ A blue rgba(49,178,252,1) screen that requests access to the users location
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909874/preview)
 
 * Title
-     * Text 'Can we ask for your location'
+     * Text: 'Can we ask for your location'
 
 * Sub Title
-     * Text 'When accepting your browser will ask you to enable location-services'
+     * Text: 'When accepting your browser will ask you to enable location-services'
 
 * Circular Buttons
      * Routing: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
