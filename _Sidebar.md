@@ -14,7 +14,6 @@
 * [Change Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Change-Language)
 * [Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)
 * [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
-* [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
 * [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location)
 
 ### New Account
@@ -32,6 +31,18 @@
 ### Convert ARC
 * [Convert ARC](https:/)
 * [ARC Balance](https:/)
-* [Confirm Conversion ](https:/)
-* [Process Conversion ](https:/)
+* [Confirm Conversion](https:/)
+* [Process Conversion](https:/)
 * [Conversion Complete](https:/)
+
+### Deals
+* [New Deal](https:/)
+* [Unlock Account](https:/)
+* [Process New Deal](https:/)
+* [My Deal](https:/)
+* [Select Provider](https:/)
+* [Cancel Deal](https:/)
+
+### Profiles
+* [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
+* [User Profile]()
