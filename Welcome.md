@@ -10,7 +10,7 @@ The page is split into 3 sections, top, middle and bottom.
 The top section has a yellow background, The middle section has a white background and the bottom has a grey background
 
 ### Top
-* Top right corner fixed with 2 letter ISO language display `<display-internationalization display="selected">`
+* Top right corner fixed with 2 letter ISO language display `<display-language display="selected">`
      * Routing: [Change Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Change-Language)
 * Logo is centered
 * 3 Lines of text in 1 div is centered
