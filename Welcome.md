@@ -12,6 +12,7 @@ The top section has a yellow background, The middle section has a white backgrou
 ### Top
 * Top right corner fixed with 2 letter ISO language display `<display-language display="selected">`
      * Routing: [Change Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Change-Language)
+     * Animation: Loading animation
 * Logo is centered
 * 3 Lines of text in 1 div is centered
      * Text: 'welcome to' 
