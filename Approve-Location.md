@@ -1,9 +1,9 @@
-A blue rgba(49,178,252,1) screen that requests access to the users location
+A blue screen that requests access to the users location
 
 ![](http://i.imgur.com/awmff1U.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909874/preview)
 
-* Title
+* Title centered in white
      * Text: 'Can we ask for your location'
 
 * Sub Title
