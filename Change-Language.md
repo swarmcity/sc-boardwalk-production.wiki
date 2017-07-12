@@ -4,6 +4,7 @@ The Page allows the user to change language, thepage is made up from a title and
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241435502/preview)
 
 * X Esc
+     * Routing:[Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 
 * Title is centered 
      * Text: 'Choose a language'
