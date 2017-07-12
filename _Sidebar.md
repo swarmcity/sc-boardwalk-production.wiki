@@ -17,6 +17,7 @@
 * [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location)
 * [`<display-my-info>`](https:)
 * [`<display-language>`](https:)
+* [`<display-hashtag-list>`](https:)
 
 
 
