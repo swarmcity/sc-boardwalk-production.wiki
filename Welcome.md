@@ -1,7 +1,7 @@
 ### Route: /
 ### File Name: page-welcome.htm
 
-![](http://i.imgur.com/QWdrH4gl.png)
+![](http://imgur.com/5f9fb691-de5a-4726-83d2-440e8b4a4914)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241217160/preview)
 
 # Page
