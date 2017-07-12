@@ -17,9 +17,9 @@
 * [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location)
 * [`<display-my-info>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
 * [`<display-language>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Language)
-* [`<display-hashtag-list>`](https:)
-* [`<display-deal>`](https:)
-* [`<display-location>`](https:)
+* [`<display-hashtag-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
+* [`<display-deal>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-deal)
+* [`<display-location>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-location)
 
 
 ### New Account
