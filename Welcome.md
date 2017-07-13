@@ -49,3 +49,5 @@ Please add the correct href links...
      * [Github](https://github.com/swarmcity)
      * [Twitter](https://twitter.com/swarmcitydapp)
      * [Youtube](https://www.youtube.com/channel/UCsHBWn_ytZ3xdMbTyYe5Ifg)
+     * [Reddit](https://www.reddit.com/r/SwarmCity/)
+
