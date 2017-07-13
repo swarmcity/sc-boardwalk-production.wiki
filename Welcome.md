@@ -43,7 +43,7 @@ Please add the correct href links...
 * Grey List. 
      * Find Swarm City on. (Heading)
      * [Facebook](https://www.facebook.com/groups/SwarmCity/)
-     * Discord
+     * [Discord](https://discord.gg/6CsYT64)
      * [Slack](https://swarm-slack-invite.herokuapp.com/)
      * [Medium](https://medium.com/swarm-city-times)
      * [Github](https://github.com/swarmcity)
