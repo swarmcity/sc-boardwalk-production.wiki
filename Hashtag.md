@@ -3,7 +3,7 @@
 
 The page is split into 2 section top and Bottom. And a paper Fab is floating bottom right
 
-![](http://i.imgur.com/YmqSQkV.jpg)
+![](http://i.imgur.com/1vJ9KcF.jpg)
 
 ### Top
 
