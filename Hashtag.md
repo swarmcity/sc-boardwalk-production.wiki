@@ -17,3 +17,4 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 * `<display-deal-list>`
 
 * Paper Fab
+The paper fab will link to two different location depending if the user has an account.
