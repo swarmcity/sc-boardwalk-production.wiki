@@ -7,10 +7,12 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 
 ### Top
 
-* `<display-my-info>`
+* if logged in show `<display-my-info>`
+     * make a call to `<data-local-storage id="storage">`
+     * this.$.storage.accountExists() returns tru or false if the account exists
 * Back
-* About Hashtag
-* Filter List
+* About Hashtag <=== How does this work?
+* Filter List <=== How does this work?
 
 ### Bottom
 
