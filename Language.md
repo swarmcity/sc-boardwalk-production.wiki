@@ -3,7 +3,7 @@
 
 The Page allows the user to change language, thepage is made up from a title and and multiple rectangular buttons stacked one on top of another
 
-![](http://i.imgur.com/OUZWvOc.png)
+![](http://i.imgur.com/ADUT0jQ.jpg)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241435502/preview)
 
 * X Esc
