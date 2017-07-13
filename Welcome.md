@@ -32,6 +32,8 @@ The top section has a yellow background, The middle section has a white backgrou
 ### Bottom
 Two sets of links are presented both aligned left
 
+Please add the correct href links...
+
 * Blue List.
      * This is Swarm City
      * Support
