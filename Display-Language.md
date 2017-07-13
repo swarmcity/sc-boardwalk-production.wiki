@@ -1,15 +1,21 @@
-First check local storage for a selected language, if none is found then detect browsers language and set this.language.
+First check local storage for a selected language, if none is found then detect browsers language, if we have a translation that matches the found language display it otherwise select english.
 
 If the user selects a language save the selection to local storage.
 
-Change the display based on the display property set.
+Change the display based on the display property found in redux
 
 `<display-language selected language="{{language}}">`
 
 ![](http://i.imgur.com/NDKhxaV.png)
 
-`<display-language buttons language="{{language}}">`
+`<display-language buttons>`
 
 ![](http://i.imgur.com/xtnm20s.png)
 
+Make a call to `<data-language>`
+this.$.translationExists(language) returns true or false
+this.$.allLanguages() returns an array of languages we have
+
+
 `<display-language language="{{language}}">`
+displays no HTML
