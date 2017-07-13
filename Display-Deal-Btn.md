@@ -1,4 +1,6 @@
-`<display-deal-btn>`
-Makes a call to <data-local-storage> to determine if there is an account on this machine.
+`<display-deal-btn>` shows a deal and determines the routing whenclicked 
 
-If there is an account Route to X else Route to Y
+* Makes a call to <data-local-storage id="storage"> to determine if there is an account on this machine.
+     * this.$.storage.accountExists() returns true or false 
+
+* If there is an account Route to X else Route to Y
