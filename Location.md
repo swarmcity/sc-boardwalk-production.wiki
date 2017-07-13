@@ -11,4 +11,4 @@ A blue screen that requests access to the users location
 
 * Circular Buttons
      * Routing: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
-     * Tick, Action: show `<display-location>`
+     * Tick, Action: show `<display-location askNow>`
