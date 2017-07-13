@@ -1,7 +1,7 @@
 * Route: /
 * File Name: page-welcome.html
 
-![](http://i.imgur.com/J7j4xw7.png)
+![](http://i.imgur.com/4Cvodhd.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241217160/preview)
 
 # Page
