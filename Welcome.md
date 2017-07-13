@@ -36,16 +36,16 @@ Please add the correct href links...
 
 * Blue List.
      * [This is Swarm City](https://thisis.swarm.city)
-     * Support
-     * FAQ
-     * Advisors
+     * [Support](https://swarmcitizens.org)
+     * [FAQ](https://swarmcitizens.org/app.php/help/faq?sid=f4439589cebbcbfea36e2508ec12f155)
+     * [Advisors](https://advisors.swarm.city)
 
 * Grey List. 
      * Find Swarm City on. (Heading)
-     * Facebook
-     * Discord
-     * Slack
-     * Medium
-     * Github
-     * Twitter
-     * Youtube
+     * [Facebook] (https://www.facebook.com/groups/SwarmCity/)
+     * [Discord]
+     * [Slack] (https://swarm-slack-invite.herokuapp.com/)
+     * [Medium] (https://medium.com/swarm-city-times)
+     * [Github] (https://github.com/swarmcity)
+     * [Twitter] (https://twitter.com/swarmcitydapp)
+     * [Youtube] (https://www.youtube.com/channel/UCsHBWn_ytZ3xdMbTyYe5Ifg)
