@@ -35,7 +35,7 @@ Two sets of links are presented both aligned left
 Please add the correct href links...
 
 * Blue List.
-     * This is Swarm City
+     * [This is Swarm City](https://thisis.swarm.city)
      * Support
      * FAQ
      * Advisors
