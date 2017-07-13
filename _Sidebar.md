@@ -20,7 +20,7 @@
 * [`<display-hashtag-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
 * [`<display-deal-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-deal-list)
 * [`<display-location>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-location)
-* [`<display-new-deal>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-new-deal)
+* [`<display-deal-btn>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-deal-btn)
 
 
 ### New Account
