@@ -12,9 +12,9 @@ Change the display based on the display property found in redux
 
 ![](http://i.imgur.com/xtnm20s.png)
 
-Make a call to `<data-language>`
-this.$.translationExists(language) returns true or false
-this.$.allLanguages() returns an array of languages we have
+* Make a call to `<data-language>`
+     * this.$.translationExists(language) returns true or false
+     * this.$.allLanguages() returns an array of languages we have
 
 
 `<display-language language="{{language}}">`
