@@ -66,7 +66,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
               value: 5
            },
         ],
-
+```
 
 ### Smart Contract
 
