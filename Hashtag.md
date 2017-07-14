@@ -20,7 +20,7 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 
 ### Bottom
 
-* `<display-deal-list>`
+* `<display-deal-list distance="{{distance}}">`
 
 * Paper Fab
 The paper fab will link to two different location depending if the user has an account.
