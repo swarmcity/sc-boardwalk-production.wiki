@@ -21,6 +21,9 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
      * First filter hashtags by distance.
      * Then order the remaining hashtags by the number of deals within each hashtag.
 
+![](http://i4ultimate.com/alertemails/warning-icon-orange.png)
+* If we dont have the users location should we hide the filter list?
+
 * **Hashtag List**
      * `<display-hashtag-list distance="{{distance}}" allowed="{{allowed}}">`
 
