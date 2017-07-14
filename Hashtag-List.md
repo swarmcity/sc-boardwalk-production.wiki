@@ -7,7 +7,8 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 ![](http://i.imgur.com/shLzFgX.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909869/preview)
 
-* **My User Info **
+
+* **My User Info**
      * `<display-my-info>`
      * Shown when the user has an account in local storage 
      * The component consists of a circular image, the user's name and the SWT balance. 
