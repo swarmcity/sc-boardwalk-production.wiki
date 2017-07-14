@@ -1,5 +1,9 @@
 This component does not display any HTML
 
+Currently the location is asked when:
+- The hashtag list is filtered by geofencing
+- The hashtag view is shown
+
 `<display-location allowed="{{allowed}}">`
 
 * Allowed returns true or false to signal if the user has approved geolocation 
