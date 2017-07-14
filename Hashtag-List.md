@@ -16,11 +16,11 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
      * Routing:  [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 
 * Filter List
-     * `<display-distance-slider distance="{{distance}}">`
-     * Clicking here will open a slider that allows the user to select a distance, from 5km to Worldwide. As the user changes the slider, the list of hashtags will change instantly.
+     * Clicking the text link "Filter List" will show and hide `<display-distance-slider distance="{{distance}}">`
+   
 
 * Hashtag List
-     * Clicking the text link "Filter List" will show and hide `<display-hashtag-list distance="{{distance}}">`
+     * `<display-hashtag-list distance="{{distance}}">`
 
 * `<display-location allowed="{{allowed}}">` in the page determines the routing
      * Routing: If the user has not previously granted access to the user's location then clicking a hashtag will ask the the user to [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location) 
