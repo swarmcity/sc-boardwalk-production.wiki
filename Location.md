@@ -1,5 +1,8 @@
 A blue screen that requests access to the users location
 
+* Route: /location/`<return route>`
+* File Name: page-location.html
+
 ![](http://i.imgur.com/awmff1U.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909874/preview)
 
