@@ -7,6 +7,7 @@
 * [Coding Styles & Standards](https://github.com/swarmcity/sc-boardwalk-production/wiki/Coding-Styles-&-Standards)
 * [Review and Kick Off Meeting Agenda](https://github.com/swarmcity/sc-boardwalk-production/wiki/Review-&-Kick-Off-Meetings)
 * [Routing Table](https://github.com/swarmcity/sc-boardwalk-production/wiki/Routing-Table)
+* [Smart Contracts](https://github.com/swarmcity/sc-boardwalk-production/wiki/Smart-Contracts)
 
 # Site
 ### [Entry](https://github.com/swarmcity/sc-boardwalk-production/wiki/Entry)
