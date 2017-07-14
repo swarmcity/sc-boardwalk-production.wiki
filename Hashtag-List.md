@@ -18,6 +18,9 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 
 * **Filter List**
      * Clicking the text link "Filter List" will show and hide `<display-distance-slider distance="{{distance}}">`
+     * filter by distance of the deals in a hashtag
+     * when more hashtags have deals in same location range, they get sorted by number of deals in hashtag
+
    
 
 * **Hashtag List**
