@@ -19,7 +19,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 * **Filter List**
      * Clicking the text link "Filter List" will show and hide `<display-distance-slider distance="{{distance}}">`
      * First filter hashtags by distance.
-     * Then order the remaining hashtags by the number of deals within each hashtag to the user
+     * Then order the remaining hashtags by the number of deals within each hashtag.
 
 _The filter feature will be useful when we have allot of hashtags and users but it's also allot of data to download at once._
 
