@@ -67,6 +67,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
            },
         ],
 ```
+_time, username, reputation, avatar, description and value, are not required and we could make a second http request for this data on hashtag. But if we are getting a big chunk of data should we get all we need in one shot??_
 
 ### Smart Contract
 
