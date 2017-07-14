@@ -15,7 +15,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 * Back Icon
      * Routing:  [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 
-* Filter List
+* Filter List <== How does this work?
 
 * Hashtag List
      * `<display-hashtag-list>`
