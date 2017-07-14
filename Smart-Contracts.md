@@ -13,3 +13,23 @@ SWTConverter: [0x69e5DA6904f73dfa845648e1991Ad1DcC780F874](https://etherscan.io/
 TokenController: [0x69e5DA6904f73dfa845648e1991Ad1DcC780F874](https://etherscan.io/address/0x69e5DA6904f73dfa845648e1991Ad1DcC780F874)
 
 ARCToken: [0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5](https://etherscan.io/address/0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5)
+
+
+
+### Ropsten
+SWTToken: [0xFFC130d14a57C13E7185cda0DEEA312551882524](https://ropsten.etherscan.io/address/0xFFC130d14a57C13E7185cda0DEEA312551882524)
+
+Pioneer Hashtag: [0x972A3EF611DAbeA794ea66a418feb4b64a12aB28](https://ropsten.etherscan.io/address/0x972A3EF611DAbeA794ea66a418feb4b64a12aB28)
+
+PioneerDealFactory: [0x2570975FeD90bC0b098c1A29a8880c13EAf22875](https://ropsten.etherscan.io/address/0x2570975FeD90bC0b098c1A29a8880c13EAf22875)
+
+PioneerRep: [0x74Cf408374b6ACDEdfF44EdDAa701b9b368D920c](https://ropsten.etherscan.io/address/0x74Cf408374b6ACDEdfF44EdDAa701b9b368D920c)
+
+SWTConverter: [0x439a43Ce067E86CDDA5385A13a69577BB35b6C47](https://ropsten.etherscan.io/address/0x439a43Ce067E86CDDA5385A13a69577BB35b6C47)
+
+TokenController: [0x69e5DA6904f73dfa845648e1991Ad1DcC780F874](https://ropsten.etherscan.io/address/0x69e5DA6904f73dfa845648e1991Ad1DcC780F874)
+
+ARCToken: [0x98A86937EC8f07F23f01526eCCe969b538553444](https://ropsten.etherscan.io/address/0x98A86937EC8f07F23f01526eCCe969b538553444)
+
+
+
