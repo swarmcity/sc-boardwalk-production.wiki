@@ -32,7 +32,7 @@ In it is a description and an array of contact points (twitter, facebook, slack,
 * Paper Fab
 The paper fab will link to two different location depending if the user has an account.
 
-* Hashtag Data
+### Hashtag Data
 
 ```
         name: 'Pioneer'
