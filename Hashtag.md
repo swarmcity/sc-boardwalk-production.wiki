@@ -11,8 +11,11 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 
 * `<display-my-info>`
 * Back
-* About Hashtag <=== How does this work?
-* Filter List <=== How does this work?
+* About Hashtag
+The hashtag has an ipfs object containing the metadata. In it is a description and an array of contact points (twitter, facebook, slack, email...)
+
+* Filter List
+The filter enables the user to set a geographical range to filter items "near me" or "worldwide"  
 
 ### Bottom
 
