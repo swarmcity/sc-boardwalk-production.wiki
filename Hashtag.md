@@ -18,11 +18,8 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 
 In it is a description and an array of contact points (twitter, facebook, slack, email...)
 
-
-* Filter List
-     * The filter enables the user to set a geographical range to filter items "near me" or "worldwide"  
-     * `<display-distance-slider distance="{{distance}}">`
-     * Clicking here will open a slider that allows the user to select a distance, from 5km to Worldwide. As the user changes the slider, the list of hashtags will change instantly.
+* **Filter List**
+     * Clicking the text link "Filter List" will show and hide `<display-distance-slider distance="{{distance}}">`
 
 
 ### Bottom
