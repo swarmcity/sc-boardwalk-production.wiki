@@ -36,11 +36,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
         hashtagID: '8317d4c60a2fc3f1d586d2ca9d66b52f80a013c9'
         location: '9q8yfr43d4'
         deals: 230,
-        description: 'pioneer is the first amazing hashtag',
-        contact:[
-           {name: 'twitter', link: 'http://www.twitter.com/@pioneer'},
-           {name: 'facebook', link: 'http://www.facebook.com/pioneer'},
-        ]
+        description: 'pioneer is the first amazing hashtag'
 ```
 
 
