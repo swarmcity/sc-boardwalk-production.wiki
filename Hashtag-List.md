@@ -20,7 +20,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
    
 
 * **Hashtag List**
-     * `<display-hashtag-list distance="{{distance}}">`
+     * `<display-hashtag-list distance="{{distance}}" allowed="{{allowed}}">`
 
 * **Routing** `<display-location allowed="{{allowed}}">` in the page determines the routing
      * Routing: If the user has not previously granted access to the user's location then clicking a hashtag will ask the the user to [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location) 
