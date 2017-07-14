@@ -9,14 +9,10 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 
 ### Top
 
-* `<display-my-info>`
-* Back
-* About Hashtag
-     * `<display-hashtag-about>`
-     * The hashtag has an ipfs JSON object with a description and and a contact array, the array consists of objects with name and link data.
-
-
-In it is a description and an array of contact points (twitter, facebook, slack, email...)
+* **`<display-my-info>`**
+* **Back**
+* **About Hashtag**
+     * Clicking the about hashtag will show and hide `<display-hashtag-about>`
 
 * **Filter List**
      * Clicking the text link "Filter List" will show and hide `<display-distance-slider distance="{{distance}}">`
