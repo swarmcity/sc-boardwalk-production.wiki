@@ -12,7 +12,19 @@ The page is split into 2 section top and Bottom. And a paper Fab is floating bot
 * `<display-my-info>`
 * Back
 * About Hashtag
-The hashtag has an ipfs object containing the metadata. In it is a description and an array of contact points (twitter, facebook, slack, email...)
+     * `<display-hashtag-about>`
+     * The hashtag has an ipfs JSON object with a description and and a contact array, the array consists of objects with name and link data.
+     * `{
+        description: 'pioneer is the first amazing hashtag',
+        contact:[
+           {name: 'twitter', link: 'http://www.twitter.com/@pioneer'},
+           {name: 'facebook', link: 'http://www.facebook.com/pioneer'},
+        ]
+        }`
+
+
+
+In it is a description and an array of contact points (twitter, facebook, slack, email...)
 
 
 * Filter List
