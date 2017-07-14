@@ -25,3 +25,18 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
      * `<display-location allowed="{{allowed}}">` in the page determinesthe routing
      * Routing: If the user has not previously granted access to the user's location then clicking a hashtag will ask the the user to [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location) 
      * Routing: if the user has previosly agreed, clicking the hashtag takes the user to [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+
+
+### Hashtag Data
+
+```
+        name: 'Pioneer'
+        id: '8317d4c60a2fc3f1d586d2ca9d66b52f80a013c9'
+        location: '9q8yfr43d4'
+        deals: 230,
+        description: 'pioneer is the first amazing hashtag',
+        contact:[
+           {name: 'twitter', link: 'http://www.twitter.com/@pioneer'},
+           {name: 'facebook', link: 'http://www.facebook.com/pioneer'},
+        ],
+
