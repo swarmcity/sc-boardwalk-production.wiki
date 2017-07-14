@@ -20,6 +20,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
      * Clicking the text link "Filter List" will show and hide `<display-distance-slider distance="{{distance}}">`
      * filter by distance of the deals within each hashtag to the user
      * when more hashtags have deals in same location range, they get sorted by number of deals in hashtag
+     * The filter feature will be useful when we have allot of hashtags and users but it's also allot of data to download at once. 
 
    
 
@@ -66,3 +67,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
            },
         ],
 
+
+### Smart Contract
+
+Every time a new deal is done, some process generates and publishes this data file for the hashtag, sort of like a cache. It seems we need to create a trusted authority layer, to prevent non-authorities from polluting the cache
