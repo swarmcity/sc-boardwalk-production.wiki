@@ -7,22 +7,22 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 ![](http://i.imgur.com/shLzFgX.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909869/preview)
 
-*  My User Info 
+*  **My User Info **
      * `<display-my-info>`
      * Shown when the user has an account in local storage 
      * The component consists of a circular image, the user's name and the SWT balance. 
 
-* Back Icon
+* **Back Icon**
      * Routing:  [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 
-* Filter List
+* **Filter List**
      * Clicking the text link "Filter List" will show and hide `<display-distance-slider distance="{{distance}}">`
    
 
-* Hashtag List
+* **Hashtag List**
      * `<display-hashtag-list distance="{{distance}}">`
 
-* `<display-location allowed="{{allowed}}">` in the page determines the routing
+* **Routing** `<display-location allowed="{{allowed}}">` in the page determines the routing
      * Routing: If the user has not previously granted access to the user's location then clicking a hashtag will ask the the user to [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location) 
      * Routing: if the user has previosly agreed, clicking the hashtag takes the user to [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 
