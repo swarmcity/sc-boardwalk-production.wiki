@@ -14,4 +14,5 @@ A blue screen that requests access to the users location
 
 * Circular Buttons
      * Routing: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
-     * Tick, Action: show `<display-location askNow>`
+     * Tick, Action: `<data-utility id="loc">` and call `this.$.loc.getLocation()` then save to `data-local-stroage`
+
