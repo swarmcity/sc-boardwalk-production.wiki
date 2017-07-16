@@ -25,10 +25,6 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 * **Hashtag List**
      * `<display-hashtag-list distance="{{distance}}" allowed="{{allowed}}">`
 
-* **Routing** When the user click on a hashtag we need to know if they need to allow us access to geo location or not to do this we will use `<display-location allowed="{{allowed}}">` in the page determines the routing
-     * Routing: If the user has not previously granted access to the user's location then clicking a hashtag will ask the the user to [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location) 
-     * Routing: if the user has previosly agreed, clicking the hashtag takes the user to [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
-
 
 ### Hashtag Data
 
