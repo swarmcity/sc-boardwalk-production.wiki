@@ -22,7 +22,6 @@
 * [`<display-hashtag-about>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-About)
 * [`<display-hashtag-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
 * [`<display-deal-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-deal-list)
-* [`<display-location>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-location)
 * [`<display-deal-btn>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Deal-Btn)
 
 
