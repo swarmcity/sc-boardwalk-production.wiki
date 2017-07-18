@@ -26,11 +26,13 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 ### Hashtag Data
 
 ```
+{
         name: 'Pioneer'
         hashtagID: '8317d4c60a2fc3f1d586d2ca9d66b52f80a013c9'
         location: '9q8yfr43d4'
         deals: 230,
         description: 'pioneer is the first amazing hashtag'
+},
 ```
 
 
