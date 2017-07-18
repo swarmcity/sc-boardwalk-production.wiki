@@ -15,5 +15,4 @@
      * Route: back to previous page
 
 * Agree Button
-     * Route: [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here) <===== Is this correct??
-
+     * Route:  <===== Please confirm, the click model links to a deal page.
