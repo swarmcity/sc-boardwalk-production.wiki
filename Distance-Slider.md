@@ -1,5 +1,7 @@
 `<display-distance-slider distance="{{distance}}">`
 
+The component will have a text link that will toggle if the slider is shown 
+
 ![](http://i.imgur.com/EN7MgKA.png)
 
 * The filter enables the user to set a geographical range to filter items expressed in km or miles range. 
