@@ -15,8 +15,8 @@ _Providers can only reply to seekers, A provider can’t list services or produc
 
 ### User Personas
 
-* Rideshare Rick
+* [Rideshare Rick](https://github.com/swarmcity/sc-boardwalk-production/wiki/Rideshare-Rick)
 
-* Crypto Chris
+* [Crypto Chris](https://github.com/swarmcity/sc-boardwalk-production/wiki/Crypto-Chris)
 
 _Who are these people and what are they thinking about? What motivates them_
