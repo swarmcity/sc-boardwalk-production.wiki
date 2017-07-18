@@ -30,13 +30,13 @@
 ### [New Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Account)
 * [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
 * [Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
-* [Restore Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
 * [Stop-Signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 * [Password-Warmning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warmning)
 * [Choose-Password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
 * [Account-Complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
 * [Enter-Email](https://github.com/swarmcity/sc-boardwalk-production/wiki/Enter-Email)
 * [My-Keys](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Keys)
+* [Restore Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
 
 ### Convert ARC
 * [Convert ARC](https:/)
