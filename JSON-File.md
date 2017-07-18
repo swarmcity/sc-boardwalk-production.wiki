@@ -22,3 +22,7 @@ The page allows the user to select a JSPN file
 
 
 Note <===== We are going to need real examples all the different backup files we need to restore from, including any old Swarm City file formats
+
+
+
+Note <===== We need a password to decrypt the vault in the JSON file
