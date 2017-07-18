@@ -1,0 +1,1 @@
+The click model has no link
