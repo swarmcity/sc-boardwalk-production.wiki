@@ -24,6 +24,7 @@
 * [`<display-hashtag-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
 * [`<display-deal-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-deal-list)
 * [`<display-deal-btn>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Deal-Btn)
+* [`<display-geolocation>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Geolocation)
 
 
 ### New Account
