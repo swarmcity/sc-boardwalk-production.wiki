@@ -14,6 +14,8 @@ The page allows the user to make a choice between creating an account or restori
 
 * Button
      * Text: "create account"
+     * Route: "choose-username/"
 
 * Button
      * Text: "restore account"
+     * Route: "restore-account/"
