@@ -23,7 +23,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
      * If the the user has not yet allowed access to the geo location then take the user to /location/hashtag-list, once completed the user will be returned here 
 
 * **Hashtag List**
-     * `<display-hashtag-list distance="{{distance}}" allowed="{{allowed}}">`
+     * `<display-hashtag-list distance="{{distance}}" path="{{path}}">`
 
 
 ### Hashtag Data
