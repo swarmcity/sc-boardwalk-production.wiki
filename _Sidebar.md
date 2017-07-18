@@ -39,6 +39,7 @@
 * [Restore Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
 * [Private-Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/Private-Key)
 * [JSON-File](https://github.com/swarmcity/sc-boardwalk-production/wiki/JSON-File)
+* [Account-Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Success)
 
 ### Convert ARC
 * [Convert ARC](https:/)
