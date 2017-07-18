@@ -29,15 +29,8 @@
 
 ### [New Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Account)
 * [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
-* [Create Account](https:/)
-* [Restore Account](https:/)
-* [Choose Username](https:/)
-* [Password Warning](https:/)
-* [Enter Password](https:/)
-* [Account Complete](https:/)
-* [Backup account](https:/)
-* [My Keys](https:/)
-* [Backup Complete](https:/)
+* [Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
+* [Restore Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
 
 ### Convert ARC
 * [Convert ARC](https:/)
