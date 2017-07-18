@@ -8,7 +8,7 @@
 * Make a call to `<data-local-storage id="storage">`
      * this.$.storage.accountExists() returns the account object, which may have a location, if it doesn't send the user to /location
 
-* These 2 above can both be called at the same time with Promise.all
+* These 2 above can both be called at the same time with [Promise.all](https://developers.google.com/web/fundamentals/getting-started/primers/promises)
 
 * As soon as we have both a user location and the array of hashtags, make a call to `<data-utility id="utility">`
      * this.$.utility.geoHashDistance(geoHashA, geoHashB) and get the distance in meters between each hashtag and the user. Compare this distance to the distance the user selected in the paper slider and filter the list of hashtags accordingly. remember the slider has only 6 settings, these can be hard coded.
