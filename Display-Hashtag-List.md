@@ -10,8 +10,7 @@
 
 * These 2 above can both be called at the same time with [Promise.all](https://developers.google.com/web/fundamentals/getting-started/primers/promises)
 
-* As soon as we have both a user location and the array of hashtags, make a call to `<data-utility id="utility">`
-     * this.$.utility.geoHashDistance(geoHashA, geoHashB) and get the distance in meters between each hashtag and the user. Compare this distance to the distance the user selected in the paper slider and filter the list of hashtags accordingly. remember the slider has only 6 settings, these can be hard coded.
+* As soon as we have both a user location and the array of hashtags, make an empty array and inside a loop, call to `<data-utility id="utility">` this.$.utility.geoHashDistance(geoHashA, geoHashB) and push the results into the empty array, the results are the distance in meters between each hashtag and the user. Compare this distance to the distance the user selected in the paper slider and filter the list of hashtags accordingly. remember the slider has only 6 settings, these can be hard coded.
 
 * **Routing** When the user click on a hashtag we need to know if they need to allow us access to geo location or not to do this we will use `<data-local-storage>` to see if the user has accepted geolocartion before
      * Routing: If the user has not previously granted access to the user's location then clicking a hashtag will take the the user to [Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Location) 
