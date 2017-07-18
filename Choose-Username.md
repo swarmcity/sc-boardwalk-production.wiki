@@ -1,6 +1,6 @@
-Route: /choose-username
+* Route: /choose-username
 
-File Name: choose-username.html
+* File Name: choose-username.html
 
 The page allows the  user to enter a username or cancel the account creation process.
 ![](http://i.imgur.com/dNzuWX3.png)
