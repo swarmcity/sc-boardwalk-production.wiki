@@ -7,7 +7,7 @@
 
 * Make a call to `<data-local-storage id="storage">` with this.$.storage.accountExists() 
      * This returns the account object, which will have a location or be false
-     * If it doesn't send the user to location/ with `this.path = 'location/'`
+     * If it's false send the user to location/ with `this.path = 'location/'`
      * Make the account object available with this.account as we will need it in routing thats detailed below
 
 * These 2 above can both be called at the same time with [Promise.all](https://developers.google.com/web/fundamentals/getting-started/primers/promises)
