@@ -17,7 +17,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
      * Routing:  [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 
 * **Filter List**
-     * Clicking the text link "Filter List" will show and hide `<display-distance-slider distance="{{distance}}" path="{{path}}" account="{{account}}">`
+     * Clicking the text link "Filter List" will show and hide the slider within `<display-distance-slider distance="{{distance}}" path="{{path}}" account="{{account}}">`
      * First filter hashtags by distance.
      * Then order the remaining hashtags by the number of deals within each hashtag.
      * If the the user has not yet allowed access to the geo location then take the user to /location/hashtag-list, once completed the user will be returned here 
