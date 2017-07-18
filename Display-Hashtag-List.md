@@ -18,7 +18,7 @@
      * Push the results into the empty array, 
      * The results are the distance in meters between each hashtag and the user. 
      * Compare this distance to the distance the user selected in the paper slider
-     * Filter the list of hashtags accordingly. 
+     * Filter the list of hashtags with dom-repeat filter and sort (sort by the number of deals)
      * Remember the slider has only 6 settings, these can be hard coded.
 
 * **Routing** When the user click on a hashtag we need to know if they need to allow us access to geo location or not to do this we will use this.account to see if the user has accepted geolocartion before
