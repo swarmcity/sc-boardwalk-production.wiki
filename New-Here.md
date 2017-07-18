@@ -14,8 +14,8 @@ The page allows the user to make a choice between creating an account or restori
 
 * Button
      * Text: "create account"
-     * Route: "choose-username/"
+     * Route: [choose-username/(https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
 
 * Button
      * Text: "restore account"
-     * Route: "restore-account/"
+     * Route: [restore-account/](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
