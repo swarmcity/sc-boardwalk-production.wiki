@@ -1,3 +1,3 @@
 Flow Chart
 
-![](http://i.imgur.com/355vUcj.png)
+![](http://i.imgur.com/bfB5m1V.png)
