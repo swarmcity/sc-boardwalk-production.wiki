@@ -6,7 +6,7 @@
      * this.$.web3.hashtagList() returns an array of hash tags and the number of deals done for each
 
 * Make a call to `<data-local-storage id="storage">` with this.$.storage.accountExists() 
-     * This returns the account object, which may have a location, 
+     * This returns the account object, which will have a location or be false
      * If it doesn't send the user to location/ with `this.path = 'location/'`
      * Make the account object available with this.account as we will need it in routing thats detailed below
 
