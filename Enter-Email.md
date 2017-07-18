@@ -17,7 +17,8 @@ The page allows the user to enter an email address, and make a selection to emai
 
 * Button
      * Text: "send my wallet file"
-     * Action: creates a mailto with file attachment
+     * Action: creates a mailto with file attachment, the user is taken to their email client
+     * Route: [Account-Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Success)
 
 * Button
      * Text: "download my wallet file"
