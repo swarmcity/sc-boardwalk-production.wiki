@@ -31,6 +31,8 @@
 * [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
 * [Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
 * [Restore Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
+* [Stop-Signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
+* [Password-Warmning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warmning)
 
 ### Convert ARC
 * [Convert ARC](https:/)
