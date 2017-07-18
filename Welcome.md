@@ -36,8 +36,8 @@ Please add the correct href links...
 
 * Blue List.
      * [This is Swarm City](https://thisis.swarm.city)
-     * [Support](https://swarmcitizens.org)
-     * [FAQ](https://swarmcitizens.org/app.php/help/faq?sid=f4439589cebbcbfea36e2508ec12f155)
+     * [Support](http://swarmcitizens.org)
+     * [FAQ](http://swarmcitizens.org/app.php/help/faq?sid=f4439589cebbcbfea36e2508ec12f155)
      * [Advisors](https://advisors.swarm.city)
 
 * Grey List. 
