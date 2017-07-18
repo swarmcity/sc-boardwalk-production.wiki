@@ -5,8 +5,9 @@
 * Make a call to `<data-web3 id="web3">`
      * this.$.web3.hashtagList() returns an array of hash tags and the number of deals done for each
 
-* Make a call to `<data-local-storage id="storage">`
-     * this.$.storage.accountExists() returns the account object, which may have a location, if it doesn't send the user to /location
+* Make a call to `<data-local-storage id="storage">` with this.$.storage.accountExists() 
+     * This returns the account object, which may have a location, 
+     * If it doesn't send the user to location/ with `this.path = 'location/'`
 
 * These 2 above can both be called at the same time with [Promise.all](https://developers.google.com/web/fundamentals/getting-started/primers/promises)
 
