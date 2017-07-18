@@ -27,7 +27,7 @@
 * [`<display-geolocation>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Geolocation)
 
 
-### New Account
+### [New Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Account)
 * [New Here](https:/)
 * [Create Account](https:/)
 * [Restore Account](https:/)
