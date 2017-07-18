@@ -28,7 +28,7 @@
 
 
 ### [New Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Account)
-* [New Here](https:/)
+* [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
 * [Create Account](https:/)
 * [Restore Account](https:/)
 * [Choose Username](https:/)
