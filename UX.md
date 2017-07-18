@@ -18,3 +18,5 @@ _Providers can only reply to seekers, A provider can’t list services or produc
 * Rideshare Rick
 
 * Crypto Chris
+
+_Who are these people and what are they thinking about?_
