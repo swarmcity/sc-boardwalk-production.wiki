@@ -36,6 +36,7 @@
 * [Choose-Password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
 * [Account-Complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
 * [Enter-Email](https://github.com/swarmcity/sc-boardwalk-production/wiki/Enter-Email)
+* [My-Keys](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Keys)
 
 ### Convert ARC
 * [Convert ARC](https:/)
