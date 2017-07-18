@@ -8,6 +8,7 @@
 * Make a call to `<data-local-storage id="storage">` with this.$.storage.accountExists() 
      * This returns the account object, which may have a location, 
      * If it doesn't send the user to location/ with `this.path = 'location/'`
+     * Make the account object available with this.account as we will need it in routing thats detailed below
 
 * These 2 above can both be called at the same time with [Promise.all](https://developers.google.com/web/fundamentals/getting-started/primers/promises)
 
@@ -20,6 +21,6 @@
      * Filter the list of hashtags accordingly. 
      * Remember the slider has only 6 settings, these can be hard coded.
 
-* **Routing** When the user click on a hashtag we need to know if they need to allow us access to geo location or not to do this we will use `<data-local-storage>` to see if the user has accepted geolocartion before
+* **Routing** When the user click on a hashtag we need to know if they need to allow us access to geo location or not to do this we will use this.account to see if the user has accepted geolocartion before
      * Routing: If the user has not previously granted access to the user's location then clicking a hashtag will take the the user to [Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Location) 
      * Routing: if the user has previosly agreed, clicking the hashtag takes the user to [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
