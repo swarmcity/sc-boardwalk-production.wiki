@@ -8,9 +8,9 @@
 * Make a call to `<data-local-storage id="storage">`
      * this.$.storage.accountExists() returns the account object, which may have a location, if it doesn't send the user to /location
 
-* Make a call to `<data-utility id="utility">`
-     * this.$.utility.geoHashDistance(geoHashA, geoHashB) the distance in meters
+* As soon as we have both a user location and the array of hashtags, make a call to `<data-utility id="utility">`
+     * this.$.utility.geoHashDistance(geoHashA, geoHashB) and get the distance in meters for each hashtag from the user. Compare this distance to the distance the user selected and filter the list of hashtags.
 
 * **Routing** When the user click on a hashtag we need to know if they need to allow us access to geo location or not to do this we will use `<data-local-storage>` to see if the user has accepted geolocartion before
-     * Routing: If the user has not previously granted access to the user's location then clicking a hashtag will ask the the user to [Approve Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Approve-Location) 
+     * Routing: If the user has not previously granted access to the user's location then clicking a hashtag will take the the user to [Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Location) 
      * Routing: if the user has previosly agreed, clicking the hashtag takes the user to [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
