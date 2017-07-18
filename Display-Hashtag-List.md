@@ -8,6 +8,8 @@
 * Make a call to `<data-local-storage id="storage">`
      * this.$.storage.accountExists() returns the account object, which may have a location, if it doesn't send the user to /location
 
+* These 2 above can both be called at the same time with Promise.all
+
 * As soon as we have both a user location and the array of hashtags, make a call to `<data-utility id="utility">`
      * this.$.utility.geoHashDistance(geoHashA, geoHashB) and get the distance in meters for each hashtag from the user. Compare this distance to the distance the user selected and filter the list of hashtags.
 
