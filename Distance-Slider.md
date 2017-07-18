@@ -1,6 +1,6 @@
 `<display-distance-slider distance="{{distance}}">`
 
-The component will have a text link that will toggle if the slider is shown 
+The component will have a text link "Filter List" that will toggle if the slider is shown 
 
 ![](http://i.imgur.com/EN7MgKA.png)
 
