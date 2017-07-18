@@ -1,0 +1,21 @@
+* Route: /json-file
+
+* File Name: json-file.html
+
+The page allows the user to select a JSPN file
+
+![](http://i.imgur.com/irv7xDi.png)
+[Invision](https://projects.invisionapp.com/d/main#/console/11405131/241926442/preview)
+
+* X button
+     * Route: [New-Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
+
+* Title
+     * Text: "Select your wallet File"
+
+* Button
+      * Text: "upload your wallet file"
+
+* Next Button
+      * Route: [Choose-Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
+
