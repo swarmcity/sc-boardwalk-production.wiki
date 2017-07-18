@@ -33,6 +33,7 @@
 * [Restore Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
 * [Stop-Signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 * [Password-Warmning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warmning)
+* [choose-password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
 
 ### Convert ARC
 * [Convert ARC](https:/)
