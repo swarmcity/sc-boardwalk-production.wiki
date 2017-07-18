@@ -19,3 +19,6 @@ The page allows the user to select a JSPN file
 * Next Button
      * Route:[Choose-Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
 
+
+
+Note <===== We are going to need real examples all the different backup files we need to restore from, including any old Swarm City file formats
