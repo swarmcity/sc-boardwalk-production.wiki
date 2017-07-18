@@ -2,7 +2,7 @@
 
 * File Name: stop-signup.html
 
-![](blob:http://imgur.com/bd64c703-3335-479c-90d9-325dc1d5ea13)
+![](http://i.imgur.com/6w6SRvz.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909876/preview)
 
 * Title
