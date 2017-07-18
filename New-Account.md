@@ -1,6 +1,6 @@
 Flow Chart
 
-![](http://i.imgur.com/9sPmz7l.png)
+![](http://i.imgur.com/KJt40zl.png)
 
 * [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
 * [Restore Account](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
