@@ -10,7 +10,7 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 
 * **My User Info**
      * `<display-my-info>`
-     * Shown when the user has an account in local storage 
+     * Shown the html inside the component when the user has an account in local storage, otherwise hide the html 
      * The component consists of a circular image, the user's name and the SWT balance. 
 
 * **Back Icon**
