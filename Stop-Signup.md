@@ -15,5 +15,5 @@
      * Route: back to previous page
 
 * Agree Button
-     * Route: Deal Detail <===== Is this correct??
+     * Route: [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here) <===== Is this correct??
 
