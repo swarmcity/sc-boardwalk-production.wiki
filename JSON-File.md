@@ -14,7 +14,7 @@ The page allows the user to select a JSPN file
      * Text: "Select your wallet File"
 
 * Button
-      * Text: "upload your wallet file"
+     * Text: "upload your wallet file"
 
 * Next Button
       * Route: [Choose-Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
