@@ -1,0 +1,25 @@
+* Route: private-key/
+
+* File Name: private-key.html
+
+The page allows the user to paste a private key to be used for restoring an account.
+
+![](http://i.imgur.com/uPX2Czi.png)
+[Invision](https://projects.invisionapp.com/d/main#/console/11405131/241926443/preview)
+
+* X Button
+      * Route: [stop-signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
+
+* Title
+     * Text: "Paste your private key."
+
+* Private Key text entry
+     * Blue label and underline
+     * All centered
+     * Value is black color and bold
+
+* Error Label
+     * Centered and red color
+
+* Next Button
+     * Route: [Choose-Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
