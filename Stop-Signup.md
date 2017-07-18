@@ -12,7 +12,7 @@
      * "This can not be undone. All progress will be lost."
 
 * Disagree Button
-      * Route: back to previous page
+     * Route: back to previous page
 
 * Agree Button
      * Route: Deal Detail <===== Is this correct??
