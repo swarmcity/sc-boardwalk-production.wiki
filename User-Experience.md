@@ -5,9 +5,6 @@ _Swarm City is a decentralized commerce platform. Swarm City enables people to c
 
 Swarm City [is a] decentralized commerce platform [that allows] ....(2 adjectives + target users) to (use case)
 
-### The Problem
-_The problem we are trying to solve is..._
-
 ### User Roles
 **Seeker**
 * The user who wants a service or product is called a Seeker
