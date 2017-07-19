@@ -9,6 +9,7 @@
 * [Routing Table](https://github.com/swarmcity/sc-boardwalk-production/wiki/Routing-Table)
 * [Smart Contracts](https://github.com/swarmcity/sc-boardwalk-production/wiki/Smart-Contracts)
 * [User Experience](https://github.com/swarmcity/sc-boardwalk-production/wiki/User-Experience)
+* [CSS Animations](https://github.com/swarmcity/sc-boardwalk-production/wiki/CSS-Animations)
 
 # Site
 ### [Entry](https://github.com/swarmcity/sc-boardwalk-production/wiki/Entry)
