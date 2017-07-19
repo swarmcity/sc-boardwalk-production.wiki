@@ -1,7 +1,9 @@
 * Route: /hashtag/`<selected>`
 * File Name: page-hashtag.html
 
-The page is split into 2 section top and Bottom. And a paper Fab is floating bottom right
+The page is split into 2 section top and Bottom. And a paper Fab is floating bottom right.
+
+Hashtags have **requests** and **replies**
 
 ![](http://i.imgur.com/bqeKiVM.jpg)
 
