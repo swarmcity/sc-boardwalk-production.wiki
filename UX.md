@@ -20,7 +20,7 @@ _Providers can only reply to seekers, A provider can’t list services or produc
 
 ### User Personas
 
-* @bernd
+* [@bernd](https://www.youtube.com/watch?v=tCAeHfvsjoM&t=7s)
 * Rideshare Rick, Crypto Chris, Trendsetter Tina
 
 _Who are these people and what are they thinking about? What motivates them_
