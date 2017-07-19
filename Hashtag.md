@@ -27,36 +27,39 @@ The paper fab will link to two different location depending if the user has an a
 
 ### Hashtag Data
 
-```
-        name: 'Pioneer'
-        id: '8317d4c60a2fc3f1d586d2ca9d66b52f80a013c9'
-        location: '9q8yfr43d4'
-        deals: 230,
-        description: 'pioneer is the first amazing hashtag',
-        contact:[
-           {name: 'twitter', link: 'http://www.twitter.com/@pioneer'},
-           {name: 'facebook', link: 'http://www.facebook.com/pioneer'},
-        ],
-        deals:[
-           {
-              DealID: '1317d4c60a2fc3f1d586d2ca9d66b52f80a013c9', 
-              location: '3q8yfr43d4'
-              time: 1500063570,
-              username: 'Arian Bronson'
-              reputation: 12
-              avatar: 'QmVLDAhCY3X9P2uRudKAryuQFPM5zqA3Yij1dY8FpGbL7T',
-              description: 'Ride from literton buss stop to protest'
-              value: 5
-           },
-           {
-              DealID: '1317d4c60a2fc3f1d586d2ca9d66b52f80a013c9', 
-              location: '3q8yfr43d4'
-              time: 1500063570,
-              username: 'Arian Bronson'
-              reputation: 12
-              avatar: 'QmVLDAhCY3X9P2uRudKAryuQFPM5zqA3Yij1dY8FpGbL7T',
-              description: 'Ride from literton buss stop to protest'
-              value: 5
-           },
-        ],
+`
+{
+                name: 'Pioneer',
+                id: '8317d4c60a2fc3f1d586d2ca9d66b52f80a013c9',
+                location: '9q8yfr43d4',
+                deals: 230,
+                description: 'pioneer is the first amazing hashtag',
+                contact: [
+                {name: 'twitter', link: 'http://www.twitter.com/@pioneer'},
+                {name: 'facebook', link: 'http://www.facebook.com/pioneer'},
+                ],
+                items: [
+                {
+                    DealID: '1317d4c60a2fc3f1d586d2ca9d66b52f80a013c9',
+                    location: '3q8yfr43d4',
+                    time: 1500063570,
+                    username: 'Arian Bronson',
+                    reputation: 12,
+                    avatar: 'QmVLDAhCY3X9P2uRudKAryuQFPM5zqA3Yij1dY8FpGbL7T',
+                    description: 'Ride from literton buss stop to protest',
+                    value: 5,
+                },
+                {
+                    DealID: '1317d4c60a2fc3f1d586d2ca9d66b52f80a013c9',
+                    location: '3q8yfr43d4',
+                    time: 1500063570,
+                    username: 'Arian Bronson',
+                    reputation: 12,
+                    avatar: 'QmVLDAhCY3X9P2uRudKAryuQFPM5zqA3Yij1dY8FpGbL7T',
+                    description: 'Ride from literton buss stop to protest',
+                    value: 5,
+                },
+                ],
+            };
+`
 
