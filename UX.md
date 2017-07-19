@@ -25,3 +25,7 @@ _Providers can only reply to seekers, A provider can’t list services or produc
 * Rideshare Rick, Crypto Chris, Trendsetter Tina
 
 _Who are these people and what are they thinking about? What motivates them_
+
+### Use Cases
+
+[example](https://files.slack.com/files-pri/T3L99LNTC-F69TXG2Q3/use-case-scenario-example-and-template-med-550x650.png)
