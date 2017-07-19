@@ -35,8 +35,8 @@ The paper fab will link to two different location depending if the user has an a
                 deals: 230,
                 description: 'pioneer is the first amazing hashtag',
                 contact: [
-                {name: 'twitter', link: 'http://www.twitter.com/@pioneer'},
-                {name: 'facebook', link: 'http://www.facebook.com/pioneer'},
+                    {name: 'twitter', link: 'http://www.twitter.com/@pioneer'},
+                    {name: 'facebook', link: 'http://www.facebook.com/pioneer'},
                 ],
                 items: [
                 {
