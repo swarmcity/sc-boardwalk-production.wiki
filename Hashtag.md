@@ -34,6 +34,7 @@ The paper fab will link to two different location depending if the user has an a
                 location: '9q8yfr43d4',
                 deals: 230,
                 description: 'pioneer is the first amazing hashtag',
+                maintainer: 'pioneer is maintained by the hashtag commision',
                 contact: [
                     {name: 'twitter', link: 'http://www.twitter.com/@pioneer'},
                     {name: 'facebook', link: 'http://www.facebook.com/pioneer'},
