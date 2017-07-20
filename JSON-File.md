@@ -8,7 +8,7 @@ The page allows the user to select a JSON file
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241926442/preview)
 
 * X button
-     * Route: [New-Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
+     * Route: [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
 
 * Title
      * Text: "Select your wallet File"
@@ -17,7 +17,7 @@ The page allows the user to select a JSON file
      * Text: "upload your wallet file"
 
 * Next Button
-     * Route:[Choose-Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
+     * Route: [Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
 
 
 
