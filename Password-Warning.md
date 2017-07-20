@@ -9,7 +9,7 @@
       * Route: [Stop signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 
 * Title
-     * Text: The next step is choosing a password. Choose a password with caution.
+     * Text: The next step is choosing a password. Choose a password with care.
 
 * Warning Box
      * Image: Blue warning triangle
