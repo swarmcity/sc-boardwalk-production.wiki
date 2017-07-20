@@ -7,7 +7,7 @@ The page allows the  user to enter a username or cancel the account creation pro
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909871/preview)
 
 * X button
-     * Route: [stop-signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
+     * Route: [Stop signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 
 * Small Title
      * Text: Choose a username
@@ -18,5 +18,5 @@ The page allows the  user to enter a username or cancel the account creation pro
      * Value is black color and bold
 
 * Next Button
-     * Route: [password-warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warmning)
+     * Route: [Password warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warmning)
 
