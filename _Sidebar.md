@@ -38,7 +38,7 @@
 * [Password-Warmning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warmning)
 * [Choose-Password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
 * [Account-Complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
-* [Enter-Email](https://github.com/swarmcity/sc-boardwalk-production/wiki/Enter-Email)
+* [Make backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make-backup)
 * [My-Keys](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Keys)
 * [Account-Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Success)
 
