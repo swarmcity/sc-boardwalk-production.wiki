@@ -19,4 +19,4 @@ The page informs the user they completed setting up an account and gives the opt
 
 * Button
      * Text: "backup my wallet"
-     * Route: [Make Backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make Backup)
+     * Route: [Make Backup] (https://github.com/swarmcity/sc-boardwalk-production/wiki/Make Backup)
