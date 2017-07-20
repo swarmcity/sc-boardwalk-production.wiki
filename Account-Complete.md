@@ -2,7 +2,7 @@
 
 * File Name: account-complete.html
 
-![](http://i.imgur.com/eOapiVP.png)
+![](http://i.imgur.com/3TeNic0.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241042161/preview)
 
 The page informs the user they completed setting up an account and gives the option to backup 
