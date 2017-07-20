@@ -13,10 +13,10 @@ The page allows the user to enter an email address, and make a selection to emai
      * Route: [Stop signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 
 * Title 
-     * Text: "Send your wallet file to your email or choose the download option to start a direct download"
+     * Text: "Send your account file to your email or choose the download option to start a direct download"
 
 * Title alt
-     * Text: "Send your wallet file to your email"
+     * Text: "Send your account file to your email"
 
 * Email entry
      * Black color centered text and underline
