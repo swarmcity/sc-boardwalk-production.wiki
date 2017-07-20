@@ -18,5 +18,5 @@ The page allows the  user to enter a username or cancel the account creation pro
      * Value is black color and bold
 
 * Next Button
-     * Route: [Password warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warmning)
+     * Route: [Password warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warning)
 
