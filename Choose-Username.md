@@ -13,7 +13,7 @@ The page allows the  user to enter a username or cancel the account creation pro
      * Text: Choose a username
 
 * Username text entry
-     * Blue label and underline
+     * Blue underline
      * All centered
      * Value is black color and bold
 
