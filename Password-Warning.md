@@ -2,7 +2,7 @@
 
 * File Name: password-warning.html
 
-![](http://i.imgur.com/Iqbi5aT.png)
+![](http://i.imgur.com/89R81AX.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241042074/preview)
 
 * X Button
