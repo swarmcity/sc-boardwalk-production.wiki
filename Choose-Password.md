@@ -23,4 +23,5 @@ The page allows the user to enter a password of any length, and confirm the pass
      * Centered and red color
 
 * Next Button
-     * Route: [Account complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
+     * Route when coming in from [New Account]: [Account complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
+     * Route when coming in from [Private Key]: [Account complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
