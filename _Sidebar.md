@@ -35,7 +35,7 @@
 * [JSON-File](https://github.com/swarmcity/sc-boardwalk-production/wiki/JSON-File)
 * [Stop Signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 * [Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
-* [Password Warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warmning)
+* [Password Warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warning)
 * [Choose Password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
 * [Account Complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
 * [Make backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make-backup)
