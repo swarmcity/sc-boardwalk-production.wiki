@@ -2,7 +2,7 @@
 
 * File Name: json-file.html
 
-The page allows the user to select a JSPN file
+The page allows the user to select a JSON file
 
 ![](http://i.imgur.com/irv7xDi.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241926442/preview)
