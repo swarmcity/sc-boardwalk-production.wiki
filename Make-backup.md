@@ -9,6 +9,8 @@ The page allows the user to enter an email address, and make a selection to emai
 ![](http://i.imgur.com/DfTba91.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241042236/preview)
 
+* X button
+     * Route: [Stop signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 
 * Title 
      * Text: "Send your wallet file to your email or choose the download option to start a direct download"
