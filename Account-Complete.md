@@ -11,11 +11,11 @@ The page informs the user they completed setting up an account and gives the opt
      * Text: "Great!"
 
 * Sub Title
-     * Text: "You now have a Swarm City wallet!"
+     * Text: "You now have a Swarm City account!"
 
 * Warning Box
      * Image: Blue warning triangle
-     * Text: "There are no central servers on which wallets are stored. This means you are responsible for your own wallet at all times. The backup is encrypted with your password."
+     * Text: "There are no central servers on which accounts are stored. This means you are responsible for your own account at all times. Your backup is encrypted with your password."
 
 * Button
      * Text: "backup my wallet"
