@@ -1,6 +1,5 @@
-* Route: /enter-email
-
-* File Name: enter-email.html
+* Route: /create-backup
+* File Name: create-backup.html
 
 The page allows the user to enter an email address, and make a selection to email and/or download the wallet file. The user can then select to view the private key
 
