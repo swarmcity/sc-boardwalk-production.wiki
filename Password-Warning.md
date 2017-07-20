@@ -6,7 +6,7 @@
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241042074/preview)
 
 * X Button
-      * Route: [stop-signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
+      * Route: [Stop signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 
 * Title
      * Text: The next step is choosing a password. Choose a password with caution.
@@ -16,4 +16,4 @@
      * Text: There is no password recovery available in Swarm City.
 
 * Next Button
-     * Route: [choose-password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
+     * Route: [Choose password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
