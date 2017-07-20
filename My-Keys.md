@@ -8,7 +8,7 @@ The user can view the public and private key
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/242926162/preview)
 
 * X button
-     * Route: [Enter-Email](https://github.com/swarmcity/sc-boardwalk-production/wiki/Enter-Email)
+     * Route: [Make backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make-backup)
 
 * Title
      * Text: "Your public key"
