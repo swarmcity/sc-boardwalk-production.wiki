@@ -19,4 +19,4 @@
 - 1000 km
 - Worldwide
 
-* Clicking here will open a slider that allows the user to select a distance. As the user changes the slider, the list of hashtags will change instantly.
+* Clicking here will open a slider that allows the user to select a distance. As the user changes the slider, the list of hashtags or deals will change instantly.
