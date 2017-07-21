@@ -11,10 +11,10 @@ The page displays a Success title and allows the user to choose to enter or to c
      * Text: "Success!"
 
 * Subtitle
-     * Text: "You've downloaded your wallet file"
+     * Text: "You've downloaded your account file"
 
 * Label
-     * Text: "Combined with your password this will always give you access to your SWT balance"
+     * Text: "Your account file combined with your password will always give you access to your SWT balance"
 
 * Button 
      * Text: "enter swarm.city"
