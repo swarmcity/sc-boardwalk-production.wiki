@@ -39,4 +39,3 @@ The user can view the public and private key
      * Image: Generate QR code Image
 
 
-Check <==== This page is a dead end and the user muse use the X button 
