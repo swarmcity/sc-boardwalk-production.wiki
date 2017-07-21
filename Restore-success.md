@@ -16,4 +16,5 @@ The page displays a Success title and allows the user to choose to enter swarm C
 * Button 
      * Text: "enter swarm.city"
      * swarm.city is in bold
+     * Route: go to page where create user was started from
 
