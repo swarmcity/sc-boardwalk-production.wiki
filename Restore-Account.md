@@ -21,5 +21,3 @@ The page allows the user to choose how they would like to restore their account.
      * Text: "From an account File"
      * Route: [JSON-File](https://github.com/swarmcity/sc-boardwalk-production/wiki/JSON-File)
 
-* Button
-     * Text: "From IPFS" <===== Should this be added?
