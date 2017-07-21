@@ -12,10 +12,10 @@ The page allows the user to select a JSON file
      * Route: [Stop Signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-signup)
 
 * Title
-     * Text: "Select your wallet File"
+     * Text: "Restore your account file"
 
 * Button
-     * Text: "upload your wallet file"
+     * Text: "upload your account file"
 
 * Next Button
      * Route: [Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
