@@ -1,6 +1,6 @@
-* Route: /backup-success
+* Route: /email-success
 
-* File Name: backup-success.html
+* File Name: email-success.html
 
 The page displays a Success title and allows the user to choose to enter or to convert ARC
 
