@@ -42,7 +42,6 @@
 * [My Keys](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Keys)
 * [Email Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Email-Success)
 * [Download Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Download-success)
-* [Restore Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-success)
 
 ### Convert ARC
 * [Convert ARC](https:/)
