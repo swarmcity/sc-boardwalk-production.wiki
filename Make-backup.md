@@ -22,14 +22,15 @@ The page allows the user to enter an email address, and make a selection to emai
      * Black color centered text and underline
      * Validate is email 
 
-* Button
-     * Text: "send my account file"
+* Button 
+     * Text: "email my account file"
      * Action: creates a mailto with file attachment, the user is taken to their email client
      * Route: [Account Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Success)
 
-* Button alt (not ios)
+* Button (not ios)
      * Text: "download my wallet file"
      * Action: download the file
+     * Route: [Account Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Success)
 
 * Horizontal Ruled line 
 
