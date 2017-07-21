@@ -4,7 +4,8 @@
 
 The page allows the user to select a JSON file
 
-![](http://i.imgur.com/irv7xDi.png)
+![](http://i.imgur.com/MTx9aqL.png)
+![](http://i.imgur.com/QUErOkf.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241926442/preview)
 
 * X button
