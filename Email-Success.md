@@ -16,6 +16,7 @@ The page displays a Success title and allows the user to choose to enter or to c
 * Button 
      * Text: "enter swarm.city"
      * swarm.city is in bold
+     * Route: go to page where create new user was started from
 
 * Text Link
      * Text" "convert my ARC"
