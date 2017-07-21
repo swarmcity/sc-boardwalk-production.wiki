@@ -15,4 +15,4 @@
      * Route: back to previous page
 
 * Agree Button
-     * Route:  <===== Please confirm, the click model links to a deal page.
+     * Route: go to page where create user was started from
