@@ -25,12 +25,12 @@ The page allows the user to enter an email address, and make a selection to emai
 * Button 
      * Text: "email my account file"
      * Action: creates a mailto with file attachment, the user is taken to their email client
-     * Route: [Account Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Success)
+     * Route: [Backup Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Backup-Success)
 
 * Button (not ios)
      * Text: "download my wallet file"
      * Action: download the file
-     * Route: [Account Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Success)
+     * Route: [Backup Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Backup-Success)
 
 * Horizontal Ruled line 
 
