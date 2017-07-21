@@ -1,8 +1,8 @@
-* Route: /account-success
+* Route: /backup-success
 
-* File Name: account-success.html
+* File Name: backup-success.html
 
-The page displays a Success title and alows the user to choose to enter or to convert ARC
+The page displays a Success title and allows the user to choose to enter or to convert ARC
 
 ![](http://i.imgur.com/KYoGSFk.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241043166/preview)
