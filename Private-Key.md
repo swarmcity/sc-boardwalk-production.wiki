@@ -15,6 +15,7 @@ The page allows the user to paste a private key to be used for restoring an acco
 
 * Private Key text entry
      * Blue label and underline
+     * Blue label only appears when the input field is active
      * All centered
      * Value is black color and bold
 
