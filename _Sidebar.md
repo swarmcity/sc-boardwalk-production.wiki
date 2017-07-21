@@ -40,7 +40,8 @@
 * [Account Complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
 * [Make backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make-backup)
 * [My Keys](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Keys)
-* [Backup Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Backup-Success)
+* [Email Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Email-Success)
+* [Download Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Download-success)
 
 ### Convert ARC
 * [Convert ARC](https:/)
