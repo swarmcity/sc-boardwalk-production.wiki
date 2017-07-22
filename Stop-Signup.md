@@ -3,7 +3,7 @@
 * File Name: stop-signup.html
 
 ![](http://i.imgur.com/6w6SRvz.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909876/preview)
+[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244969687/preview)
 
 * Title
      * "Do you want to stop creating your account"
