@@ -18,14 +18,6 @@ The page allows the user to select a JSON file
      * Text: "Select your account file"
 
 * Next Button
-     * Route: [Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
-
-
-
-Filetypes to restore from
-geth keystore
-swarm city account file
-
-
-
-Note <===== We need a password to decrypt the vault in the JSON file
+     * if get standard wallet is detected: Route:[Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
+     * if arc-wallet is detected: Route:[Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
+     * if sc account file is detected: Route: logged in, locked 
