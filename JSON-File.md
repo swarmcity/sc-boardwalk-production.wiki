@@ -18,6 +18,6 @@ The page allows the user to select a JSON file
      * Text: "Select your account file"
 
 * Next Button
-     * if get standard wallet is detected: Route:[Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
+     * if geth standard wallet is detected: Route:[Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
      * if arc-wallet is detected: Route:[Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
-     * if sc account file is detected: Route: logged in, locked 
+     * if sc account file is detected: Route:[Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) user logged in, account locked 
