@@ -5,7 +5,7 @@
 The user can view the public and private key 
 
 ![](http://i.imgur.com/fZTdyhh.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11405131/242926162/preview)
+[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956778/preview)
 
 * X button
      * Route: [Make backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make-backup)
