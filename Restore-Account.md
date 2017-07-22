@@ -3,7 +3,7 @@ Route: /restore-account
 File Name: restore-account.html
 
 ![](http://i.imgur.com/ygqgkYS.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11405131/241042040/preview)
+[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956745/preview)
 
 The page allows the user to choose how they would like to restore their account.
 
