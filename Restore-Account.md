@@ -18,6 +18,6 @@ The page allows the user to choose how they would like to restore their account.
      * Route: [Private-Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/Private-Key)
 
 * Button
-     * Text: "From an account File"
+     * Text: "upload an account File"
      * Route: [JSON-File](https://github.com/swarmcity/sc-boardwalk-production/wiki/JSON-File)
 
