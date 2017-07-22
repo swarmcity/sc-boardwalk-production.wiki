@@ -5,8 +5,9 @@
 The page allows the user to select a JSON file
 
 ![](http://i.imgur.com/3rUjQPm.png)
+[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956784/preview)
 ![](http://i.imgur.com/QUErOkf.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11405131/241926442/preview)
+[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956783/preview)
 
 * X button
      * Route: [Stop Signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-signup)
