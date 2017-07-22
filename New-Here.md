@@ -4,7 +4,7 @@
 The page allows the user to make a choice between creating an account or restoring an account.
 
 ![](http://i.imgur.com/02DbCfk.png)
-[invision](https://projects.invisionapp.com/d/main#/console/11405131/241042040/preview)
+[invision](https://projects.invisionapp.com/d/main#/console/11599889/244956799/preview)
 
 * Title
      * Text: "You must bee new here"
