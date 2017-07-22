@@ -5,7 +5,7 @@
 The page displays a Success title and allows the user to choose to enter or to convert ARC
 
 ![](http://i.imgur.com/NEuJxDT.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11405131/241043166/preview)
+[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956777/preview)
 
 * Title
      * Text: "Success!"
