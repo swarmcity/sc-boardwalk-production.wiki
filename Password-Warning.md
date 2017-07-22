@@ -2,6 +2,8 @@
 
 * File Name: password-warning.html
 
+This page gives the user a warning about the importance of the password, next user will go to actually choosing the password.
+
 ![](http://i.imgur.com/89R81AX.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956787/preview)
 
