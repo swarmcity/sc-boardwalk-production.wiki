@@ -13,7 +13,7 @@ The page allows the user to make a selection to email and/or download the wallet
      * Route: [Stop signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 
 * Title 
-     * Text: "Send your account file to your email or choose the download option to start a direct download"
+     * Text: "Email the account file to yourself or choose the download option to start a direct download"
 
 * Title alt
      * Text: "Send your account file to your email"
