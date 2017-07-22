@@ -4,7 +4,7 @@
 This view is platform dependent: 
 iOS cannot download directly. Depending on the platform we show one or two options and change the copy.
 
-The page allows the user to enter an email address, and make a selection to email and/or download the wallet file. The user can then select to view the private key
+The page allows the user to enter an email address, and make a selection to email and/or download the wallet file. The user can select to view the private key.
 
 ![](http://i.imgur.com/DfTba91.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956780/preview)
@@ -17,10 +17,6 @@ The page allows the user to enter an email address, and make a selection to emai
 
 * Title alt
      * Text: "Send your account file to your email"
-
-* Email entry
-     * Black color centered text and underline
-     * Validate is email 
 
 * Button 
      * Text: "email my account file"
