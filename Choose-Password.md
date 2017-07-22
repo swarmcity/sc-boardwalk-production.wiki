@@ -5,7 +5,7 @@
 The page allows the user to enter a password of any length, and confirm the password.
 
 ![](http://i.imgur.com/6Dq68xT.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909870/preview)
+[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956782/preview)
 
 * X Button
       * Route: [Stop signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
