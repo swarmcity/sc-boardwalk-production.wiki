@@ -5,7 +5,7 @@
 The page allows the user to paste a private key to be used for restoring an account.
 
 ![](http://i.imgur.com/uPX2Czi.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11405131/241926443/preview)
+[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956785/preview)
 
 * X Button
       * Route: [stop-signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
