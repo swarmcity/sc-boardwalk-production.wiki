@@ -10,7 +10,7 @@ The page allows the user to make a choice between creating an account or restori
      * Text: "You must bee new here"
 
 * Sub Title
-     * Text: "No account was found. When creating a new account. It is stored locally on your device"
+     * Text: "No account was found. When you restore or create a new account, it's stored locally on your device."
 
 * Button
      * Text: "create account"
