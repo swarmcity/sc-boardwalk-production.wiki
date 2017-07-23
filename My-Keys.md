@@ -35,7 +35,7 @@ The user can view his public key and a button to show private key.
 * Text Link
      * Text: "show private key"
      * Blue color all lower case
-     * Route: [Private Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/private-key)
+     * Route: [Show Private Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/show-private-key)
 
 
 
