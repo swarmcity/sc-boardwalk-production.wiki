@@ -4,7 +4,7 @@
 
 The page informs the user they completed setting up an account and gives the option to backup. 
 
-![](http://i.imgur.com/3TeNic0.png)
+![](http://i.imgur.com/9nGs3Ef.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956781/preview)
 
 
