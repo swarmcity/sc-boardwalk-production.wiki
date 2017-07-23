@@ -2,12 +2,11 @@
 
 * File Name: json-file.html
 
-The user can view his public key and after a warning, his private key 
+The user can view his public key and a button to show private key. 
 
 ![](http://i.imgur.com/xANcL6d.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956778/preview)
 
-![](http://i.imgur.com/RB3saSj.png)
 
 * X button
      * Route: [Make backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make-backup)
