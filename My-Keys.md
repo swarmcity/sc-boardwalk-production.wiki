@@ -1,6 +1,6 @@
-* Route: /json-file
+* Route: /my-keys
 
-* File Name: json-file.html
+* File Name: my-keys.html
 
 The user can view his public key and a button to show private key. 
 
