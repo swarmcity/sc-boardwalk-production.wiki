@@ -37,5 +37,7 @@ TokenController: [0x69e5DA6904f73dfa845648e1991Ad1DcC780F874](https://ropsten.et
 
 ARCToken: [0x98A86937EC8f07F23f01526eCCe969b538553444](https://ropsten.etherscan.io/address/0x98A86937EC8f07F23f01526eCCe969b538553444)
 
+HashtagList: [0xb42C0283De4b38c453CB87BBcF10AE24584B6e8a](https://ropsten.etherscan.io/address/0xb42C0283De4b38c453CB87BBcF10AE24584B6e8a)
+
 
 
