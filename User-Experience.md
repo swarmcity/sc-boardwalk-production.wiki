@@ -7,7 +7,7 @@ Swarm City [is a] decentralized commerce platform [that allows] ....(2 adjective
 
 ### User Roles
 **Seeker**
-* The user who wants a service or product is called a Seeker
+* The user who wants a service or product is called a Seeker, the seeker makes bids on offers
 
 **Provider**
 * The person who replies to the seeker who has something to offer is called a provider
