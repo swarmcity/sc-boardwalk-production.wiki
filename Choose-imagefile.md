@@ -19,7 +19,7 @@ The page allows the user to upload an avatar, crop and rotate it.
      * Route: [password warning/](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-warning)
 
 * button new image
-      * text: "choose another image file"
-      * blue bold small
+     * text: "choose another image file"
+     * blue bold small
 
 
