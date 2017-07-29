@@ -19,4 +19,4 @@ The page allows the user to choose an avatar or to skip this step
 * Text
      * Text: "skip for now"
      * blue color
-     * Route: [password warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/pasword-warning)
+     * Route: [password warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-warning)
