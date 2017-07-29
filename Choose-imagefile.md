@@ -7,7 +7,7 @@ The page allows the user to upload an avatar, crop and rotate it.
 [invision](https://projects.invisionapp.com/d/main#/console/11599889/245060108)
 
 * X Button
-      * Route: [Choose avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/choose-avatar)
+     * Route: [Choose avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/choose-avatar)
 
 ====DESCRIPTION IS MISSING====
 
