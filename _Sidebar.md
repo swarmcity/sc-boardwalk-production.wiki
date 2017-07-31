@@ -45,8 +45,8 @@
 * [Show private Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/Show-private-key)
 * [Email Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Email-Success)
 * [Download Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Download-success)
-* [`<Display-JSON-Upload>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-JSON-Upload)
-* [`<Display-Upload-File>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Upload-File)
+* [`<display-json-upload>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-JSON-Upload)
+* [`<display-upload-file>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Upload-File)
 
 ### Convert ARC
 * [Convert ARC](https:/)
