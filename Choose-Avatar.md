@@ -14,7 +14,7 @@ The page allows the user to choose an avatar or to skip this step
 
 * Button
      * Text: "choose an image file"
-     * Route: [choose-imagefile/](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-imagefile)
+     * Route: [resize-avatar/](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar)
 
 * Text
      * Text: "skip for now"
