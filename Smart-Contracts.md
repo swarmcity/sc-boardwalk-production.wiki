@@ -16,7 +16,7 @@ TokenController: [0x69e5DA6904f73dfa845648e1991Ad1DcC780F874](https://etherscan.
 
 ARCToken: [0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5](https://etherscan.io/address/0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5)
 
-IPFSEvents: [0x7433c7c768be4025ab791fb7b2942c3d9e309f3e](https://etherscan.io/address/0x7433c7c768be4025ab791fb7b2942c3d9e309f3e)
+IPFSProxy: [0x7433c7c768be4025ab791fb7b2942c3d9e309f3e](https://etherscan.io/address/0x7433c7c768be4025ab791fb7b2942c3d9e309f3e)
 
 SimpleDealFactory: 
 
@@ -41,5 +41,6 @@ ARCToken: [0x98A86937EC8f07F23f01526eCCe969b538553444](https://ropsten.etherscan
 
 HashtagList: [0xb42C0283De4b38c453CB87BBcF10AE24584B6e8a](https://ropsten.etherscan.io/address/0xb42C0283De4b38c453CB87BBcF10AE24584B6e8a)
 
+IPFSProxy: [0x5a0af0da223ff03a00e02121c5825a2b81ca7424](https://ropsten.etherscan.io/address/0x5a0af0da223ff03a00e02121c5825a2b81ca7424)
 
 
