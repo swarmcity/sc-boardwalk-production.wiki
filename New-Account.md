@@ -1,6 +1,6 @@
 Flow Chart
 
-![](http://i.imgur.com/cLJ2IPi.png)
+![](http://i.imgur.com/LM2MrDV.png)
 
 
 * [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
@@ -9,7 +9,7 @@ Flow Chart
 * [JSON-File](https://github.com/swarmcity/sc-boardwalk-production/wiki/JSON-File)
 * [Stop Signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 * [Choose Avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/choose-avatar)
-* [Choose Imagefile](https://github.com/swarmcity/sc-boardwalk-production/wiki/choose-imagefile)
+* [Resize Avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar)
 * [Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
 * [Password Warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warning)
 * [Choose Password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
