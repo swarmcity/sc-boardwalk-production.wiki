@@ -18,9 +18,6 @@ ARCToken: [0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5](https://etherscan.io/addr
 
 IPFSProxy: [0x7433c7c768be4025ab791fb7b2942c3d9e309f3e](https://etherscan.io/address/0x7433c7c768be4025ab791fb7b2942c3d9e309f3e)
 
-SimpleDealFactory: 
-
-Parameters: 
 
 
 
