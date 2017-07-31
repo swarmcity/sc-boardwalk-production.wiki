@@ -1,5 +1,5 @@
-* Route: /choose-imagefile
-* File Name: choose-imagefile.html
+* Route: /resize-avatar
+* File Name: resize-avatar.html
 
 The page allows the user to upload an avatar, crop and rotate it.
 
