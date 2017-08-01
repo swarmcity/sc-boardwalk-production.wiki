@@ -48,7 +48,7 @@
 * [`<display-json-upload>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-JSON-Upload)
 * [`<display-upload-file>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Upload-File)
 
-### Convert ARC
+### [Convert ARC](https://github.com/swarmcity/sc-boardwalk-production/wiki/Convert-ARC)
 * [Convert ARC](https:/)
 * [ARC Balance](https:/)
 * [Confirm Conversion](https:/)
