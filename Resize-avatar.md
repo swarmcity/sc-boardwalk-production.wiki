@@ -3,7 +3,7 @@
 
 The page allows the user to upload an avatar, crop and rotate it.
 
-![](http://i.imgur.com/36Hjtlg.png)
+![](http://i.imgur.com/hbb8HB4.png)
 [invision](https://projects.invisionapp.com/d/main#/console/11599889/245060108)
 
 * image cropper 
