@@ -11,7 +11,7 @@ The page allows the user to upload an avatar, crop and rotate it.
      * drag on the imager to pan
 
 * text: 
-     * "drag to move - pinch to zoom"
+     * MOBILE: "Pinch to zoom - drag to move" / DESKTOP: "Scroll to zoom - drag to move"
      * black letters, bold
 
 * X Button
