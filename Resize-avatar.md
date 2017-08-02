@@ -7,9 +7,11 @@ The page allows the user to upload an avatar, crop and rotate it.
 [invision](https://projects.invisionapp.com/d/main#/console/11599889/245060108)
 
 * image cropper 
+     * pinch on the image to zoom
+     * drag on the imager to pan
 
 * text: 
-     * "scroll to move - drag to zoom"
+     * "drag to move - pinch to zoom"
      * black letters, bold
 
 * X Button
@@ -21,5 +23,8 @@ The page allows the user to upload an avatar, crop and rotate it.
 * button new image
      * text: "choose another image file"
      * blue bold small
+
+* rotate button
+     * One click rotates the image by 90 degrees 
 
 
