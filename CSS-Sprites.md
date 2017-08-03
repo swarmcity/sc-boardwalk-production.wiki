@@ -137,13 +137,13 @@ x:252px | y:162px
 ****
 
 ### Swarm City logo
-**grey4 _(size=108x54px)_**
+**grey4 _(!size 108x54px)_**
 x:108px | y:108px
 
 ****
 
 ### Default avatar
-**grey4 _(size=72x72px)_**
+**grey4 _(!size 72x72px)_**
 x:108px | y:162px
 
 ****
