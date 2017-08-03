@@ -40,7 +40,7 @@ x:54px | y:54px
 x:54px | y:108px
 
 **white (small)**
-x:108px | y:234px
+x:144px | y:234px
 
 **grey4 (small)**
 x:180px | y:234px
