@@ -1,5 +1,5 @@
 # Sprite
-A sprite is used to hold and show all the icons in the app. The icons are created on a grid of 9px squares. There are 3 sizes in which icons will appear: 54x54 | 36x36 | 18x18 px. Colours are based on the Swarm City colours.
+A sprite is used to hold and show all the icons in the app. The icons are created on a grid of 9px squares. There are 3 sizes in which icons will appear: 54x54 (normal) | 36x36 (small) | 18x18 (smallest) px. Colours are based on the Swarm City colours.
 
 2 files are available:
 - SwarmCity-Sprite-normal.png
@@ -11,29 +11,58 @@ A sprite is used to hold and show all the icons in the app. The icons are create
 ## Coordinates:
 Below you'll find the coordinates of each icon on 'SwarmCity-Sprite-normal.png'. (To find the coordinates of 'SwarmCity-Sprite-doublesize.png', just do these x2). They mark the top left corner of the icon. 
 
+### V-mark
+**grey4**
+X:0px - y:0px
 
-**V-mark grey4**
-x:0px
-y:0px
-
-**V-mark blue**
+**blue (normal)**
 x:0px
 y:54px
 
-**V-mark green**
+**green (normal)**
 x:0px
 y:108px
 
-**V-mark red**
+**red (normal)**
 x:0px
 y:162px
 
-**V-mark white**
+**white (normal)**
 x:0px
 y:216px
 
+****
+
+### X-mark
+**grey4 (normal)**
+x:54px
+y:0px
+
+**grey3 (normal)**
+x:54px
+y:54px
+
+**white (normal)**
+x:54px
+y:108px
+
+**white (small)**
+x:108px
+y:234px
+
+**grey4 (small)**
+x:180px
+y:234px
+
+**grey3 (small)**
+x:216px
+y:234px
 
 
 ****
-x:
-y:
+
+### Arrow left
+**grey3 (normal)**
+x:54px
+y:162px
+
