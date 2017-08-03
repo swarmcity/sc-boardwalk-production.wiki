@@ -13,56 +13,44 @@ Below you'll find the coordinates of each icon on 'SwarmCity-Sprite-normal.png'.
 
 ### V-mark
 **grey4**
-X:0px - y:0px
+X:0px | y:0px
 
 **blue (normal)**
-x:0px
-y:54px
+x:0px | y:54px
 
 **green (normal)**
-x:0px
-y:108px
+x:0px | y:108px
 
 **red (normal)**
-x:0px
-y:162px
+x:0px | y:162px
 
 **white (normal)**
-x:0px
-y:216px
+x:0px | y:216px
 
 ****
 
 ### X-mark
 **grey4 (normal)**
-x:54px
-y:0px
+x:54px | y:0px
 
 **grey3 (normal)**
-x:54px
-y:54px
+x:54px | y:54px
 
 **white (normal)**
-x:54px
-y:108px
+x:54px | y:108px
 
 **white (small)**
-x:108px
-y:234px
+x:108px | y:234px
 
 **grey4 (small)**
-x:180px
-y:234px
+x:180px | y:234px
 
 **grey3 (small)**
-x:216px
-y:234px
-
+x:216px | y:234px
 
 ****
 
 ### Arrow left
 **grey3 (normal)**
-x:54px
-y:162px
+x:54px | y:162px
 
