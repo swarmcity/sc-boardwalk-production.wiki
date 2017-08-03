@@ -6,7 +6,7 @@ A sprite is used to hold and show all the icons in the app. The icons are create
 - SwarmCity-Sprite-doublesize.png
 
 
-![Swarm City Sprite](http://i.imgur.com/L1z6KFA.png)
+![Swarm City Sprite](http://i.imgur.com/9X3GI86.png)
 
 ## Coordinates:
 Below you'll find the coordinates of each icon on 'SwarmCity-Sprite-normal.png'. (To find the coordinates of 'SwarmCity-Sprite-doublesize.png', just do these x2). They mark the top left corner of the icon. 
@@ -56,6 +56,11 @@ x:54px | y:162px
 
 **grey3 (small)**
 x:180px | y:198px
+****
+
+### Arrow up (=upload)
+**white (small)**
+x:108px | y:234px
 
 ****
 
@@ -92,3 +97,55 @@ x:162px | y:0px
 ### Refresh
 **blue (normal)**
 x:162px | y:54px
+
+****
+
+### Next
+**blue (normal)**
+x:216px | y:0px
+
+**blue (small)**
+x:252px | y:198px
+
+****
+
+### Image rotate
+**blue (normal)**
+x:216px | y:54px
+
+****
+
+### Chat
+**blue (normal)**
+x:216px | y:108px
+
+****
+
+### Eyeball
+**grey4 (small)**
+x:180px | y:162px
+
+****
+
+### Globe
+**grey4 (small)**
+x:216px | y:162px
+
+****
+### Locationmarker
+**grey4 (small)**
+x:252px | y:162px
+
+****
+
+### Swarm City logo
+**grey4 _(size=108x54px)_**
+x:108px | y:108px
+
+****
+
+### Default avatar
+**grey4 _(size=72x72px)_**
+x:108px | y:162px
+
+****
