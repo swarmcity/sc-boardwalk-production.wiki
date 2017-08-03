@@ -1,9 +1,7 @@
 # Sprite
 A sprite is used to hold and show all the icons in the app. The icons are created on a grid of 9px squares. There are 3 sizes in which icons will appear: 54x54 (normal) | 36x36 (small) | 18x18 (mini) px. Colours are based on the Swarm City colours.
 
-2 files are available:
-- SwarmCity-Sprite-normal.png
-- SwarmCity-Sprite-doublesize.png
+Following an article by Andreas Norman (https://www.andreasnorman.com/how-to-easily-create-image-sprites-for-retina-displays/), we've made 2 files available: 'SwarmCity-Sprite-normal.png' and 'SwarmCity-Sprite-doublesize.png'.
 
 
 ![Swarm City Sprite](http://i.imgur.com/9X3GI86.png)
