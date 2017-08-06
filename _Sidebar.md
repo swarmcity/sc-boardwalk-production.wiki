@@ -8,6 +8,7 @@
 * [Review and Kick Off Meeting Agenda](https://github.com/swarmcity/sc-boardwalk-production/wiki/Review-&-Kick-Off-Meetings)
 * [Routing Table](https://github.com/swarmcity/sc-boardwalk-production/wiki/Routing-Table)
 * [Smart Contracts](https://github.com/swarmcity/sc-boardwalk-production/wiki/Smart-Contracts)
+* [Roadmap](https://github.com/swarmcity/sc-boardwalk-production/wiki/Roadmap)
 
 # UX UI
 * [User Experience](https://github.com/swarmcity/sc-boardwalk-production/wiki/User-Experience)
