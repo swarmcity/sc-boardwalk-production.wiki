@@ -2,12 +2,15 @@
 Swarm City style uses several colours to form its brand identity. 
 
 **--sc-yellow (#EFD96F)**
+
 **--sc-blue (#24B1FF)**
+
 **--sc-red (#F55858)**
 
 
 
-
+****
+****
 
 # Typography 
 Below is a list of all typographic styles used throughout the app, with their according mixin. They can each be used in left-, right- or center alignement. A color will be added in the specific mixin of that display/page.
