@@ -7,9 +7,6 @@ Swarm City style uses several colours to form its brand identity.
 
 **--sc-red (#F55858)**
 
-
-
-****
 ****
 
 # Typography 
@@ -23,9 +20,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * letter-spacing: 0;
 * line-height: 36px;
 
-***
-
-
 
 ![H2 in Montserrat](http://i.imgur.com/lVXQcJr.png)
 
@@ -34,7 +28,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 28px;
 * letter-spacing: 0;
 * line-height: 36px;
-***
 
 
 
@@ -45,7 +38,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 26px;
 * letter-spacing: 0px;
 * line-height: 32px;
-***
 
 
 
@@ -56,7 +48,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 22px;
 * letter-spacing: 0;
 * line-height: 27px;
-***
 
 
 
@@ -67,7 +58,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 16px;
 * letter-spacing: 0;
 * line-height: 19px;
-***
 
 
 
@@ -78,7 +68,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 16px;
 * letter-spacing: 0;
 * line-height: 19px;
-***
 
 
 
@@ -89,7 +78,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 20px;
 * letter-spacing: 0;
 * line-height: 24px;
-***
 
 
 
@@ -100,7 +88,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 12px;
 * letter-spacing: 0;
 * line-height: 15px;
-***
 
 
 
@@ -111,7 +98,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 12px;
 * letter-spacing: 0;
 * line-height: 15px;
-***
 
 
 
@@ -122,7 +108,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 10px;
 * letter-spacing: 0;
 * line-height: 13px;
-***
 
 
 
@@ -133,7 +118,6 @@ Below is a list of all typographic styles used throughout the app, with their ac
 * font-size: 10px;
 * letter-spacing: 0;
 * line-height: 13px;
-***
 
 
 
