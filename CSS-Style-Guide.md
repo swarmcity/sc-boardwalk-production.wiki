@@ -68,4 +68,59 @@ Below is a list of all typographic styles used throughout the app, with their ac
 
 
 
+![body-detail in Montserrat](http://i.imgur.com/n3poh49.png)
+
+@apply(--body-detail);
+* font-family: Montserrat-ExtraLight;
+* font-size: 20px;
+* letter-spacing: 0;
+* line-height: 24px;
+***
+
+
+
+![small-light in Montserrat](http://i.imgur.com/BGVE78T.png)
+
+@apply(--small-light);
+* font-family: Montserrat-Light;
+* font-size: 12px;
+* letter-spacing: 0;
+* line-height: 15px;
+***
+
+
+
+![small-bold in Montserrat](http://i.imgur.com/V6oZ3nb.png)
+
+@apply(--small-bold);
+* font-family: Montserrat-Bold;
+* font-size: 12px;
+* letter-spacing: 0;
+* line-height: 15px;
+***
+
+
+
+![smallest-light in Montserrat](http://i.imgur.com/gbTt4mZ.png)
+
+@apply(--smallest-light);
+font-family: Montserrat-Light;
+font-size: 10px;
+letter-spacing: 0;
+line-height: 13px;
+***
+
+
+
+![smallest-bold in Montserrat](http://i.imgur.com/Aaecb9C.png)
+
+@apply(--smallest-bold);
+* font-family: Montserrat-Bold;
+* font-size: 10px;
+* letter-spacing: 0;
+* line-height: 13px;
+***
+
+
+
 
