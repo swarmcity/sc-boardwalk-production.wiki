@@ -19,6 +19,25 @@ Swarm City style uses several colours to form its brand identity.
 ![sc-red2](http://i.imgur.com/1xAqLzu.png)
 **--sc-red2 (#D0021B)**
 
+![sc-white](http://i.imgur.com/TYeKGPK.png)
+**--sc-white (#FAFAFA)**
+
+![sc-grey1](http://i.imgur.com/qdSuFWb.png)
+**--sc-grey1 (#F2F2F2)**
+
+![sc-grey2](http://i.imgur.com/RfsTnyW.png)
+**--sc-grey2 (#F55858)**
+
+![sc-grey3](http://i.imgur.com/9YM0nIp.png)
+**--sc-grey3 (#BFBFBF)**
+
+![sc-grey4](http://i.imgur.com/nPEBvAV.png)
+**--sc-grey4 (#333333)**
+
+![sc-grey5](http://i.imgur.com/VKrtiVQ.png)
+**--sc-grey5 (#191919)**
+
+
 ****
 
 # Typography 
