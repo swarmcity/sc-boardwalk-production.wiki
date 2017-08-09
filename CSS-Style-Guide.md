@@ -1,18 +1,8 @@
 # Colors 
 Swarm City style uses several colours to form its brand identity. 
 
-![SC-yellow](http://i.imgur.com/Dlr1Bgc.png)
-
 **--sc-yellow (#EFD96F)**
-
-
-![SC-blue](http://i.imgur.com/2JtCx60.png)
-
 **--sc-blue (#24B1FF)**
-
-
-![SC-red](http://i.imgur.com/T5ENJXa.png)
-
 **--sc-red (#F55858)**
 
 
