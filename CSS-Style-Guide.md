@@ -104,10 +104,10 @@ Below is a list of all typographic styles used throughout the app, with their ac
 ![smallest-light in Montserrat](http://i.imgur.com/gbTt4mZ.png)
 
 @apply(--smallest-light);
-font-family: Montserrat-Light;
-font-size: 10px;
-letter-spacing: 0;
-line-height: 13px;
+* font-family: Montserrat-Light;
+* font-size: 10px;
+* letter-spacing: 0;
+* line-height: 13px;
 ***
 
 
