@@ -4,7 +4,7 @@ Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-prod
 * [typography](#typography)
 * [Interface elements](#interface-elements)
 
-# Colors 
+### Colors 
 Swarm City style uses several colours to form its brand identity. 
 
 ![sc-yellow](http://i.imgur.com/GQknq9A.png)
@@ -46,7 +46,7 @@ Swarm City style uses several colours to form its brand identity.
 
 ****
 
-# Typography 
+### Typography 
 Below is a list of all typographic styles used throughout the app, with their according mixin. They can each be used in left-, right- or center alignement. A color will be added in the specific mixin of that display/page.
 
 ![H1 in Montserrat](http://i.imgur.com/ahkCxQz.png)
