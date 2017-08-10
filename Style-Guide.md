@@ -38,11 +38,11 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![H1 in Montserrat](http://i.imgur.com/ahkCxQz.png)
 
-@apply(--main-title1);
+`@apply(--main-title1);
 * font-family: Montserrat-Bold;
 * font-size: 35px;
 * letter-spacing: 0;
-* line-height: 36px;
+* line-height: 36px;`
 
 
 ![H2 in Montserrat](http://i.imgur.com/lVXQcJr.png)
