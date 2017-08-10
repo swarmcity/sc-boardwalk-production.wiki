@@ -2,6 +2,7 @@ Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-prod
 
 * [colours](#Colours)
 * [typography](#typography)
+* [icons](#icons)
 * [Interface elements](#interface-elements)
 
 ***
@@ -141,6 +142,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 * letter-spacing: 0;
 * line-height: 13px;
 
+***
 
-
+## Icons 
 
