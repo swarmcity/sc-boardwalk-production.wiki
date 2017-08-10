@@ -49,7 +49,7 @@ Swarm City style uses several colours to form its brand identity.
 ****
 
 ### Typography 
-Below is a list of all typographic styles used throughout the app, with their according mixin. They can each be used in left-, right- or center alignement. A color will be added in the specific mixin of that display/page.
+Below is a list of all typographic styles used in Swarm City (with their according mixin). They all use the [Montserrat-font](https://fonts.google.com/specimen/Montserrat) can each be used in left-, right- or center alignement. A color will be added in the specific mixin of that display/page.
 
 ![H1 in Montserrat](http://i.imgur.com/ahkCxQz.png)
 
