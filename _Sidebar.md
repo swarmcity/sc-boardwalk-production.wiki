@@ -12,9 +12,9 @@
 
 # UX UI
 * [User Experience](https://github.com/swarmcity/sc-boardwalk-production/wiki/User-Experience)
+* [Style Guide](https://github.com/swarmcity/sc-boardwalk-production/wiki/Style-Guide)
 * [CSS Animations](https://github.com/swarmcity/sc-boardwalk-production/wiki/CSS-Animations)
 * [CSS Sprites](https://github.com/swarmcity/sc-boardwalk-production/wiki/CSS-Sprites)
-* [Style Guide](https://github.com/swarmcity/sc-boardwalk-production/wiki/Style-Guide)
 
 # Site
 ### [Entry](https://github.com/swarmcity/sc-boardwalk-production/wiki/Entry)
