@@ -1,28 +1,28 @@
 Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-production/wiki/User-Experience), the elements below express the visual style of Swarm City. Find the css-information in each specific topic.
 
-* [colors](#Colors)
+* [colours](#Colours)
 * [typography](#typography)
 * [Interface elements](#interface-elements)
 
 ***
 
-### Colors 
-Swarm City style uses several colours to form its brand identity. 
+### Colours 
+Swarm City style uses several colours to form its brand identity. The primary and secondary tones are most decisive, the additional colours are mostly used for small details / copy.
 
-![sc-yellow](http://i.imgur.com/GQknq9A.png)
-**--sc-yellow (#EFD96F)**
+![All Swarm City colors](http://i.imgur.com/aPF30uy.png)
 
-![sc-blue](http://i.imgur.com/QCrKS3v.png)
-**--sc-blue (#24B1FF)**
+**Primary tone**
+sc-yellow: #EFD96F
+sc-blue: #24B1FF
 
-![sc-green](http://i.imgur.com/BxlzsLo.png)
-**--sc-green (#7AD69C)**
+**Secondary tone**
+sc-green: #7AD69C
+sc-red (#F55858)
 
 ![sc-green2](http://i.imgur.com/mHWO2WD.png)
 **--sc-green2 (#23B460)**
 
-![sc-red](http://i.imgur.com/qdSuFWb.png)
-**--sc-red (#F55858)**
+
 
 ![sc-red2](http://i.imgur.com/1xAqLzu.png)
 **--sc-red2 (#D0021B)**
