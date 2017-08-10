@@ -155,8 +155,7 @@ Following an article by Andreas Norman (https://www.andreasnorman.com/how-to-eas
 
 ![Swarm City Sprite](http://i.imgur.com/9X3GI86.png)
 
-## Coordinates:
-Below you'll find the coordinates of each icon on 'SwarmCity-Sprite-normal.png'. (To find the coordinates of 'SwarmCity-Sprite-doublesize.png', just do these x2). They mark the top left corner of the icon. 
+Below you'll find the **coordinates** of each icon on 'SwarmCity-Sprite-normal.png'. (To find the coordinates of 'SwarmCity-Sprite-doublesize.png', just do these x2). They mark the top left corner of the icon. 
 
 ### V-mark
 **grey4**
