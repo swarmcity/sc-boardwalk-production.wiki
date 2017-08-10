@@ -159,20 +159,15 @@ Following an article by Andreas Norman (https://www.andreasnorman.com/how-to-eas
 Below you'll find the **coordinates** of each icon on 'SwarmCity-Sprite-normal.png'. (To find the coordinates of 'SwarmCity-Sprite-doublesize.png', just do these x2). They mark the top left corner of the icon. 
 
 ### V-mark
-**grey4**
-X:0px | y:0px
+* **grey4** X:0px | y:0px
 
-**blue (normal)**
-x:0px | y:54px
+* **blue (normal)** x:0px | y:54px
 
-**green (normal)**
-x:0px | y:108px
+* **green (normal)** x:0px | y:108px
 
-**red (normal)**
-x:0px | y:162px
+* **red (normal)** x:0px | y:162px
 
-**white (normal)**
-x:0px | y:216px
+* **white (normal)** x:0px | y:216px
 
 
 ### X-mark
