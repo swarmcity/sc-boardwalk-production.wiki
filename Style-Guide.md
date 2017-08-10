@@ -6,7 +6,7 @@ Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-prod
 
 ***
 
-### Colours 
+## Colours 
 Swarm City style uses several colours to form its brand identity. The primary and secondary tones are most decisive, the additional colours are mostly used for small details / copy.
 
 ![All Swarm City colors](http://i.imgur.com/aPF30uy.png)
@@ -31,7 +31,7 @@ Swarm City style uses several colours to form its brand identity. The primary an
 
 ****
 
-### Typography 
+## Typography 
 Below is a list of all typographic styles used in Swarm City (with their according mixin). They all use the [Montserrat-font](https://fonts.google.com/specimen/Montserrat). They can each be used in left-, right- or center alignement. A color will be added in the specific mixin of that display/page.
 
 ![H1 in Montserrat](http://i.imgur.com/ahkCxQz.png)
