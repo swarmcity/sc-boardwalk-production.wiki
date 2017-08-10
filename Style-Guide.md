@@ -1,4 +1,4 @@
-Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-production/wiki/User-Experience), the elements below express the visual style of Swarm City.
+Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-production/wiki/User-Experience), the elements below express the visual style of Swarm City. Find the css-information in each specific topic.
 
 * [colors](#Colors)
 * [typography](#typography)
