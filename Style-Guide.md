@@ -17,8 +17,8 @@ Swarm City style uses several colours to form its brand identity. The primary an
 
 **Secondary tone**
 * sc-green: #7AD69C
-* sc-red (#F55858)
-*sc-grey4: #333333
+* sc-red: #F55858
+* sc-grey4: #333333
 
 **Additional colours**
 * sc-white: #FAFAFA
