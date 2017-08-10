@@ -1,7 +1,8 @@
 Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-production/wiki/User-Experience), the elements below determine the visual style of Swarm City.
-* ![colors] (#colors)
-* ![typography] (#typography)
-* Interface elements
+
+* [colors](#Colors)
+* [typography](#typography)
+* [Interface elements](#interface-elements)
 
 # Colors 
 Swarm City style uses several colours to form its brand identity. 
