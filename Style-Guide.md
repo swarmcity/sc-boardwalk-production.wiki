@@ -174,7 +174,6 @@ x:0px | y:162px
 **white (normal)**
 x:0px | y:216px
 
-****
 
 ### X-mark
 **grey4 (normal)**
@@ -195,21 +194,16 @@ x:180px | y:234px
 **grey3 (small)**
 x:216px | y:234px
 
-****
-
 ### Arrow left
 **grey3 (normal)**
 x:54px | y:162px
 
 **grey3 (small)**
 x:180px | y:198px
-****
 
 ### Arrow up (=upload)
 **white (small)**
 x:108px | y:234px
-
-****
 
 ### Logout
 **grey3 (normal)**
@@ -218,8 +212,6 @@ x:54px | y:216px
 **grey3 (small)**
 x:216px | y:198px
 
-****
-
 ### Reply
 **blue (normal)**
 x:108px | y:0px
@@ -227,25 +219,17 @@ x:108px | y:0px
 **grey4 (mini)**
 x:270px | y:0px
 
-****
-
 ### Alert
 **blue (normal)**
 x:108px | y:54px
-
-****
 
 ### Plus
 **blue (normal)**
 x:162px | y:0px
 
-****
-
 ### Refresh
 **blue (normal)**
 x:162px | y:54px
-
-****
 
 ### Next
 **blue (normal)**
@@ -254,42 +238,29 @@ x:216px | y:0px
 **blue (small)**
 x:252px | y:198px
 
-****
-
 ### Image rotate
 **blue (normal)**
 x:216px | y:54px
-
-****
 
 ### Chat
 **blue (normal)**
 x:216px | y:108px
 
-****
-
 ### Eyeball
 **grey4 (small)**
 x:180px | y:162px
-
-****
 
 ### Globe
 **grey4 (small)**
 x:216px | y:162px
 
-****
 ### Locationmarker
 **grey4 (small)**
 x:252px | y:162px
 
-****
-
 ### Swarm City logo
 **grey4 _(!size 108x54px)_**
 x:108px | y:108px
-
-****
 
 ### Default avatar
 **grey4 _(!size 72x72px)_**
@@ -297,3 +268,35 @@ x:108px | y:162px
 
 ****
 
+## Animations
+
+Css animation are to be limited to transform, translate and opacity 
+
+* Position
+     * transform: translate(0px, 0px)
+
+* Scale
+     * transform: scale(0px, 0px)
+
+* Opacity
+     * opacity: 0.5
+
+
+* Animations are applied to html as an attribute, not as a class or id. The name always starts with animate, followed by a description of the animation and what is being animated.
+
+`<div {{animation-fadein-heading}}>Welcome to Animations<div>`
+
+* In the CSS we make a selector 
+
+`[fadeIn] {animation-name: fadeIn; animation: fadeIn 2s linear 0.5s 1 normal forwards;}`
+
+Animate for 2s duration, linear timing-function, 0.5s delay, 1 iteration-count, normal direction, forward fill-mode
+
+And now we can specify the keyframes 
+
+```
+@keyframes fadeIn {
+    0%   {opacity:0;}
+    100%  {opacity:100;}
+}
+```
