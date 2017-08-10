@@ -38,7 +38,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![H1 in Montserrat](http://i.imgur.com/ahkCxQz.png)
 
-``@apply(--main-title1);`
+`@apply(--main-title1);`
 * font-family: Montserrat-Bold;
 * font-size: 35px;
 * letter-spacing: 0;
@@ -57,7 +57,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![H3 in Montserrat](http://i.imgur.com/ZwCtIQf.png)
 
-@apply(--main-title3);
+`@apply(--main-title3);`
 * font-family: Montserrat-Bold;
 * font-size: 26px;
 * letter-spacing: 0px;
@@ -67,7 +67,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![H4 in Montserrat](http://i.imgur.com/LsYFLIT.png)
 
-@apply(--main-title4);
+`@apply(--main-title4);`
 * font-family: Montserrat-Bold;
 * font-size: 22px;
 * letter-spacing: 0;
@@ -77,7 +77,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![body in Montserrat](http://i.imgur.com/tk1eFoI.png)
 
-@apply(--body-default);
+`@apply(--body-default);`
 * font-family: Montserrat-Light;
 * font-size: 16px;
 * letter-spacing: 0;
@@ -87,7 +87,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![body-bold in Montserrat](http://i.imgur.com/TUCbFM6.png)
 
-@apply(--body-bold);
+`@apply(--body-bold);`
 * font-family: Montserrat-Bold;
 * font-size: 16px;
 * letter-spacing: 0;
@@ -97,7 +97,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![body-detail in Montserrat](http://i.imgur.com/n3poh49.png)
 
-@apply(--body-detail);
+`@apply(--body-detail);`
 * font-family: Montserrat-ExtraLight;
 * font-size: 20px;
 * letter-spacing: 0;
@@ -107,7 +107,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![small-light in Montserrat](http://i.imgur.com/BGVE78T.png)
 
-@apply(--small-light);
+`@apply(--small-light);`
 * font-family: Montserrat-Light;
 * font-size: 12px;
 * letter-spacing: 0;
@@ -117,7 +117,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![small-bold in Montserrat](http://i.imgur.com/V6oZ3nb.png)
 
-@apply(--small-bold);
+`@apply(--small-bold);`
 * font-family: Montserrat-Bold;
 * font-size: 12px;
 * letter-spacing: 0;
@@ -127,7 +127,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![smallest-light in Montserrat](http://i.imgur.com/gbTt4mZ.png)
 
-@apply(--smallest-light);
+`@apply(--smallest-light);`
 * font-family: Montserrat-Light;
 * font-size: 10px;
 * letter-spacing: 0;
@@ -137,7 +137,7 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 ![smallest-bold in Montserrat](http://i.imgur.com/Aaecb9C.png)
 
-@apply(--smallest-bold);
+`@apply(--smallest-bold);`
 * font-family: Montserrat-Bold;
 * font-size: 10px;
 * letter-spacing: 0;
