@@ -4,6 +4,7 @@ Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-prod
 * [Typography](#typography)
 * [Icons](#icons)
 * [Interface elements](#interface-elements)
+* [Animations](#animations)
 
 ***
 
