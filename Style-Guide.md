@@ -12,38 +12,21 @@ Swarm City style uses several colours to form its brand identity. The primary an
 ![All Swarm City colors](http://i.imgur.com/aPF30uy.png)
 
 **Primary tone**
-sc-yellow: #EFD96F
-sc-blue: #24B1FF
+* sc-yellow: #EFD96F
+* sc-blue: #24B1FF
 
 **Secondary tone**
-sc-green: #7AD69C
-sc-red (#F55858)
+* sc-green: #7AD69C
+* sc-red (#F55858)
+*sc-grey4: #333333
 
-![sc-green2](http://i.imgur.com/mHWO2WD.png)
-**--sc-green2 (#23B460)**
-
-
-
-![sc-red2](http://i.imgur.com/1xAqLzu.png)
-**--sc-red2 (#D0021B)**
-
-![sc-white](http://i.imgur.com/RfsTnyW.png)
-**--sc-white (#FAFAFA)**
-
-![sc-grey1](http://i.imgur.com/RfsTnyW.png)
-**--sc-grey1 (#F2F2F2)**
-
-![sc-grey2](http://i.imgur.com/TYeKGPK.png)
-**--sc-grey2 (#F55858)**
-
-![sc-grey3](http://i.imgur.com/9YM0nIp.png)
-**--sc-grey3 (#BFBFBF)**
-
-![sc-grey4](http://i.imgur.com/nPEBvAV.png)
-**--sc-grey4 (#333333)**
-
-![sc-grey5](http://i.imgur.com/VKrtiVQ.png)
-**--sc-grey5 (#191919)**
+**Additional colours**
+* sc-white: #FAFAFA
+* sc-grey1: #F2F2F2
+* sc-grey2: #F55858
+* sc-grey3: #BFBFBF
+* sc-green2: #23B460
+* sc-red2: #D0021B
 
 
 ****
