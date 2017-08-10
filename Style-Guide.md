@@ -10,7 +10,7 @@ Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-prod
 ## Colours 
 Swarm City style uses several colours to form its brand identity. The primary and secondary tones are most decisive, the additional colours are mostly used for small details / copy.
 
-![All Swarm City colors](http://i.imgur.com/aPF30uy.png)
+![All Swarm City colors](http://i.imgur.com/XJJSQKB.png)
 
 **Primary tone**
 * sc-yellow: #EFD96F
