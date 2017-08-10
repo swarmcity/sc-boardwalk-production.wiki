@@ -8,7 +8,7 @@ We show as little visual information as possible. Every visual element on a page
 
 
 ### One at a time
-We only confront the user with one visual message at a time. In order to avoid the feeling of being overwhelmed, we limit what we communicate to the user to a single visual message, that can often be summed up in a single sentence (e.g. ‘Answer this question’, ‘Choose an item to interact with’, …). Be doing so, we limited the amount of focus needed to navigate through the interface. 
+We only confront the user with one visual message at a time. In order to avoid the feeling of being overwhelmed, we limit what we communicate to the user to a single visual message, that can often be summed up in a single sentence (e.g. ‘Answer this question’, ‘Choose an item to interact with’, …). By doing so, we limited the amount of focus needed to navigate through the interface. 
 
 
 ### Go with the flow
