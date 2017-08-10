@@ -4,6 +4,8 @@ Combined with the [UX philosophy](https://github.com/swarmcity/sc-boardwalk-prod
 * [typography](#typography)
 * [Interface elements](#interface-elements)
 
+***
+
 ### Colors 
 Swarm City style uses several colours to form its brand identity. 
 
