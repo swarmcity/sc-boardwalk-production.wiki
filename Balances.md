@@ -1,21 +1,21 @@
-* Route: /new-here
-* File Name: new-here.html
+* Route: /balances
+* File Name: balances.html
 
 The page allows the user to make a choice between creating an account or restoring an account.
 
-![](http://i.imgur.com/RHV2D4H.png)
-[invision](https://projects.invisionapp.com/d/main#/console/11599889/244956799/preview)
+![](http://i.imgur.com/a9onGAM.png)
+[invision](https://projects.invisionapp.com/d/main#/console/11599889/244956772/preview)
 
-* Title
-     * Text: "You must bee new here"
+* X-button:
+     * Route: [Stop Converting](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-converting)
 
-* Sub Title
-     * Text: "No account was found. When you restore or create a new account, it's stored locally on your device."
+* Text:
+     * Black: "Your balances"
+     * Blue bold Large: "50 ARC"
+     * Black: "0.01 ETH"
+     * Black Bold: "The conversion rate is 1:1. You will receive 50 SWT when converting your ARC"
 
-* Button
-     * Text: "create account"
-     * Route: [choose-username/](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-username)
+* Button 
+     * Text: "Convert my ARC to SWT"
+     * Route: [Conversion](https://github.com/swarmcity/sc-boardwalk-production/wiki/Conversion)
 
-* Button
-     * Text: "restore account"
-     * Route: [restore-account/](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
