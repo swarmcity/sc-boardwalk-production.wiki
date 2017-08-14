@@ -23,5 +23,5 @@ The page shows the message that no ARC was found, and shows the address where AR
 * Reload Button
      * Route when ARC is detected: [Send ETH](https://github.com/swarmcity/sc-boardwalk-production/wiki/send-eth)
      * Route when no ARC is detected: [Send ARC](https://github.com/swarmcity/sc-boardwalk-production/wiki/send-arc)
-     * Route when no ARC is detected and ETH is detected: [Balances](https://github.com/swarmcity/sc-boardwalk-production/wiki/balances)
+     * Route when ARC is detected and ETH is detected: [Balances](https://github.com/swarmcity/sc-boardwalk-production/wiki/balances)
 
