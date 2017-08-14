@@ -6,6 +6,9 @@ The page shows the message that no ARC was found, and shows the address where AR
 ![](http://i.imgur.com/z4lEDMN.png)
 [invision](https://projects.invisionapp.com/d/main#/console/11599889/244956774/preview)
 
+* X-button
+     * Route: back to where user entered
+ 
 * Text
      * Text Bold Balck: "You don't have ARC in this wallet. Send ARC you want to convert to your address (shown below)."
      * Text Black: public key
