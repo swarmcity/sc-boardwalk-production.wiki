@@ -6,6 +6,8 @@ The page shows the message that no ETH was found, and shows the address where ET
 ![](http://i.imgur.com/lXEZJ5H.png)
 [invision](https://projects.invisionapp.com/d/main#/console/11599889/244956773/preview)
 
+* X- button: Route: [Stop Converting](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-converting)
+
 * Text
      * Text Bold Balck: "You don't have enough ETH to do this transaction. Send 0.01 ETH to your address (shown below)."
      * Text Black: public key
