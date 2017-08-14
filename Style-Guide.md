@@ -105,6 +105,17 @@ Below is a list of all typographic styles used in Swarm City (with their accordi
 
 
 
+![body-button in Montserrat](http://i.imgur.com/rL7Vcu4.png)
+
+`@apply(--body-detail);`
+* font-family: Montserrat;
+* font-weight: 700;
+* font-size: 18px;
+* letter-spacing: 0;
+* line-height: 22px;
+
+
+
 ![small-light in Montserrat](http://i.imgur.com/BGVE78T.png)
 
 `@apply(--small-light);`
