@@ -12,7 +12,7 @@ The page shows the message that no ETH was found, and shows the address where ET
      * Text Bold Balck: "You don't have enough ETH to do this transaction. Send 0.01 ETH to your address (shown below)."
      * Text Black: public key
 
-* Button:
+* Clickable link:
      * Blue, underlined: "Copy address"
 
 * Grey line
