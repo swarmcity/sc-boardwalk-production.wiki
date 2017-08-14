@@ -8,7 +8,7 @@ This page confirms the conversion was stopped and lets the user enter swarm.city
 
 * Text
      * black
-     * Text: "You stopped the conversion from ARC to SWT"
+     * Text: "You stopped the conversion from ARC to SWT."
 
 * Button
      * "enter swarm.city"
