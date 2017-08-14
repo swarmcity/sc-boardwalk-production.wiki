@@ -1,6 +1,6 @@
 Flow Chart
 
-![](http://i.imgur.com/mAKPrKi.png)
+![](http://i.imgur.com/leFgWR2.png)
 
 * [Send ARC](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-ARC)
 * [Send ETH](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-ETH)
