@@ -13,7 +13,7 @@ The page shows the message that no ARC was found, and shows the address where AR
      * Text Bold Balck: "You don't have ARC in this wallet. Send ARC you want to convert to your address (shown below)."
      * Text Black: public key
 
-* Button:
+* Clickable link:
      * Blue, underlined: "Copy address"
 
 * Grey line
