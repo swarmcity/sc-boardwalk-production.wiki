@@ -63,6 +63,18 @@
 * [Stop converting](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Converting)
 * [Conversion Stopped](https://github.com/swarmcity/sc-boardwalk-production/wiki/Conversion-stopped)
 
+### Token transfer
+* [Wallet view](https://github.com/swarmcity/sc-boardwalk-production/wiki/wallet-view)
+* [Shortcode](https://github.com/swarmcity/sc-boardwalk-production/wiki/shortcode)
+* [Send SWT](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-swt)
+* [Searching peer](https://github.com/swarmcity/sc-boardwalk-production/wiki/Searching-peer)
+* [Awaiting confirmation](https://github.com/swarmcity/sc-boardwalk-production/wiki/Awaiting-confirmation)
+* [Confirm Sending](https://github.com/swarmcity/sc-boardwalk-production/wiki/Confirm-sending)
+* [Awaiting transaction](https://github.com/swarmcity/sc-boardwalk-production/wiki/Awaiting-transaction)
+* [Receiving success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Receiving-success)
+* [Sending success](https://github.com/swarmcity/sc-boardwalk-production/wiki/sending-success)
+
+
 ### Deals
 * [New Deal](https:/)
 * [Unlock Account](https:/)
