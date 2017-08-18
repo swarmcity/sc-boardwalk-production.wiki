@@ -63,7 +63,7 @@
 * [Stop converting](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Converting)
 * [Conversion Stopped](https://github.com/swarmcity/sc-boardwalk-production/wiki/Conversion-stopped)
 
-### [Token transfer] (https://github.com/swarmcity/sc-boardwalk-production/wiki/token-transfer)
+### [Token transfer](https://github.com/swarmcity/sc-boardwalk-production/wiki/token-transfer)
 * [Wallet view](https://github.com/swarmcity/sc-boardwalk-production/wiki/wallet-view)
 * [Shortcode](https://github.com/swarmcity/sc-boardwalk-production/wiki/shortcode)
 * [Send SWT](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-swt)
