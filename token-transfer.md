@@ -1,4 +1,7 @@
-http://i.imgur.com/gGwClyv.png
+
+Flow Chart
+
+![](http://i.imgur.com/gGwClyv.png)
 
 
 * [Wallet view](https://github.com/swarmcity/sc-boardwalk-production/wiki/wallet-view)
