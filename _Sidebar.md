@@ -94,12 +94,12 @@
 * [Deal complete detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-complete-detail)
 * [Seeker payed out detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/seeker-payed-out-detail)
 * [Provider selected detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/provider-selected-detail)
-* [Accept deal](https://github.com/swarmcity/sc-boardwalk-production/wiki/xxx)
-* [No deal](https://github.com/swarmcity/sc-boardwalk-production/wiki/xxx)
-* [Explain unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/xxx)
-* [Reply processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/xxx)
-* [Provider in deal detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/xxx)
-* [Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/xxx)
+* [Accept deal](https://github.com/swarmcity/sc-boardwalk-production/wiki/accept-deal)
+* [No deal](https://github.com/swarmcity/sc-boardwalk-production/wiki/no-deal)
+* [Explain unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/explain-unlock)
+* [Reply processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/reply-processing)
+* [Provider in deal detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/provider-in-deal-detail)
+* [Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
 
 
 ### Profiles
