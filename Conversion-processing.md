@@ -21,6 +21,7 @@ The page shows the process of converting and will indicate on the state of each 
      * When a step is in progress, the V-mark is replaced by 3 dots
      * When the step is completed, the 3 dots gets replaced by a full white V-mark. The next-in-line step commences so gets the 3 dots next to it.
      * When all are completed, the btn with the next-symbol is enabled.
+     * see identical process https://projects.invisionapp.com/d/main#/console/11599889/244956721/preview
 
 * > Button
      * Disabled as long as the four steps are not done.
