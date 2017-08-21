@@ -16,7 +16,11 @@ The page shows the process of converting and will indicate on the state of each 
      * "Creating SWT"
      * "Received 50 SWT"
 
-* Next to each step there is a V, it is transparant as long as the step is not completed. When step is completed V is 100% white. When the step is processing, the three waiting dots replace the transparant V
+* showing the progress:
+     * all steps are visible, next to them a V-mark with 25% opacity. At the bottom, the next-btn is disabled.
+     * When a step is in progress, the V-mark is replaced by 3 dots
+     * When the step is completed, the 3 dots gets replaced by a full white V-mark. The next-in-line step commences so gets the 3 dots next to it.
+     * When all are completed, the btn with the next-symbol is enabled.
 
 * > Button
      * Disabled as long as the four steps are not done.
