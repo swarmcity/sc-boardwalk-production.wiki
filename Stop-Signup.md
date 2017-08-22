@@ -16,6 +16,6 @@ This page gives the user the opportunity to leave the process of creating an acc
 * **Sub Title**: "This can not be undone. All progress will be lost."
 
 * **(CLICKABLE) X-mark:**
-     * _Route_: back to previous pag**
+     * _Route_: back to previous pag
 * **(CLICKABLE) Icon Button Big, V-mark:**
      * _Route_: go to page where create user was started from
