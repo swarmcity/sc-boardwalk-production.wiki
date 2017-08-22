@@ -11,14 +11,11 @@ This page gives the user the opportunity to leave the process of creating an acc
 
 
 
-* Title
-     * "Do you want to stop creating your account?"
+* **Title:** "Do you want to stop creating your account?"
 
-* Sub Title
-     * "This can not be undone. All progress will be lost."
+* **Sub Title**: "This can not be undone. All progress will be lost."
 
-* Disagree Button
-     * Route: back to previous page
-
-* Agree Button
-     * Route: go to page where create user was started from
+* **(CLICKABLE) X-mark:**
+     * _Route_: back to previous pag**
+* **(CLICKABLE) Icon Button Big, V-mark:**
+     * _Route_: go to page where create user was started from
