@@ -1,5 +1,5 @@
 Flow Chart
-![](http://i.imgur.com/7cLTa9e.png)
+![](http://i.imgur.com/pvNSm4o.png)
 ![]()
 
 
@@ -14,7 +14,7 @@ Flow Chart
 * [Unselect provider](https://github.com/swarmcity/sc-boardwalk-production/wiki/unselect-provider)
 * [Cancel request](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
 * [Selection complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/selection-complete)
-* [Payout](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout)
+* [Payout detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-detail)
 * [Confirm payout](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
 * [Payout processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-processing)
 * [Error payout](https://github.com/swarmcity/sc-boardwalk-production/wiki/error-payout-processing)
