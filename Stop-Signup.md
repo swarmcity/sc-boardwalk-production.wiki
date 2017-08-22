@@ -22,11 +22,7 @@ This page contains:
 
 ***
 
-UX: 'Blue choiceview'-page
-
-Contains a big question with a subtext below. The user answers NO (X-icon) or YES (v-icon button). 
-
-Desktop expection:
-* align all elements towards the left
-* Title and subtitle have maxwidth to not fill the complete screen
+Extra non-visible design-info:
+* On desktop, align all elements towards the left
+* On desktop, the title and subtitle have a maxwidth to not fill the complete screen.
 
