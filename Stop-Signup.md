@@ -1,7 +1,7 @@
 This page gives the user the opportunity to leave the process of creating an account.
 
-* **Route: /stop-signup**
 * **File Name: stop-signup.html**
+* **_Route_: /stop-signup**
 
 ![Stop Signup - mobile](http://i.imgur.com/CVMaHOu.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244969687/preview)
