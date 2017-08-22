@@ -23,8 +23,9 @@ This page contains:
 ***
 
 UX:
-'Blue choiceview'-page: Big question with a subtext below. The user answers YES or NO with the icon and iconbuttons. 
+'Blue choiceview'-page: Big question with a subtext below. The user answers NO (X-icon) or YES (v-icon button). 
 
 Desktop expection:
 * align all elements towards the left
+* Title and subtitle have maxwidth to not fill the complete screen
 
