@@ -22,9 +22,9 @@ This page contains:
 
 ***
 
-UX:
+UX: 'Blue choiceview'-page
 
-'Blue choiceview'-page: Big question with a subtext below. The user answers NO (X-icon) or YES (v-icon button). 
+Contains a big question with a subtext below. The user answers NO (X-icon) or YES (v-icon button). 
 
 Desktop expection:
 * align all elements towards the left
