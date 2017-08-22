@@ -23,6 +23,7 @@ This page contains:
 ***
 
 UX:
+
 'Blue choiceview'-page: Big question with a subtext below. The user answers NO (X-icon) or YES (v-icon button). 
 
 Desktop expection:
