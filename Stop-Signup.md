@@ -9,7 +9,7 @@ This page gives the user the opportunity to leave the process of creating an acc
 ![Stop Signup - desktop](http://i.imgur.com/snOe8wD.png)
 
 
-
+This page contains:
 
 * **Title:** "Do you want to stop creating your account?"
 
@@ -19,3 +19,12 @@ This page gives the user the opportunity to leave the process of creating an acc
      * _Route_: back to previous pag
 * **(CLICKABLE) Icon Button Big, V-mark:**
      * _Route_: go to page where create user was started from
+
+***
+
+UX:
+'Blue choiceview'-page: Big question with a subtext below. The user answers YES or NO with the icon and iconbuttons. 
+
+Desktop expection:
+* align all elements towards the left
+
