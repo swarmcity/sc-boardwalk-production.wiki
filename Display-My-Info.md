@@ -3,11 +3,9 @@ This component shows the avatar, username and  balance of the current user. It's
 * **File Name: display-my-info.html**
 * **Appears on: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag), [Hashtaglist](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List), (more t.b.d.)...**
 
+![Avatarheader](http://i.imgur.com/v8NLs3C.png)
 
-
-![Avatarheader](http://i.imgur.com/jiYFlWt.png)
-
-This page contains:
+This component contains:
 
 * **(CLICKABLE) Avatar image (40px x 40px):**
      * _Route_: to profile (page yet to be made)
