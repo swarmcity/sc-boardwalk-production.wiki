@@ -19,19 +19,19 @@ This page contains:
 * **Big text button:** "Entere here" + "Boarwalk v2.0" (on hitting this button, a loading animation is played untill the app is loaded)
      * _Routing_: [Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)
 
-### WHITE part (all blue links)
-* [This is Swarm City](https://thisis.swarm.city)
-* [Support](http://swarmcitizens.org)
-* [FAQ](http://swarmcitizens.org/app.php/help/faq?sid=f4439589cebbcbfea36e2508ec12f155)
-* [Advisors](https://advisors.swarm.city)
+### WHITE part
+* **blue link:** [This is Swarm City](https://thisis.swarm.city)
+* **blue link:** [[Support](http://swarmcitizens.org)
+* **blue link:** [[FAQ](http://swarmcitizens.org/app.php/help/faq?sid=f4439589cebbcbfea36e2508ec12f155)
+* **blue link:** [[Advisors](https://advisors.swarm.city)
 
 ### GREY part
-* Bodytext (body-bold): "Find Swarm City on:"
-* [Facebook](https://www.facebook.com/groups/SwarmCity/)
-* [Discord](https://discord.gg/6CsYT64)
-* [Slack](https://swarm-slack-invite.herokuapp.com/)
-* [Medium](https://medium.com/swarm-city-times)
-* [Github](https://github.com/swarmcity)
-* [Twitter](https://twitter.com/swarmcitydapp)
-* [Youtube](https://www.youtube.com/channel/UCsHBWn_ytZ3xdMbTyYe5Ifg)
-* [Reddit](https://www.reddit.com/r/SwarmCity/)
+* **Bodytext (body-bold):** "Find Swarm City on:"
+* **grey link:** [[Facebook](https://www.facebook.com/groups/SwarmCity/)
+* **grey link:** [[Discord](https://discord.gg/6CsYT64)
+* **grey link:** [Slack](https://swarm-slack-invite.herokuapp.com/)
+* **grey link:** [Medium](https://medium.com/swarm-city-times)
+* **grey link:** [Github](https://github.com/swarmcity)
+* **grey link:** [Twitter](https://twitter.com/swarmcitydapp)
+* **grey link:** [Youtube](https://www.youtube.com/channel/UCsHBWn_ytZ3xdMbTyYe5Ifg)
+* **grey link:** [Reddit](https://www.reddit.com/r/SwarmCity/)
