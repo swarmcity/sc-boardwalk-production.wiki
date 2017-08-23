@@ -40,4 +40,5 @@ This page contains:
 ***
 
 Extra non-visible design-info:
+
 When hitting the 'enter-here' button with the next screen not ready yet, the button disappears and has a loading animation (3 dots) on the place where the button was.
