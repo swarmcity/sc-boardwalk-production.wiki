@@ -10,13 +10,13 @@ This component shows the avatar, username and  balance of the current user. It's
 This component contains:
 
 * **(CLICKABLE) Avatar image (40px x 40px):**
-     * _Route_: to profile (page yet to be made)
+     * _Route_: [Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
 
 * **(CLICKABLE) Username (small-bold - grey4):**
-     * _Route_: to profile (page yet to be made)
+     * _Route_: [Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
 
 * **(CLICKABLE) Balance of user (H4 - yellow):**
-     * _Route_: to wallet (page yet to be made)
+     * _Route_: Wallet (wiki-page to be made)
 
 ***
 
