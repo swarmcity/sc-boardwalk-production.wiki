@@ -1,6 +1,6 @@
 ![Avatarheader](http://i.imgur.com/v8NLs3C.png)
 
-This component shows the avatar, username and  balance of the current user. It's located in the same position on every page.
+This component shows the avatar, username and  balance of the current user. It's located in the same position (left-top corner) on every page.
 
 * **File Name: display-my-info.html**
 * **Appears on: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag), [Hashtaglist](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List), (more t.b.d.)...**
