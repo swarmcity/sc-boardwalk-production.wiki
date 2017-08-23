@@ -1,8 +1,3 @@
-
-
-
-
-![Avatarheader](http://i.imgur.com/v8NLs3C.png)
 ![Avatarheader](http://i.imgur.com/v8NLs3C.png)
 
 This component shows the avatar, username and  balance of the current user. It's located in the same position on every page.
