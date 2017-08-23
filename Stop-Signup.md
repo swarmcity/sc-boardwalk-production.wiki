@@ -8,6 +8,8 @@ This page gives the user the opportunity to leave the process of creating an acc
 
 ![Stop Signup - desktop](http://i.imgur.com/snOe8wD.png)
 
+***
+
 
 This page contains:
 
