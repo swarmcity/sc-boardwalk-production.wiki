@@ -28,7 +28,7 @@ This page contains:
 
 * **`<display-filter-list>`:** serves as a toggle to show/hide the slider within `<display-filter-list distance="{{distance}}" path="{{path}}" account="{{account}}">` > more info on the [display-distance-slider component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Distance-Slider)
      
-* **`<display-hashtag-list distance="[[distance]]" path="{{path}}" account="[[account]]">`**: 100% width, scrollable
+* **`<display-hashtag-list distance="[[distance]]" path="{{path}}" account="[[account]]">`:** > more info on the [display-hashtag-list component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
 
 
 
