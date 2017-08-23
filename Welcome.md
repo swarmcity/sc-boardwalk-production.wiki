@@ -42,3 +42,5 @@ This page contains:
 Extra non-visible design-info:
 
 When hitting the 'enter-here' button with the next screen not ready yet, the button disappears and has a loading animation (3 dots) on the place where the button was.
+
+On desktop, the elements in the yellow part are not centered: the logo+titles are aligned left and the button is aligned right. Display-language-selected is still in the same position. In the white part, the links are inline positioned.
