@@ -1,29 +1,41 @@
-* Route: /hashtag-list
-* File Name: page-hashtag-list.html
-
-
 The hashtag list presents a list of hashtags and for each hashtag the number of deals done is shown.
 
-![](http://i.imgur.com/shLzFgX.png)
+* **File Name: page-hashtag-list.html**
+* **_Route_: /hashtag-list**
+
+***
+### Without account:
+
+![Hashtaglist, no account - Mobile](http://i.imgur.com/UpSLQWb.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909869/preview)
 
+![Hashtaglist, no account - Desktop](http://i.imgur.com/V1xZAD1.png)
 
-* **My User Info**
-     * `<display-my-info>`
-     * Shown the html inside the component when the user has an account in local storage, otherwise hide the html 
-     * The component consists of a circular image, the user's name and the SWT balance. 
+### With account:
+![Hashtaglist - Mobile](http://i.imgur.com/DdUPAFD.png)
 
-* **Back Icon**
-     * Routing:  [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
+![Hashtaglist - Desktop](http://i.imgur.com/b9IC6ge.png)
 
-* **Filter List**
-     * Clicking the text link "Filter List" will show and hide the slider within `<display-distance-slider distance="{{distance}}" path="{{path}}" account="{{account}}">`
+
+***
+
+This page contains:
+
+* **`<display-my-info>`:** > more info on the [component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
+
+* **(CLICKABLE) Logout-icon (grey4, normal):** serves as a back-button
+     * _Routing_:  [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
+
+* **`<display-filter-list>`:** serves as a toggle to show/hide the slider within `<display-filter-list distance="{{distance}}" path="{{path}}" account="{{account}}">` > more info on the [component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Distance-Slider)
      
-* **Hashtag List**
-     * `<display-hashtag-list distance="[[distance]]" path="{{path}}" account="[[account]]">`
+* **`<display-hashtag-list distance="[[distance]]" path="{{path}}" account="[[account]]">`**: 100% width, scrollable
 
 
-### Hashtag Data
+
+***
+
+Hashtag Data
+
 
 ```
 {
@@ -36,3 +48,8 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 ```
 
 
+***
+
+Extra non-visible design-information
+* Sticky header. Contains of `<display-my-info>`, the logout-icon and `<display-filter-list>`. Header has the same bg as the total page. `<display-hashtag-list>` is 100% width, scrolls "under the header"
+* `<display-hashtag-list>` has a desktop-specific styling > more info on the [component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
