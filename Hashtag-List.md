@@ -4,14 +4,14 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 * **_Route_: /hashtag-list**
 
 ***
-### Without account:
+#### Without account:
 
 ![Hashtaglist, no account - Mobile](http://i.imgur.com/UpSLQWb.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909869/preview)
 
 ![Hashtaglist, no account - Desktop](http://i.imgur.com/V1xZAD1.png)
 
-### With account:
+#### With account:
 ![Hashtaglist - Mobile](http://i.imgur.com/DdUPAFD.png)
 
 ![Hashtaglist - Desktop](http://i.imgur.com/b9IC6ge.png)
