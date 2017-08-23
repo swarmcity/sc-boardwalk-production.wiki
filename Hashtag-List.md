@@ -23,7 +23,7 @@ This page contains:
 
 * **`<display-my-info>`:** > more info on the [display-my-info component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
 
-* **(CLICKABLE) Logout-icon (grey4, normal):** serves as a back-button
+* **(CLICKABLE) Logout-icon - grey4, normal:** serves as a back-button
      * _Routing_:  [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 
 * **`<display-filter-list>`:** serves as a toggle to show/hide the slider within `<display-filter-list distance="{{distance}}" path="{{path}}" account="{{account}}">` > more info on the [display-distance-slider component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Distance-Slider)
