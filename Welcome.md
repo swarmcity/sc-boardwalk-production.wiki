@@ -16,7 +16,7 @@ This page contains:
 * **Swarm City Logo**
 * **Uppertitle:** "Welcome to"
 * **Title:** "swarm.city"
-* **Big text button:** "Entere here" + "Boarwalk v2.0" (on hitting this button, a loading animation is played untill the app is loaded)
+* **Big text button:** "Entere here" + "Boarwalk v2.0" 
      * _Routing_: [Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)
 
 ### WHITE part
@@ -35,3 +35,9 @@ This page contains:
 * **grey link:** [Twitter](https://twitter.com/swarmcitydapp)
 * **grey link:** [Youtube](https://www.youtube.com/channel/UCsHBWn_ytZ3xdMbTyYe5Ifg)
 * **grey link:** [Reddit](https://www.reddit.com/r/SwarmCity/)
+
+
+***
+
+Extra non-visible design-info:
+When hitting the 'enter-here' button with the next screen not ready yet, the button disappears and has a loading animation (3 dots) on the place where the button was.
