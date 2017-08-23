@@ -21,12 +21,12 @@ The hashtag list presents a list of hashtags and for each hashtag the number of 
 
 This page contains:
 
-* **`<display-my-info>`:** > more info on the [component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
+* **`<display-my-info>`:** > more info on the [display-my-info component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
 
 * **(CLICKABLE) Logout-icon (grey4, normal):** serves as a back-button
      * _Routing_:  [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 
-* **`<display-filter-list>`:** serves as a toggle to show/hide the slider within `<display-filter-list distance="{{distance}}" path="{{path}}" account="{{account}}">` > more info on the [component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Distance-Slider)
+* **`<display-filter-list>`:** serves as a toggle to show/hide the slider within `<display-filter-list distance="{{distance}}" path="{{path}}" account="{{account}}">` > more info on the [display-distance-slider component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Distance-Slider)
      
 * **`<display-hashtag-list distance="[[distance]]" path="{{path}}" account="[[account]]">`**: 100% width, scrollable
 
@@ -52,4 +52,4 @@ Hashtag Data
 
 Extra non-visible design-information
 * Sticky header. Contains of `<display-my-info>`, the logout-icon and `<display-filter-list>`. Header has the same bg as the total page. `<display-hashtag-list>` is 100% width, scrolls "under the header"
-* `<display-hashtag-list>` has a desktop-specific styling > more info on the [component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
+* `<display-hashtag-list>` has a desktop-specific styling > more info on the [display-hashtag-list component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
