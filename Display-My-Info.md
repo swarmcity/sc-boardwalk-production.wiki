@@ -7,7 +7,28 @@ This component shows the avatar, username and  balance of the current user. It's
 
 ![Avatarheader](http://i.imgur.com/jiYFlWt.png)
 
+This page contains:
 
-* make a call to `<data-local-storage id="storage">`
+* **(CLICKABLE) Avatar image (40px x 40px):**
+     * _Route_: to profile (page yet to be made)
+
+* **(CLICKABLE) Username (small-bold - grey4):**
+     * _Route_: to profile (page yet to be made)
+
+* **(CLICKABLE) Balance of user (H4 - yellow):**
+     * _Route_: to wallet (page yet to be made)
+
+***
+
+Data connection:
+
+Make a call to `<data-local-storage id="storage">`
      * this.$.storage.accountExists() returns true or false if the account exists
      * If the account exists show the HTML if not hide it with dom-if
+
+***
+
+Extra non-visible design-info:
+None
+
+
