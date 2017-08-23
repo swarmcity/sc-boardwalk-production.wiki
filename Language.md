@@ -8,6 +8,8 @@ The page allows the user to change language, thepage is made up from a title and
 
 ![Languuage - Desktop](http://i.imgur.com/9CrwZMX.png)
 
+***
+This page contains:
 
 * **X-mark - Esc (grey4, size & positioning the same as on stop-signup)**
      * Routing:[Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
