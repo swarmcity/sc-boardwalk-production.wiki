@@ -81,7 +81,6 @@
 * [error request processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/error-request-processing)
 * [Open request detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/open-request-detail)
 * [Request reply](https://github.com/swarmcity/sc-boardwalk-production/wiki/request-reply)
-* [Reply processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/reply-processing)
 * [My request detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/my-request-detail)
 * [Select provider](https://github.com/swarmcity/sc-boardwalk-production/wiki/select-provider)
 * [Unselect provider](https://github.com/swarmcity/sc-boardwalk-production/wiki/unselect-provider)
