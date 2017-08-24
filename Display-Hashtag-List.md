@@ -1,6 +1,16 @@
-`<display-hashtag-list>`
+![display-hashtag-list](http://i.imgur.com/BR9Nl6p.png)
 
-![](http://i.imgur.com/fkQ2XcG.png)
+This component shows a list of hashtag with some extra info (= how many deals done) on these hashtags.
+
+* **File Name: display-hashtag-list.html**
+* **Appears on:[Hashtaglist](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)**
+
+***
+
+This component contains:
+* A repeater of hashtags
+* per hashtag:
+       * hashtagtitle (
 
 * Make a call to `<data-web3 id="web3">`
      * this.$.web3.hashtagList() returns an array of hash tags and the number of deals done for each
