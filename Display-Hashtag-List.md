@@ -10,7 +10,11 @@ This component shows a list of hashtag with some extra info (= how many deals do
 This component contains:
 * A repeater of hashtags
 * per hashtag:
-     * hashtagtitle (
+     * hashtagtitle (main-title2, grey4)
+     * extra info (small-light, grey3)
+     * (CLICKABLE) Next-icon (small, grey4) 
+
+***
 
 * Make a call to `<data-web3 id="web3">`
      * this.$.web3.hashtagList() returns an array of hash tags and the number of deals done for each
