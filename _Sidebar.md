@@ -119,6 +119,7 @@ ___
 * [Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
 
 ### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
+---
 ### [Create hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/create-hastag)
 
 
