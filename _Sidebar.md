@@ -101,6 +101,6 @@
 * [Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
 
 
-### Profiles
+### [Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/Profile)
 * [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
 * [User Profile]()
