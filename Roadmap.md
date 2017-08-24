@@ -1,7 +1,7 @@
 
 ### Terminal
-*** identity**
-*** easy token transfer**
+* identity
+* easy token transfer
 #### [Entry](https://github.com/swarmcity/sc-boardwalk-production/wiki/Entry)
 * [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 * [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language)
@@ -65,7 +65,7 @@
 * [Sending success](https://github.com/swarmcity/sc-boardwalk-production/wiki/sending-success)
 
 ### Boardwalk
-*** contextual reputation in commerce**
+* contextual reputation in commerce
 
 #### [Deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/deals)
 * [New Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request)
@@ -96,9 +96,9 @@
 
 
 ### Hashtag creation and management
-*** creation of more contexts**
+* creation of more contexts
 #### [Create hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/create-hastag)
 ### Hives creation and management
-*** collaboration and value creation**
+* collaboration and value creation
 ### Storefront Rideshare
-*** invite general public to context specific front-end**
+* invite general public to context specific front-end
