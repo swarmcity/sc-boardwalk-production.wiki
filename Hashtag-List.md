@@ -53,3 +53,4 @@ Hashtag Data
 Extra non-visible design-information
 * Sticky header. Contains of `<display-my-info>`, the logout-icon and `<display-filter-list>`. Header has the same bg as the total page. `<display-hashtag-list>` is 100% width, scrolls "under the header"
 * `<display-hashtag-list>` has a desktop-specific styling > more info on the [display-hashtag-list component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
+* distance `<display-my-info>` to `<display-filter-list>`: mobile: 50px - desktop: 100px
