@@ -29,4 +29,5 @@ Make a call to `<data-local-storage id="storage">`
 ***
 
 Extra non-visible design-info:
+
 Between the avatar-img and the username/balance-group, a distance is used of 10px.
