@@ -118,4 +118,7 @@ ___
 * [Provider in deal detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/provider-in-deal-detail)
 * [Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
 
+### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
+### [Create hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/create-hastag)
+
 
