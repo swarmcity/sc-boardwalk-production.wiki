@@ -1,7 +1,7 @@
 
 ## Terminal
-_identity
-_easy token transfer
+1 identity
+2 easy token transfer
 #### [Entry](https://github.com/swarmcity/sc-boardwalk-production/wiki/Entry)
 * [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 * [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language)
