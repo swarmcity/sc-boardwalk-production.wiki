@@ -1,5 +1,8 @@
-* Route: /hashtag/`<selected>`
-* File Name: page-hashtag.html
+This page is used to display the deals on a certain hashtag. The deals can be filtered. The user also gets to possibility of creating a new deal on this hashtag.
+
+* **File Name: page-hashtag.html**
+* **_Route_: /hashtag/`<selected>`**
+
 
 The page is split into 2 section top and Bottom. And a paper Fab is floating bottom right.
 
