@@ -19,24 +19,18 @@ This page is used to display the deals on a certain hashtag. The deals can be fi
 
 This page contains:
 
-*
-### Top
+* **`<display-my-info>`:** > more info on the [display-my-info component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
 
-* **`<display-my-info>`**
-* **Back**
-* **About Hashtag**
-     * Clicking the about hashtag will show and hide `<display-hashtag-about>`
+* **(CLICKABLE) arrowleft-icon - grey4, normal:** serves as a back-button
+     * _Routing_:[Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)
+* **Big Hashtag (main-title2, grey4):** is the title of the hashtag the user is on
+* **`<display-hashtag-about>`:** toggle the 'about'-information of a certain hashtag
+* **`<display-filter-deals>`:** filters the deals in `<display-hashtag-deals>`
+* **`<display-hashtag-deals>`:** show all the deals on this specific hashtag
+* **(CLICKABLE) `<display-deal-btn>`:** is tapped when the user wants to create a deal on this hashtag
+     * _Routing_:[New Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request)
 
-* **Filter List**
-     * Clicking the text link "Filter List" will show and hide `<display-distance-slider distance="{{distance}}">`
-
-
-### Bottom
-
-* `<display-deal-list distance="{{distance}}">`
-
-* Paper Fab
-The paper fab will link to two different location depending if the user has an account.
+***
 
 ### Hashtag Data
 
@@ -77,3 +71,8 @@ The paper fab will link to two different location depending if the user has an a
             };
 ```
 
+***
+
+Extra non-visible design-information
+* Sticky header. Contains of `<display-my-info>`, the arrowleft-icon (on the upper row), the big hashtag, `<display-hashtag-about>` and `<display-filter-deals>` (on the lower row). Header has the same bg as the total page. `<display-hashtag-deals>` is 100% width, scrolls "under the header"
+* `<display-hashtag-deals>` has a desktop-specific styling > more info on the [display-hashtag-deals component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-Deals)
