@@ -63,6 +63,20 @@
 * [Stop converting](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Converting)
 * [Conversion Stopped](https://github.com/swarmcity/sc-boardwalk-production/wiki/Conversion-stopped)
 
+### [Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/Profile)
+* [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
+* [Change username](https://github.com/swarmcity/sc-boardwalk-production/wiki/change-username)
+* [Change avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/change-avatar)
+* [Make Backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/make-backup)
+* [Delete user](https://github.com/swarmcity/sc-boardwalk-production/wiki/delete-user)
+* [Warning delete](https://github.com/swarmcity/sc-boardwalk-production/wiki/warning-delete)
+* [Show deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/show-deals)
+* [Notifications](https://github.com/swarmcity/sc-boardwalk-production/wiki/notifications)
+* [Logout](https://github.com/swarmcity/sc-boardwalk-production/wiki/logout)
+
+
+
+
 ### [Token transfer](https://github.com/swarmcity/sc-boardwalk-production/wiki/token-transfer)
 * [Wallet view](https://github.com/swarmcity/sc-boardwalk-production/wiki/wallet-view)
 * [Shortcode](https://github.com/swarmcity/sc-boardwalk-production/wiki/shortcode)
@@ -101,6 +115,3 @@
 * [Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
 
 
-### [Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/Profile)
-* [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
-* [User Profile]()
