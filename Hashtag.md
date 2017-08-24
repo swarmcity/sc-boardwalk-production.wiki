@@ -1,17 +1,25 @@
-This page is used to display the deals on a certain hashtag. The deals can be filtered. The user also gets to possibility of creating a new deal on this hashtag.
+This page is used to display the deals on a certain hashtag. The deals can be filtered. The user can also create a new deal on this hashtag.
 
 * **File Name: page-hashtag.html**
 * **_Route_: /hashtag/`<selected>`**
 
+***
 
-The page is split into 2 section top and Bottom. And a paper Fab is floating bottom right.
-
-Hashtags have **requests** and **replies**
-
-![](http://i.imgur.com/bqeKiVM.jpg)
-
+#### Without account
+![Hashtaglist - mobile](http://i.imgur.com/zDPCtz3.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909866/preview)
+![Hashtaglist - desktop](http://i.imgur.com/ibQ6oxK.png)
 
+#### With account
+![Hashtaglist with account - mobile](http://i.imgur.com/bO0c1Zk.png)
+![Hashtaglist with account - desktop](http://i.imgur.com/vaxPfSM.png)
+
+
+***
+
+This page contains:
+
+*
 ### Top
 
 * **`<display-my-info>`**
