@@ -15,7 +15,7 @@ This component contains:
 * **(CLICKABLE) Username (small-bold - grey4):**
      * _Route_: [Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
 
-* **(CLICKABLE) Balance of user (H4 - yellow):**
+* **(CLICKABLE) Balance of user (main-tittle4 - yellow):**
      * _Route_: Wallet (wiki-page to be made)
 
 ***
