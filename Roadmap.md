@@ -2,8 +2,9 @@
 ## Terminal
 identity and easy token transfer
 
-#### [Entry](https://github.com/swarmcity/sc-boardwalk-production/wiki/Entry) / Done on xx/xx/xx
+#### [Entry](https://github.com/swarmcity/sc-boardwalk-production/wiki/Entry)
 * [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
+> Done on xx/xx/xx
 * [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language)
 * [Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)
 * [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
