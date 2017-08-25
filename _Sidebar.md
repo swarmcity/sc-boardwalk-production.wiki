@@ -13,8 +13,6 @@
 # UX UI
 * [User Experience](https://github.com/swarmcity/sc-boardwalk-production/wiki/User-Experience)
 * [Style Guide](https://github.com/swarmcity/sc-boardwalk-production/wiki/Style-Guide)
-* [CSS Animations](https://github.com/swarmcity/sc-boardwalk-production/wiki/CSS-Animations)
-* [CSS Sprites](https://github.com/swarmcity/sc-boardwalk-production/wiki/CSS-Sprites)
 
 # Site
 ### [Entry](https://github.com/swarmcity/sc-boardwalk-production/wiki/Entry)
@@ -24,11 +22,11 @@
 * [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 * [Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Location)
 * [`<display-my-info>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
-* [`<display-filter-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Filter-List)
+* [`<display-filter-list>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Filter-List)
 * [`<display-language>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Language)
-* [`<display-hashtag-about>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-About)
+* [`<display-hashtag-about>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-About)
 * [`<display-hashtag-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
-* [`<display-hashtag-deals>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-Deals)
+* [`<display-hashtag-deals>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-Deals)
 * [`<display-deal-btn>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Deal-Btn)
 * [`<display-geolocation>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Geolocation)
 
