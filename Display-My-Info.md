@@ -30,4 +30,5 @@ Make a call to `<data-local-storage id="storage">`
 
 Extra non-visible design-info:
 
-Between the avatar-img and the username/balance-group, a distance is used of 10px.
+On desktop, the avatar becomes 60px x 60px. The username/balance is horizontally centered against the avatar.
+Between the avatar and the username/balance, a distance is used of 10px.
