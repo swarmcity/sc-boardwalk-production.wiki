@@ -1,6 +1,6 @@
 ## STATUS:
-- UX / UI done on 08.25.2017
-- Tech / data
+- UX / UI: done on 08.25.2017
+- Tech / data: in progress
 ***
 This page is the first page a user will see when going to http://swarm.city. It exists of 3 big parts/sections: YELLOW (for actually entering Swarm City), WHITE (extra information about Swarm City), and GREY (links to Swarm City on different platforms and social media sites).
 
