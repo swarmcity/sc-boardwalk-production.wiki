@@ -1,6 +1,6 @@
 ![display-geolocation](http://i.imgur.com/jcbrTUj.png)
 
-This component is used when the user agrees on enabling location services.
+This component is used to enable location services when the user agrees.
 
 * **File Name: display-geolocation.html**
 * **Appears on: [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language)**
