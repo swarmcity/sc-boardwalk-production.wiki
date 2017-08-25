@@ -1,10 +1,21 @@
-* mixin --agree-blue
+![display-geolocation](http://i.imgur.com/jcbrTUj.png)
 
-`<data-utility id="utility"></data-utility>`
+This component is used when the user agrees on enabling location services.
 
-`<data-local-storage id="storage"></data-local-storage>`
+* **File Name: display-geolocation.html**
+* **Appears on: [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language)**
 
-Action: On click 
+***
+
+This component contains:
+
+* **Big icon button, V-mark blue**
+* **`<data-utility id="utility"></data-utility>`** (non-visible)
+* **`<data-local-storage id="storage"></data-local-storage>`** (non-visible)
+
+***
+
+What happens technically on click:
 
 * Get the users location
 * change it into a geohash
