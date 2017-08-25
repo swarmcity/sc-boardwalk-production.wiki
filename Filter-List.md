@@ -1,3 +1,5 @@
+TO BE UPDATED
+
 `<display-distance-slider distance="{{distance}}">`
 
 * The component will have a text link "Filter List" that will toggle if the slider is shown when the text link is pressed...
