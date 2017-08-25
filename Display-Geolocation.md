@@ -3,7 +3,7 @@
 This component is used to enable location services when the user agrees.
 
 * **File Name: display-geolocation.html**
-* **Appears on: [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language)**
+* **Appears on: [Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Location)**
 
 ***
 
