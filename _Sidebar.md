@@ -24,7 +24,7 @@
 * [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 * [Location](https://github.com/swarmcity/sc-boardwalk-production/wiki/Location)
 * [`<display-my-info>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
-* [`<display-distance-slider>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Distance-Slider)
+* [`<display-filter-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Filter-List)
 * [`<display-language>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Language)
 * [`<display-hashtag-about>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-About)
 * [`<display-hashtag-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
