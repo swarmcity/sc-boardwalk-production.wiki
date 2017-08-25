@@ -8,11 +8,11 @@ This component shows a list of hashtag with some extra info (= how many deals do
 ***
 
 This component contains:
-* A repeater of hashtags
-* per hashtag:
+* **repeater of hashtags**
+* **(CLICKABLE) each hashtag:**
      * hashtagtitle (main-title2, grey4)
      * extra info (small-light, grey3)
-     * (CLICKABLE) Next-icon (small, grey4) 
+     * Next-icon (small, grey4) 
 
 ***
 
