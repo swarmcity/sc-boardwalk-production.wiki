@@ -1,4 +1,4 @@
-## STATUS:
+### STATUS:
 - UX / UI: done on 08.25.2017
 - Tech / data: in progress
 ***
