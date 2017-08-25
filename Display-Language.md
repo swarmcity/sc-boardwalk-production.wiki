@@ -13,7 +13,7 @@ This component lets the user select a language and has 2 appearances: **_selecte
 
 ***
 
-Local storage is checked for a selected language, if none is found then detect browsers language: If we have a translation that matches the found language, it is displayed. Otherwise English is selected.
+Local storage is checked for a selected language, if none is found then the browsers are detected for language: If we have a translation that matches the found language, it is displayed. Otherwise English is selected.
 
 If the user selects a language the selection is saved to local storage.
 
