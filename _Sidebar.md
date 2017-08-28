@@ -118,6 +118,6 @@ ___
 
 ### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
 ---
-### [Create hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/create-hastag)
+### [Create hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/create-hashtag)
 
 
