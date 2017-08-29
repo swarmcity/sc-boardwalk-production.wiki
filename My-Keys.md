@@ -4,7 +4,7 @@
 
 The user can view his public key and a button to show private key. 
 
-![](http://i.imgur.com/ElaCELk.png)
+![](http://i.imgur.com/XXSvrZr.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956778/preview)
 
 
