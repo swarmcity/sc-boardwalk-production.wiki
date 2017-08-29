@@ -6,7 +6,7 @@ iOS cannot download directly. Depending on the platform we show one or two optio
 
 The page allows the user to make a selection to email and/or download the wallet file. The user can select to view the private key.
 
-![](http://i.imgur.com/DfTba91.png)
+![](http://i.imgur.com/EHveyvP.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956780/preview)
 
 * X button
