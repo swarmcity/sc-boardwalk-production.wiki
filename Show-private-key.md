@@ -4,7 +4,7 @@
 
 The private key is displayed.
 
-![](http://i.imgur.com/RB3saSj.png)
+![](http://i.imgur.com/UGvlq5Q.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956778/preview)
 
 * X button
