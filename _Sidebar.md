@@ -89,6 +89,8 @@
 * [Awaiting transaction](https://github.com/swarmcity/sc-boardwalk-production/wiki/Awaiting-transaction)
 * [Receiving success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Receiving-success)
 * [Sending success](https://github.com/swarmcity/sc-boardwalk-production/wiki/sending-success)
+* [Top-up](https://github.com/swarmcity/sc-boardwalk-production/wiki/Top-up)
+
 ___
 
 ### [Deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/deals)
