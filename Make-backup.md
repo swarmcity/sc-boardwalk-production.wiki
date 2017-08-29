@@ -13,10 +13,10 @@ The page allows the user to make a selection to email and/or download the wallet
      * Route: [Stop signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 
 * Title 
-     * Text: "Email the account file to yourself or choose the download option to start a direct download"
+     * Text: "Email the account file to yourself, or choose the download option to start a direct download."
 
 * Title alt
-     * Text: "Send your account file to your email"
+     * Text: "Send your account file to your email."
 
 * Button 
      * Text: "email my account file"
@@ -24,11 +24,10 @@ The page allows the user to make a selection to email and/or download the wallet
      * Route: [email Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Email-Success)
 
 * Button (not ios)
-     * Text: "download my wallet file"
+     * Text: "download my file"
      * Action: download the file
      * Route: [Download Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Download-Success)
 
-* Horizontal Ruled line 
 
 * Text Link
      * Text: "show my keys"
