@@ -4,7 +4,7 @@
 
 The page allows the user to paste a private key to be used for restoring an account.
 
-![](http://i.imgur.com/uPX2Czi.png)
+![](http://i.imgur.com/qIZzwRN.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956785/preview)
 
 * X Button
@@ -21,6 +21,8 @@ The page allows the user to paste a private key to be used for restoring an acco
 
 * Error Label
      * Centered and red color
+
+* Clickable link, blue dotted underline, text: "scan QR code" leads to QR code scanner on device
 
 * Next Button
      * Route: [Choose-Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
