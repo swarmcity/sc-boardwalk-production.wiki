@@ -79,7 +79,7 @@
 
 
 
-### [Token transfer](https://github.com/swarmcity/sc-boardwalk-production/wiki/token-transfer)
+### [SWT transfer](https://github.com/swarmcity/sc-boardwalk-production/wiki/swt-transfer)
 * [Wallet view](https://github.com/swarmcity/sc-boardwalk-production/wiki/wallet-view)
 * [Shortcode](https://github.com/swarmcity/sc-boardwalk-production/wiki/shortcode)
 * [Send SWT](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-swt)
