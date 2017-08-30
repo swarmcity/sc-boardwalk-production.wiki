@@ -1,7 +1,7 @@
-![Display filter list - Mobile](http://i.imgur.com/VD25o18.png)
-![Display filter list - Desktop](http://i.imgur.com/D0Z9Xmm.png)
+![Display filter list - Mobile](http://i.imgur.com/D0Z9Xmm.png)
+![Display filter list - Desktop](http://i.imgur.com/VD25o18.png)
 
-### Animation/behaviour:
+**Animation/behaviour**:
 https://www.youtube.com/watch?v=iVN0T2N9haU
 
 This component will be used to filter the hashtags on hashtaglist.
