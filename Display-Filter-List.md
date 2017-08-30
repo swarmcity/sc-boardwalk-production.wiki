@@ -1,6 +1,5 @@
 ![Display filter list - Mobile](http://i.imgur.com/ohIHCAS.png)
-
-![Check out the animation/behaviour!](https://youtu.be/iVN0T2N9haU)
+[Check out the animation/behaviour!](https://youtu.be/iVN0T2N9haU)
 
 ***
 This component will be used to filter the hashtags on hashtaglist.
