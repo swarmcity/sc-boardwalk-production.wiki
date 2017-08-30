@@ -7,7 +7,7 @@ https://www.youtube.com/watch?v=iVN0T2N9haU
 ***
 This component will be used to filter the hashtags on hashtaglist.
 
-The words 'Filter list' serves as a toggle for a full filter-menu: clicking it makes the menu appear. The menu-part is by default hidden and will have the actual filter-options (currently only distance). 
+The words 'filter list' serve as a toggle for a full filter-menu: clicking it makes the menu appear. The menu-part is by default hidden and will have the actual filter-options (currently only distance). 
 
 * **File Name: display-filter-list.html**
 * **Appears on: [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)**
@@ -51,5 +51,6 @@ The words 'filter list' change appearances if the menu is visible.
 
 In the menu, the txt below changes as you change the filter: the part that now says: "at +/- 150km from your location" will change as you move the slider and thus change the filter. Also the number of results has to be accurate, and change when the filter has been changed.
 
+When the menu is visible, the hashtaglist itself is 20% opacity. When you tap below the menu (where the hashtaglist is visible), the menu closes.
 
 (Suggestion: maybe the iron-collapse Polymer component can work for this component? It's easy for showing the menu in the way it is described.)
