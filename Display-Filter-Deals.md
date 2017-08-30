@@ -1,6 +1,6 @@
 ![Display filter list - Mobile](http://i.imgur.com/ROQUqGX.png)
 
-**Animation/behaviour:**
+[Check out the animation/behaviour!](https://youtu.be/unyL07Fven0)
 
 ***
 This component will be used to filter the deals on a certain hashtag.
