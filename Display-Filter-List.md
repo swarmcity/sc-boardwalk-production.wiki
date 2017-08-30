@@ -1,6 +1,6 @@
 ![Display filter list - Mobile](http://i.imgur.com/ohIHCAS.png)
 
-**Animation/behaviour:**
+![Check out the animation/behaviour!](https://youtu.be/iVN0T2N9haU)
 
 https://www.youtube.com/watch?v=iVN0T2N9haU
 ***
