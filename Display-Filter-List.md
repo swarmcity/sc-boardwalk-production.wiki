@@ -1,8 +1,7 @@
 
-
 This component will be used to filter the hashtags on hashtaglist.
 
-The words 'Filter list' serves as a toggle for the full filter-menu: clicking it makes the menu appear. The menu-part will have the actual filter-options (currently only distance). 
+The words 'Filter list' serves as a toggle for a full filter-menu: clicking it makes the menu appear. The menu-part is by default hidden and will have the actual filter-options (currently only distance). 
 
 * **File Name: display-filter-list.html**
 * **Appears on: [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)**
@@ -13,7 +12,7 @@ This component contains:
 
 * **(CLICKABLE) link (--small-bold in grey3. With grey3 2x dotted underline):** "filter list" > this changes to a white text on a grey4-bg when the menu is visible
 
-In the menu:
+In the menu (that is default hidden):
 * **Distance slider (paper-slider with the right colours) with icon 'location' in front and icon 'globe' behind**
 * **text (--small-light, grey3):** "Looking for deals at +/- 150km from your location. (0 results)" > see Extra non-visible design-info for more information
 * **(CLICKABLE) icon 'arrowup':** also toggles the menu (so in his case: closes the menu)
