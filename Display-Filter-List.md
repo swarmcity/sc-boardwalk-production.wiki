@@ -2,7 +2,6 @@
 
 ![Check out the animation/behaviour!](https://youtu.be/iVN0T2N9haU)
 
-https://www.youtube.com/watch?v=iVN0T2N9haU
 ***
 This component will be used to filter the hashtags on hashtaglist.
 
