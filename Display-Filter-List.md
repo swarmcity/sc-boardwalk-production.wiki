@@ -24,12 +24,28 @@ In the menu (that is default hidden):
 * **(CLICKABLE) icon 'arrowup':** also toggles the menu (so in his case: closes the menu)
 
 *** 
+
+Extra non-visible design-info:
+
+The words 'filter list' change appearances if the menu is visible. 
+
+In the menu, the txt below changes as you change the filter: the part that now says: "at +/- 150km from your location" will change as you move the slider and thus change the filter. Also the number of results has to be accurate, and change when the filter has been changed.
+
+When the menu is visible, the hashtaglist itself is 20% opacity. When you tap below the menu (where the hashtaglist is visible), the menu closes.
+
+(Suggestion: maybe the iron-collapse Polymer component can work for this component? It's easy for showing the menu in the way it is described.)
+
+
+*** 
+By Will:
+
 * Make a call to `<data-local-storage id="storage">` with this.$.storage.accountExists() 
 * This returns the account object, which will have a location or be false
 * If it's false send the user to location/ with `this.path = 'location/'`
 * notify the parent if we find the account object or false
 
 *** 
+By Will:
 
 * The filter enables the user to set a geographical range to filter items expressed in km or miles range. 
 
@@ -42,15 +58,3 @@ In the menu (that is default hidden):
 - Worldwide
 
 As the user changes the slider, the list of hashtags or deals will change instantly.
-
-*** 
-
-Extra non-visible design-info:
-
-The words 'filter list' change appearances if the menu is visible. 
-
-In the menu, the txt below changes as you change the filter: the part that now says: "at +/- 150km from your location" will change as you move the slider and thus change the filter. Also the number of results has to be accurate, and change when the filter has been changed.
-
-When the menu is visible, the hashtaglist itself is 20% opacity. When you tap below the menu (where the hashtaglist is visible), the menu closes.
-
-(Suggestion: maybe the iron-collapse Polymer component can work for this component? It's easy for showing the menu in the way it is described.)
