@@ -1,15 +1,30 @@
-TO BE UPDATED
 
-`<display-distance-slider distance="{{distance}}">`
 
-* The component will have a text link "Filter List" that will toggle if the slider is shown when the text link is pressed...
+This component will be used to filter the hashtags on hashtaglist.
 
-     * Make a call to `<data-local-storage id="storage">` with this.$.storage.accountExists() 
-     * This returns the account object, which will have a location or be false
-     * If it's false send the user to location/ with `this.path = 'location/'`
-     * notify the parent if we find the account object or false
+The words 'Filter list' serves as a toggle for the full filter-menu: clicking it makes the menu appear. The menu-part will have the actual filter-options (currently only distance). 
 
-![](http://i.imgur.com/EN7MgKA.png)
+* **File Name: display-filter-list.html**
+* **Appears on: [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List)**
+
+***
+
+This component contains:
+
+* **(CLICKABLE) link (--small-bold in grey3. With grey3 2x dotted underline):** "filter list" > this changes to a white text on a grey4-bg when the menu is visible
+
+In the menu:
+* **Distance slider (paper-slider with the right colours) with icon 'location' in front and icon 'globe' behind**
+* **text (--small-light, grey3):** "Looking for deals at +/- 150km from your location. (0 results)" > see Extra non-visible design-info for more information
+* **(CLICKABLE) icon 'arrowup':** also toggles the menu (so in his case: closes the menu)
+
+*** 
+* Make a call to `<data-local-storage id="storage">` with this.$.storage.accountExists() 
+* This returns the account object, which will have a location or be false
+* If it's false send the user to location/ with `this.path = 'location/'`
+* notify the parent if we find the account object or false
+
+*** 
 
 * The filter enables the user to set a geographical range to filter items expressed in km or miles range. 
 
@@ -21,4 +36,15 @@ TO BE UPDATED
 - 1000 km
 - Worldwide
 
-* Clicking here will open a slider that allows the user to select a distance. As the user changes the slider, the list of hashtags or deals will change instantly.
+As the user changes the slider, the list of hashtags or deals will change instantly.
+
+*** 
+
+Extra non-visible design-info:
+
+The words 'filter list' change appearances if the menu is visible. 
+
+In the menu, the txt below changes as you change the filter: the part that now says: "at +/- 150km from your location" will change as you move the slider and thus change the filter. Also the number of results has to be accurate, and change when the filter has been changed.
+
+
+(Suggestion: maybe the iron-collapse Polymer component can work for this component? It's easy for showing the menu in the way it is described.)
