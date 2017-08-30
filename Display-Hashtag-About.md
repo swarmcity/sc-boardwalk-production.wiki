@@ -1,6 +1,6 @@
 ![Display hashtag about - Mobile](http://i.imgur.com/YA3OzJn.png)
 
-[https://youtu.be/J7-6_A_rv7A](Check out the animation/behaviour)
+[Check out the animation/behaviour](https://youtu.be/J7-6_A_rv7A)
 
 ***
 This component will be used to show more info on the current hashtag.
