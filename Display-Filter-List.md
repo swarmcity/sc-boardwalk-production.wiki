@@ -1,9 +1,10 @@
 ![Display filter list - Mobile](http://i.imgur.com/D0Z9Xmm.png)
 ![Display filter list - Desktop](http://i.imgur.com/VD25o18.png)
 
-**Animation/behaviour**:
-https://www.youtube.com/watch?v=iVN0T2N9haU
+**Animation/behaviour:**
 
+https://www.youtube.com/watch?v=iVN0T2N9haU
+***
 This component will be used to filter the hashtags on hashtaglist.
 
 The words 'Filter list' serves as a toggle for a full filter-menu: clicking it makes the menu appear. The menu-part is by default hidden and will have the actual filter-options (currently only distance). 
