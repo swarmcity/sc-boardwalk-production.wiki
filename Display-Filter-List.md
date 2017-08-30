@@ -1,5 +1,4 @@
-![Display filter list - Mobile](http://i.imgur.com/D0Z9Xmm.png)
-![Display filter list - Desktop](http://i.imgur.com/VD25o18.png)
+![Display filter list - Mobile](http://i.imgur.com/ohIHCAS.png)
 
 **Animation/behaviour:**
 
