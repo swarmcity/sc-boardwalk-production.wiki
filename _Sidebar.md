@@ -69,7 +69,7 @@
 * [Resize avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar)
 * [Make Backup profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/make-backup-profile)
 * [Download success profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/download-success-profile)
-* [Email success](https://github.com/swarmcity/sc-boardwalk-production/wiki/email-success-profile)
+* [Email success profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/email-success-profile)
 * [My Keys profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/my-keys-profile)
 * [Show private key profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/show-private-key-profile)
 * [Delete user](https://github.com/swarmcity/sc-boardwalk-production/wiki/delete-user)
