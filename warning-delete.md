@@ -1,1 +1,24 @@
+This page is a warning before deleting the account from device, gives the user the opportunity to cancel the deleting.
+
+* **_Route_: /warning-delete**
+* **File Name: warning-delete.html**
+
+
+
 ![](http://i.imgur.com/07Q8jmV.png)
+
+***
+
+
+This page contains:
+
+* **Title:** "Do you want to delete this account from this device?"
+
+* **Sub Title**: "“You can restore this account with your backup.”"
+
+* **(CLICKABLE) X-mark:**
+     * _Route_: back to previous pag
+* **(CLICKABLE) Icon Button Big, V-mark:**
+     * _Route_: [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
+
+
