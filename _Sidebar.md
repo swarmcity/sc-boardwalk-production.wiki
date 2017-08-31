@@ -27,7 +27,7 @@
 * [`<display-language>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Language)
 * [`<display-hashtag-about>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-About)
 * [`<display-hashtag-list>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
-* [`<display-hashtag-deals>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-Deals)
+* [`<display-hashtag-deals>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-Deals)
 * [`<display-deal-btn>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Deal-Btn)
 * [`<display-geolocation>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Geolocation)
 
