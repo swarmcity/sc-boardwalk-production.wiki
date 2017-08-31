@@ -14,10 +14,10 @@ This page contains:
 
 * **Title:** "Do you want to delete this account from this device?"
 
-* **Sub Title**: "“You can restore this account with your backup.”"
+* **Sub Title**: "You can restore this account with your backup."
 
 * **(CLICKABLE) X-mark:**
-     * _Route_: back to previous pag
+     * _Route_: back to previous pag: [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
 * **(CLICKABLE) Icon Button Big, V-mark:**
      * _Route_: [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome)
 
