@@ -1,7 +1,7 @@
 
 Flow Chart
 
-![](http://i.imgur.com/Pk5VEDg.png)
+![](http://i.imgur.com/XdRQ8Jv.png)
 
 * [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
 * [Change username](https://github.com/swarmcity/sc-boardwalk-production/wiki/change-username)
