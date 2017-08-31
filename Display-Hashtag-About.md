@@ -1,4 +1,5 @@
 ![Display hashtag about - Mobile](http://i.imgur.com/YA3OzJn.png)
+![Display hashtag about - Desktop](http://i.imgur.com/Nmn1yDb.png)
 
 [Check out the animation/behaviour!](https://youtu.be/J7-6_A_rv7A)
 
