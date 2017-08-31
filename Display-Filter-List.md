@@ -27,13 +27,11 @@ In the menu (that is default hidden):
 
 Extra non-visible design-info:
 
-The words 'filter list' change appearances if the menu is visible. 
-
-In the menu, the text changes as you change the filter: the part that now says: "at +/- 150km from your location" will change as you move the slider to change the distance-filter. 
-
-When the menu is visible, the hashtaglist itself is 20% opacity. When you tap outside of the menu, the menu closes.
-
-(Suggestion: maybe the iron-collapse Polymer component can work for this component? It's easy for showing the menu in the way it is described.)
+* The words 'filter list' change appearances if the menu is visible. 
+* In the menu, the text changes as you change the filter: the part that now says: "at +/- 150km from your location" will change as you move the slider to change the distance-filter. 
+* When the menu is visible, the hashtaglist itself is 20% opacity. When you tap outside of the menu, the menu closes.
+* On desktop, all elements stay in the same place, and the 100% width also stays. Only the padding left and right changes to 10vw each.
+* (Suggestion: maybe the iron-collapse Polymer component can work for this component? It's easy for showing the menu in the way it is described.)
 
 
 *** 
