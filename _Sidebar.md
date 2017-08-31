@@ -72,11 +72,8 @@
 * [Email success profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/email-success-profile)
 * [My Keys profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/my-keys-profile)
 * [Show private key profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/show-private-key-profile)
-* [Delete user](https://github.com/swarmcity/sc-boardwalk-production/wiki/delete-user)
 * [Warning delete](https://github.com/swarmcity/sc-boardwalk-production/wiki/warning-delete)
-* [Show deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/show-deals)
 * [Notifications](https://github.com/swarmcity/sc-boardwalk-production/wiki/notifications)
-* [Logout](https://github.com/swarmcity/sc-boardwalk-production/wiki/logout)
 
 
 
