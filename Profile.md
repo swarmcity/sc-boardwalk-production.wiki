@@ -2,7 +2,7 @@
 Flow Chart
 
 ![](http://i.imgur.com/XdRQ8Jv.png)
-[invision](https://projects.invisionapp.com/d/main#/console/11599889/244956770/preview)
+
 
 * [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
 * [Change username](https://github.com/swarmcity/sc-boardwalk-production/wiki/change-username)
