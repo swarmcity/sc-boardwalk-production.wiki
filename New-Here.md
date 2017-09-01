@@ -6,7 +6,7 @@ The page allows the user to make a choice between creating an account or restori
 ![New here - Mobile](http://i.imgur.com/hE4ndvT.png)
 
 ![New here - Desktop](http://i.imgur.com/u8p8YxD.png)
-[Check out the clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956799/preview)
+[ > clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956799/preview)
 
 ***
 
