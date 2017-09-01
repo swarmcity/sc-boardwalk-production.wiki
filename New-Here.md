@@ -1,21 +1,27 @@
-* Route: /new-here
-* File Name: new-here.html
-
 The page allows the user to make a choice between creating an account or restoring an account.
 
-![](http://i.imgur.com/RHV2D4H.png)
-[invision](https://projects.invisionapp.com/d/main#/console/11599889/244956799/preview)
+* **File Name: new-here.html**
+* **_Route_: /new-here**
 
-* Title
-     * Text: "You must bee new here"
+[Check out the clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956799/preview)
 
-* Sub Title
-     * Text: "No account was found. When you restore or create a new account, it's stored locally on your device."
+![New here - Mobile](http://i.imgur.com/hE4ndvT.png)
 
-* Button
-     * Text: "create account"
+![New here - Desktop](http://i.imgur.com/u8p8YxD.png)
+
+***
+
+This page contains:
+* **(CLICKABLE) X-mark (white, small):**
+    * _Routing_: back where user came from
+* **Title (main-title1, white):** "You must be new here"
+* **Subtitle (small-light, white):** "No account was found. When you restore or create a new account, it is stored locally on your device."
+* **Big text button:* "create account"
      * Route: [choose-username/](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-username)
-
-* Button
-     * Text: "restore account"
+* **Big text button:* "restore account"
      * Route: [restore-account/](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
+
+*** 
+
+Extra non-visible design-info:
+* on desktop, align all elements to the left
