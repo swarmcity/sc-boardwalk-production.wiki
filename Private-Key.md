@@ -1,28 +1,42 @@
-* Route: private-key/
-
-* File Name: private-key.html
-
 The page allows the user to paste a private key to be used for restoring an account.
 
-![](http://i.imgur.com/qIZzwRN.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956785/preview)
+* **File Name: private-key.html**
+* **_Route_: /private-key**
 
-* X Button
-      * Route: [stop-signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
+![Private key - Mobile](http://i.imgur.com/MnuL1aA.png)
 
-* Title
-     * Text: "Paste your private key."
+![Private key - Desktop](http://i.imgur.com/5K0yC9e.png)
 
-* Private Key text entry
-     * Blue label and underline
-     * Blue label only appears when the input field is active
-     * All centered
-     * Value is black color and bold
+[ > clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956785/preview)
 
-* Error Label
-     * Centered and red color
 
-* Clickable link, blue dotted underline, text: "scan QR code" leads to QR code scanner on device
+**behaviour when private key is entered:**
+![Private key with pk - Mobile](http://i.imgur.com/q9QYAxT.png)
 
-* Next Button
+
+**behaviour when what is entered is to short to be a pk:**
+![Private key pk to short - Mobile](http://i.imgur.com/yjDcScP.png)
+
+
+***
+
+This page contains:
+
+* **(CLICKABLE) X-mark (grey3, small):**
+    * _Routing_: [stop-signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
+* **Title (main-title1, grey3b):** "Submit your private key."
+* **(CLICKABLE) Inputfield:** "label: Private key?"
+* **!OPTIONAL: errormsg (body-bold, red) ** > check 'extra non-visible design-info' for more info
+* **!OPTIONAL: full private key (small-light, grey4) ** > check 'extra non-visible design-info' for more info
+* **(CLICKABLE) Link (blue):** "scan QR code" > leads to QR code scanner on device
+    * _Routing_: t.b.d.
+* **(CLICKABLE) Icon button (V-mark, blue):** is disabled until a valid private key is entered
      * Route: [Choose-Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
+***
+
+Extra non-visible design-info:
+
+* On desktop, all elements align to the left
+* When something is entered that is to short to be a private key, the errormsg will be visible
+* When a valid private key is entered, it is showed below in his full length. Use CSS-wordbreak to make sure the full key is shown and it doesn't "stick outside" of the layout.
+* When a valid private key is entered, the V-mark icon-button is enabled
