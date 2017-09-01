@@ -35,7 +35,7 @@ This page contains:
 Extra non-visible design-info:
 
 * On desktop, all elements align to the left
-* Big icon button (V-mark, blue) Routing (By Will):
+* Big icon button with blue V-mark - Routing (By Will):
      * if geth standard wallet is detected: Route:[Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
      * if arc-wallet is detected: Route:[Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) user logged in, account locked
      * if sc account file is detected: Route:[Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) user logged in, account locked 
