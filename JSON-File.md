@@ -7,11 +7,14 @@ The page allows the user to select a JSON file.
 **When no file is uploaded:**
 
 ![JSON I - Mobile](http://i.imgur.com/gIlZKP1.png)
-![JSON I - Desktop](http://i.imgur.com/5K0yC9e.png)
+
+![JSON I - Desktop](http://i.imgur.com/xIsFBop.png)
 
 **When a file is uploaded:**
+
 ![JSON II - Mobile](http://i.imgur.com/MCXPjiQ.png)
-![JSON II - Desktop](http://i.imgur.com/xIsFBop.png)
+
+![JSON II - Desktop](http://i.imgur.com/QOj9cNb.png)
 
 [ > clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956784/preview)
 
