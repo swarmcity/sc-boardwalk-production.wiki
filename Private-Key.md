@@ -11,10 +11,12 @@ The page allows the user to paste a private key to be used for restoring an acco
 
 
 **behaviour when private key is entered:**
+
 ![Private key with pk - Mobile](http://i.imgur.com/q9QYAxT.png)
 
 
 **behaviour when what is entered is to short to be a pk:**
+
 ![Private key pk to short - Mobile](http://i.imgur.com/yjDcScP.png)
 
 
