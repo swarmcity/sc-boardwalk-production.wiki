@@ -18,7 +18,7 @@ This page contains:
 * **Title (main-title1, grey3b):** "How do you want to restore your account?"
 * **(CLICKABLE)Big text button - full white:** "with a private key"
      * _Route:_ [Private-Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/Private-Key)
-* **(CLICKABLE)Big text button - full white:* "upload account file"
+* **(CLICKABLE)Big text button - full white:** "upload account file"
      * _Route:_ [JSON-File](https://github.com/swarmcity/sc-boardwalk-production/wiki/JSON-File)
 
 ***
