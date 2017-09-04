@@ -6,6 +6,11 @@ On this page, the user can write down his request and the amount of SWT he wants
 [Check out the clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956735/preview)
 
 ![New request Mobile](http://i.imgur.com/o02dZyG.png)
-![New request Dekstop]()
+
 
 ***
+X-button:
+* route: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+
+V-button:
+* route: [Request processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/request-processing)
