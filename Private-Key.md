@@ -43,4 +43,4 @@ Extra non-visible design-info:
 * When a valid private key is entered, the V-mark icon-button is enabled
 
 * On desktop, all elements align to the left
-* This layout looks similar to pages of the stop-signup-type, but is different in that the bottom part can vary in height (when a key is pasted, when the errormsg is visible or not, ...) so I would only define the upperpart. Upperpart mobile: 40vh, upperpart desktop: 50vh
+* This layout looks similar to pages of the stop-signup-type, but is different in that the bottom part can vary in height (when a key is pasted, when the errormsg is visible or not, ...) so I would only define the upperpart. Upperpart mobile: 40vh, upperpart desktop: 50vh. The title should be align vertical + end-justified (so that it floats to the bottom of the div) with a bottom padding of 10vh.
