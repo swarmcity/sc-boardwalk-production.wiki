@@ -13,4 +13,4 @@ X-button:
 * route: back to underlying page
 
 V-button:
-* route: the next step as described in undelying page
+* route: the next step as described in underlying page
