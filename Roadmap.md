@@ -99,7 +99,9 @@ contextual reputation in commerce
 ## Hashtag creation and management
 creation of more contexts
 #### [Create hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/create-hastag)
-## Hives creation and management
-collaboration and value creation
+
 ## Storefront Rideshare
 invite general public to context specific front-end
+
+## Hives creation and management
+collaboration and value creation
