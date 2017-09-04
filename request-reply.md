@@ -14,9 +14,7 @@ Top right X-button:
 * route: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag)
 
 V-button:
-* Route: [Password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-unlock)
-When unlocked with password:
-* Route: [Reply processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/reply-processing)
+* Route: [open request detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/open-request-detail)
 
 X-button:
 * Route: [Open request detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/open-request-detail)
