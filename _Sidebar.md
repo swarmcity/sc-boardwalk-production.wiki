@@ -93,7 +93,7 @@ ___
 
 ### [Deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/deals)
 * [New Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request)
-* [Password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password unlock)
+* [Password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-unlock)
 * [Request Processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/request-processing)
 * [error request processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/error-request-processing)
 * [Open request detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/open-request-detail)
