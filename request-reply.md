@@ -5,7 +5,7 @@ On this page, the user can reply to an open request, by filling in the descripti
 
 [Check out the clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956809/preview)
 
-![request reply Mobile](http://i.imgur.com/PwY3elT.png)
+![request reply Mobile](http://i.imgur.com/bqNd07h.png)
 
 
 ***
