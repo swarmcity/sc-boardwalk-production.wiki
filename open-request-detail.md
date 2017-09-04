@@ -5,7 +5,7 @@ On this page, the user gets the detail of an open request, with the description 
 
 [Check out the clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956739/preview)
 
-![New request Mobile](http://i.imgur.com/PFRL2Dx.png)
+![open request detail Mobile](blob:http://imgur.com/c1e000a9-2cfe-40fa-a90a-96f363f79d5e)
 
 
 ***
