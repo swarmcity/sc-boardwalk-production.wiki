@@ -9,3 +9,8 @@ On this page, the user can follow on the process of the request.
 
 
 ***
+> button:
+* Route: [Open Request Detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/open-request-detail)
+
+If error occurs during the processing:
+* Route: [Error request processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/error-request-processing)
