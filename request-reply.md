@@ -5,12 +5,16 @@ On this page, the user can reply to an open request, by filling in the descripti
 
 [Check out the clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956809/preview)
 
-![request reply Mobile](http://i.imgur.com/Ofjcg7o.png)
+![request reply Mobile](http://i.imgur.com/PwY3elT.png)
 
 
 ***
-Reply button:
-* Route: [Request Reply](https://github.com/swarmcity/sc-boardwalk-production/wiki/request-reply)
+
+Top right X-button:
+* route: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag)
+
+V-button:
+* Route: [Reply processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/reply-processing)
 
 X-button:
-* Route: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag)
+* Route: [Open request detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/open-request-detail)
