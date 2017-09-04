@@ -21,6 +21,4 @@ Select _name_ button:
 
 
 Cancel My request button:
-* route: [password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-unlock)
-when unlocked with password:
-* route: [Request processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/request-processing)
+* Route: [Cancel request](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
