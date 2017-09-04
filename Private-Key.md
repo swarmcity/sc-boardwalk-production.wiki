@@ -39,6 +39,7 @@ This page contains:
 Extra non-visible design-info:
 
 * On desktop, all elements align to the left
+* This layout is build up similar to pages of the stop-signup-type, but with another ratio: Mobile: upper 40vh/ bottom 60vh; Desktop: upper 50vh/ bottom 50vh. All other distances > check invision clickmodel
 * When something is entered that is to short to be a private key, the errormsg will be visible
 * When a valid private key is entered, it is showed below in his full length. Use CSS-wordbreak to make sure the full key is shown and it doesn't "stick outside" of the layout.
 * When a valid private key is entered, the V-mark icon-button is enabled
