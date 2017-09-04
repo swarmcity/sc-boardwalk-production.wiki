@@ -9,3 +9,5 @@ On this page, the user gets the detail of an open request, with the description 
 
 
 ***
+Reply button:
+* Route: [Request Reply](https://github.com/swarmcity/sc-boardwalk-production/wiki/request-reply)
