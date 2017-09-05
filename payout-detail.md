@@ -11,7 +11,7 @@ On this page the seeker can start the payout or put the deal in conflict
 
 ***
 X-Button: 
-* Route: [Provider in deal detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/provider-in-deal-detail)
+* Route: [hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag)
 
 Payout detail-button:
 * Route: [confirm payout](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
