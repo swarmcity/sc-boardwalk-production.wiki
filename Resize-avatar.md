@@ -9,6 +9,10 @@ The page allows the user to upload an avatar, crop and rotate it.
 
 [> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/245060108)
 
+***
+
+This page contains:
+
 * **Image cropper:**
      * pinch on the image to zoom
      * drag on the imager to pan
