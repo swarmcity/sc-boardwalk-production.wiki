@@ -27,4 +27,5 @@ This page contains:
 Extra non-visible design-info:
 
 * on desktop, align all elements to the left
+* on desktop, the alert-icon is aligned to the left of the text, instead of above it. It is also "in" the white box, instead of half above it.
 
