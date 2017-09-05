@@ -11,7 +11,7 @@ This page shows the detail of a request the user made, the provider that was sel
 
 ***
 X-button:
-* Route: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag
+* Route: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag)
 
 Chat icon:
 * Route: [Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
