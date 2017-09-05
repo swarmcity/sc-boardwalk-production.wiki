@@ -1,30 +1,37 @@
-* Route: /resize-avatar
-* File Name: resize-avatar.html
-
 The page allows the user to upload an avatar, crop and rotate it.
 
-![](http://i.imgur.com/hbb8HB4.png)
-[invision](https://projects.invisionapp.com/d/main#/console/11599889/245060108)
+* **_Route:_ /resize-avatar**
+* **File Name: resize-avatar.html**
 
-* image cropper 
+![Resize avatar - mobile](https://i.imgur.com/zeLTjgQ.png)
+![Resize avatar - desktop](https://i.imgur.com/DnrzhKk.png)
+
+
+[> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/245060108)
+
+* **Image cropper:**
      * pinch on the image to zoom
      * drag on the imager to pan
 
-* text: 
-     * MOBILE: "Pinch to zoom - drag to move" / DESKTOP: "Scroll to zoom - drag to move"
-     * black letters, bold
-
-* X Button
-     * Route: [Choose avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/choose-avatar)
-
-* agree Button
-     * Route: [password warning/](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-warning)
-
-* button new image
-     * text: "choose another image file"
-     * blue bold small
-
-* rotate button
+* **(CLICKABLE)Icon (Image rotate, blue, normal):**
      * One click rotates the image by 90 degrees 
 
+* **Body-text (small-bold, grey4):** 
+     * MOBILE: "Pinch to zoom - drag to move" / DESKTOP: "Scroll to zoom - drag to move"
+
+* **Icon (X-mark, normal, grey4):** Clicking this will cancel any changes made
+     * _Route:_ [Choose avatar and username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Avatar-and-Username)
+
+* **Icon Button (V-mark, blue):** Clicking this will confirm any changes made
+     * _Route:_ [Choose avatar and username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Avatar-and-Username)
+
+* **(CLICKABLE) Link (blue):** "choose another image file" > clicking this will open the browser-window again to select a new file
+
+
+*** 
+
+
+Extra non-visible design-info:
+
+* on desktop, align all elements to the left
 
