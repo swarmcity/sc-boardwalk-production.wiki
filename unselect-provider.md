@@ -16,9 +16,4 @@ X-button:
 V -button:
 * route: [My request detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-request-detail)
 
-Select _name_ button:
-* Route:[Selection Complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/selection-complete)
 
-
-Cancel My request button:
-* Route: [Cancel request](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
