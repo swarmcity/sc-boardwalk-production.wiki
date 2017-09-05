@@ -9,7 +9,7 @@ On this page, the user can follow on the process of the request.
 
 
 ***
-> button:
+">" button:
 * Route: [hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag)
 
 If error occurs during the processing:
