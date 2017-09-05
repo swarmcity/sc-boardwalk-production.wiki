@@ -1,4 +1,4 @@
-On this page the provider, that was selected by the seeker, can accept the deal or decline.
+On this page the provider, who was selected by the seeker, can accept the deal or decline.
 
 * **File Name: provider-selected-detail.html**
 * **_Route_: /provider-selected-detail**
