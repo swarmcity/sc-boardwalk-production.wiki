@@ -6,7 +6,8 @@ The page allows the  user to choose an avatar and a a username or cancel the acc
 ![Choose avatar and username - mobile](https://i.imgur.com/MaMxoxW.png)
 ![Choose avatar and username - desktop](https://i.imgur.com/lgoDXKc.png)
 
-[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956786/preview)
+
+[> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956786/preview)
 
 ***
 
