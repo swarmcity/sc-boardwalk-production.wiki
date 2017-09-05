@@ -1,4 +1,5 @@
-This page shows the detail of a request the user made, the provider that was selected has accepted to go in a deal. The user
+This page shows the detail of a request the user made, the provider that was selected has accepted to go in a deal. The user can choose to chat with the provider or to do the payout, or to put the deal in conflict 
+=== conflict button needs to be added to sketch/invision ===
 
 * **File Name: provider-in-deal-detail.html**
 * **_Route_: /provider-in-deal-detail**
