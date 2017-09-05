@@ -3,7 +3,7 @@ On this page the provider, that was selected by the seeker, can accept the deal 
 * **File Name: provider-selected-detail.html**
 * **_Route_: /provider-selected-detail**
 
-![Provider in deal detail - Mobile](http://i.imgur.com/x1s7IGm.png)
+![Provider delected detail - Mobile](http://i.imgur.com/1n7Ddwu.png)
 
 
 [clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956815/preview)
