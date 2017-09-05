@@ -13,5 +13,7 @@ X-Button:
 * Route: [Provider in deal detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/provider-in-deal-detail)
 
 V-button:
+* Route: [Password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-unlock)
+After unlocking with password: 
 * Route: [payout processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-processing)
 
