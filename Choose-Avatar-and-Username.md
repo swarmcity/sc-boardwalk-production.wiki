@@ -1,16 +1,22 @@
-* Route: /choose-username
+The page allows the  user to choose an avatar and a a username or cancel the account creation process.
 
-* File Name: choose-username.html
+* **_Route:_ /choose-avatar-and-username** (doublecheck?)
+* **File Name: choose-avatar-and-username.html** (doublecheck?)
 
-The page allows the  user to enter a username or cancel the account creation process.
-![](http://i.imgur.com/T9kJ8OI.png)
+![Choose avatar and username - mobile](https://i.imgur.com/MaMxoxW.png)
+![Choose avatar and username - desktop](https://i.imgur.com/lgoDXKc.png)
+
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956786/preview)
 
-* X button
+***
+
+This page contains:
+
+* **(CLICKABLE) X-mark (grey4, small):**
      * Route: [Stop signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
 
-* Small Title
-     * Text: Choose a username
+* **Title (main-title1, grey3b):** "Choose an avatar and a username."
+* **(CLICKABLE) Default avatar (90x90px) and upload icon:**
 
 * Username text entry
      * Blue underline
