@@ -113,7 +113,7 @@ ___
 * [Provider in deal detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/provider-in-deal-detail)
 * [Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
 * [Payout detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-detail)
-* [Payout](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout)
+* [Confirm Payout](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
 * [Payout processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-processing)
 * [Error payout processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/error-payout-processing)
 * [Seeker payed out detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/seeker-payed-out-detail)
