@@ -12,5 +12,5 @@ This page shows the progress of the payout process.
 When something goes wrong:
 * Route: [error payout processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/error-payout-processing)
 
-> button:
+">" button:
 * Route: [Deal complete detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-complete-detail)
