@@ -6,7 +6,7 @@ This page gives the user a warning about the importance of the password, next us
 ![Password Warning - mobile](https://i.imgur.com/vS1YvwD.png)
 ![Password Warning - desktop](https://i.imgur.com/P5F0aX1.png)
 
-[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956787/preview)
+[ > Clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956787/preview)
 ***
 
 This page contains: 
@@ -21,3 +21,10 @@ This page contains:
 
 * **(CLICKABLE)Icon button (Next, blue, normal):**
      * Route: [Choose password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
+
+***
+
+Extra non-visible design-info:
+
+* on desktop, align all elements to the left
+
