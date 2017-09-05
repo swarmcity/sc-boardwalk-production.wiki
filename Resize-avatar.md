@@ -13,7 +13,7 @@ The page allows the user to upload an avatar, crop and rotate it.
 
 This page contains:
 
-* **Image cropper:**
+* **Image cropper:** Shows your uploaded pic (if none uploaded yet, show default), with some actions:
      * pinch on the image to zoom
      * drag on the imager to pan
 
