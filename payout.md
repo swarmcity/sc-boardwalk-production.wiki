@@ -3,7 +3,7 @@ On this page the seeker can payout the deal or start a conflict.
 * **File Name: payout.html**
 * **_Route_: /payout**
 
-![Payout detail - Mobile](http://i.imgur.com/3o4fauW.png)
+![Payout detail - Mobile](http://i.imgur.com/G3buU7Z.png)
 
 
 [clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956731/preview)
