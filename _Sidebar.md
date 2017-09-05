@@ -118,7 +118,9 @@ ___
 * [Error payout processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/error-payout-processing)
 * [Seeker payed out detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/seeker-payed-out-detail)
 * [Deal complete detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-complete-detail)
-* [Notifications](https://github.com/swarmcity/sc-boardwalk-production/wiki/notifications)
+
+
+### [Notifications](https://github.com/swarmcity/sc-boardwalk-production/wiki/notifications)
 
 
 ### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
