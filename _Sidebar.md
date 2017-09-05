@@ -42,7 +42,7 @@
 * [Resize avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar)
 * [Password Warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warning)
 * [Choose Password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
-* [Account Complete  !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
+* [Account Complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
 * [Make backup  !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make-backup)
 * [My Keys  !](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Keys)
 * [Show private Key   !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Show-private-key)
