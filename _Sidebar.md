@@ -120,9 +120,6 @@ ___
 * [Deal complete detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-complete-detail)
 
 
-### [Notifications](https://github.com/swarmcity/sc-boardwalk-production/wiki/notifications)
-
-
 ### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
 * [Start conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/Start-conflict)
 * [Cancel conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-conflict)
