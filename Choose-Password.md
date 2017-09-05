@@ -25,3 +25,10 @@ This page contains:
 * **(CLICKABLE) Icon button (Next,blue):**
      * Route: [Account complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
      
+
+***
+
+Extra non-visible design-info:
+
+* on desktop, align all elements to the left
+* the errormsg is default not visible. When the 'confirm-password'-inputfield gets unfocused, a check should happen to see if the 2 passwords match: if this is not the case, the errormsg will appear.
