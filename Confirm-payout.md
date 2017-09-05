@@ -1,7 +1,7 @@
 On this page the seeker can payout the deal or start a conflict.
 
-* **File Name: payout.html**
-* **_Route_: /payout**
+* **File Name: confirm-payout.html**
+* **_Route_: /confirm-payout**
 
 ![Payout detail - Mobile](http://i.imgur.com/G3buU7Z.png)
 
