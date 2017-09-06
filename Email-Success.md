@@ -16,7 +16,7 @@ This page contains:
 * **bodytext (body-bold, grey4):** "The file has been sent to your email.  Your account file combined with your password will always give you access to your SWT balance."
 * **(CLICKABLE) Big Text Button (grey4, full white bg):** "enter swarm.city"
      * _Route:_ go to page where create user was started from
-* **(CLICKABLE) link (blue): "convert my ARC to SWT"
+* **(CLICKABLE) link (blue):** "convert my ARC to SWT"
      * _Route:_ [Start convert-flow](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-ARC)
 
 ***
