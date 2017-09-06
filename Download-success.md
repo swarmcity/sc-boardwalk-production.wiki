@@ -1,26 +1,24 @@
-* Route: /download-success
+The page displays a Success title and allows the user to choose to enter or to convert ARC.
 
-* File Name: download-success.html
+* **_Route:_ /download-success**
+* **File Name: download-success.html**
 
-The page displays a Success title and allows the user to choose to enter or to convert ARC
+![Download succes - mobile](https://i.imgur.com/P43TDJf.png)
+![Download succes - desktop](https://i.imgur.com/lKGF520.png)
 
-![](http://i.imgur.com/oMNQLWp.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956779/preview)
+[ > clicmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956779/preview)
 
-* Title
-     * Text: "Success!"
+***
 
-* Subtitle
-     * Text: "You've downloaded your account file"
+This page contains:
 
-* Label
-     * Text: "Your account file combined with your password will always give you access to your SWT balance"
+* **Title (main-title1, blue):** "Succes!"
+* **bodytext (body-bold, grey4):** "You’ve downloaded your account file.  Your account file combined with your password will always give you access to your SWT balance. "
+* **(CLICKABLE) Big Text Button (grey4, full white bg):** "enter swarm.city"
+     * _Route:_ go to page where create user was started from
 
-* Button 
-     * Text: "enter swarm.city"
-     * swarm.city is in bold
-     * Route: go to page where create user was started from
+***
 
-* Text Link
-     * Text" "convert ARC to SWT"
-     * Blue color
+Extra Non-visible Design-info:
+
+* On desktop all elements align to the left
