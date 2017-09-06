@@ -1,4 +1,4 @@
-The page displays a Success title and allows the user to choose to enter or to convert ARC.
+The page notifies the user that the download was succesfull. It allows the user to choose to enter Swarm City or to convert ARC.
 
 * **_Route:_ /download-success**
 * **File Name: download-success.html**
