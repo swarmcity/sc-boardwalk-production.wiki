@@ -1,23 +1,26 @@
-* Route: /email-success
+The page notify the user that the email is succesfully send. It then allows the user to choose to enter or to convert ARC.
 
-* File Name: email-success.html
+* **_Route:_ /email-success**
+* **File Name: email-success.html**
 
-The page displays a Success title and allows the user to choose to enter or to convert ARC
+![Email Success - mobile](https://i.imgur.com/RIfTSyz.png)
+![Email Success - desktop](https://i.imgur.com/umSBfGF.png)
 
-![](http://i.imgur.com/OdjAV5E.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956777/preview)
+[> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956777/preview)
 
-* Title
-     * Text: "Success!"
+***
 
-* Label
-     * Text: "Your account file combined with your password will always give you access to your SWT balance."
+This page contains:
 
-* Button 
-     * Text: "enter swarm.city"
-     * swarm.city is in bold
-     * Route: go to page where create new user was started from
+* **Title (main-title1, blue):** "Succes!"
+* **bodytext (body-bold, grey4):** "The file has been sent to your email.  Your account file combined with your password will always give you access to your SWT balance."
+* **(CLICKABLE) Big Text Button (grey4, full white bg):** "enter swarm.city"
+     * _Route:_ go to page where create user was started from
+* **(CLICKABLE) link (blue): "convert my ARC to SWT"
+     * _Route:_ [Start convert-flow](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-ARC)
 
-* Text Link
-     * Text" "convert ARC to SWT"
-     * Blue color
+***
+
+Extra Non-visible Design-info:
+
+* On desktop all elements align to the left
