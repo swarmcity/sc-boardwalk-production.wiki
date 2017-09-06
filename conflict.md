@@ -1,4 +1,4 @@
-![](http://i.imgur.com/yhwavWa.png)
+![](http://i.imgur.com/lxhev51.png)
 
 * [Start conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/Start-conflict)
 * [Cancel conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-conflict)
