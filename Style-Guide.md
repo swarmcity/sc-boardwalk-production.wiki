@@ -176,7 +176,7 @@ A sprite is used to hold and show all the icons in the app. The icons are create
 Following an article by Andreas Norman (https://www.andreasnorman.com/how-to-easily-create-image-sprites-for-retina-displays/), we've made 2 files available: 'SwarmCity-Sprite-normal.png' and 'SwarmCity-Sprite-doublesize.png'.
 
 
-![Swarm City Sprite](http://i.imgur.com/9X3GI86.png)
+![Swarm City Sprite](https://i.imgur.com/nFxIWmr.png)
 
 Below you'll find the **coordinates** of each icon on 'SwarmCity-Sprite-normal.png'. (To find the coordinates of 'SwarmCity-Sprite-doublesize.png', just do these x2). They mark the top left corner of the icon. 
 
@@ -244,6 +244,11 @@ Below you'll find the **coordinates** of each icon on 'SwarmCity-Sprite-normal.p
 
 ### Default avatar
 * **grey4 _(!size 72x72px)_** x:-108px | y:-162px
+
+### small-arrow up
+* **blue _(small)_** x:-288px | y:-198px
+* **grey4 _(small)_** x:-288px | y:-234px
+
 
 ****
 
