@@ -13,7 +13,7 @@ The page allows the user to choose how they would like to restore their account.
 
 This page contains:
 
-* **(CLICKABLE) X-mark (white, small):**
+* **(CLICKABLE) X-mark (grey4, small):**
     * _Routing_: [New-Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
 * **Title (main-title1, grey3b):** "How do you want to restore your account?"
 * **(CLICKABLE)Big text button - full white:** "with a private key"
