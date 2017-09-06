@@ -1,10 +1,10 @@
 The page allows the user to upload an avatar, crop and rotate it.
 
-* **_Route:_ /resize-avatar**
-* **File Name: resize-avatar.html**
+* **_Route:_ /upload-avatar**
+* **File Name: upload-avatar.html (former resize-avatar.html)**
 
-![Resize avatar - mobile](https://i.imgur.com/zeLTjgQ.png)
-![Resize avatar - desktop](https://i.imgur.com/DnrzhKk.png)
+![Upload avatar - mobile](https://i.imgur.com/zeLTjgQ.png)
+![Upload avatar - desktop](https://i.imgur.com/DnrzhKk.png)
 
 
 [> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/245060108)
