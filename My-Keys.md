@@ -1,42 +1,32 @@
-* Route: /my-keys
-
-* File Name: my-keys.html
-
 The user can view his public key and a button to show private key. 
 
-![](http://i.imgur.com/XXSvrZr.png)
-[Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956778/preview)
+* **_Route:_ /my-keys**
+* **File Name: my-keys.html**
 
+![My Keys - mobile](https://i.imgur.com/dOrdHj5.png)
+![My Keys - desktop](https://i.imgur.com/bF1NfiD.png)
 
-* X button
+[> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956778/preview)
+
+***
+
+This page contains:
+
+* **(CLICKABLE) X-mark (grey4, small):**
      * Route: [Make backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make-backup)
+* **txt (small-light, grey4) :** "Your public key"
+* **public key (body-bold, grey4)**
+* **(CLICKABLE) link (blue):** "copy public key" > clicking this link will add the public jey to your clipboard
+* **QR Code:** > image: Generate QR code Image
+* Horizontally ruled line (#9B9B9B, 20% opacity)
 
-* Title
-     * Text: "Your public key"
-
-* Label
-     * Text: "0xdf8d7f8g678dfshuweuewfoijfrod"
-
-* Text Link
-     * Text: "Copy Public Key"
-     * Blue color all lower case
-
-* QR Code
-     * Image: Generate QR code Image
-
-* Horizontally ruled line 
-
-* Title
-     * Text: "Your private key"
-
-* Label
-     * Text: "Be careful in displaying your private key. It's the only thing needed to steal your funds."
-
-* Text Link
-     * Text: "show private key"
-     * Blue color all lower case
+* **txt (small-light, grey4) :** "Your public key"
+* **txt (body-default, grey4):** "Be careful in displaying your private key. It's the only thing needed to steal your funds."
+* **(CLICKABLE) link (blue):** "show private key"
      * Route: [Show Private Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/show-private-key)
 
+***
 
+Extra Non-visible Design-info:
 
-
+* on desktop, align all elements to the left
