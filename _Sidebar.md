@@ -63,8 +63,7 @@
 
 ### [Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/Profile)
 * [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
-* [Change username](https://github.com/swarmcity/sc-boardwalk-production/wiki/change-username)
-* [Change avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/change-avatar)
+* [Change avatar and username](https://github.com/swarmcity/sc-boardwalk-production/wiki/change-avatar-and-username)
 * [Resize avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar)
 * [Make Backup profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/make-backup-profile)
 * [Download success profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/download-success-profile)
