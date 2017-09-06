@@ -17,7 +17,7 @@ This page contains:
 
 * **Warning Box**
      * **icon(Alert, blue, normal)**
-     * **Bodytext (body-bold, grey4): "There is no password recovery available in Swarm City. Choose your password with care."
+     * **Bodytext (body-bold, grey4):** "There is no password recovery available in Swarm City. Choose your password with care."
 
 * **(CLICKABLE)Icon button (Next, blue, normal):**
      * Route: [Choose password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
