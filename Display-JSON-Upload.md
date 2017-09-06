@@ -1,0 +1,18 @@
+
+
+***
+This component will be used to upload the JSON file when restoring an account.
+
+It first appears as a big text button. Clicking this will open the browser-window, in which the user selects his file. Then the filename is repeated with an x-mark next to it (to remove the file). A icon-button with V-mark is displayed on the button to confirm using this file.
+
+* **File Name: display-json-upload.html**
+* **Appears on: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)**
+
+***
+
+This component contains:
+
+* **(CLICKABLE) Big text button (full white, blue):** "select file" > is only visible when no file is uploaded. Tapping on this will open a browser window to locate the file
+* **Filename (body-bold, grey4):** > is only visible when a file is uploaded.
+* **(CLICKABLE) X-mark (normal, grey4):**  > is only visible when a file is uploaded. When tapped, it will remove the uploaded file and show the big text button 'select file' again.
+* **(CLICKABLE) Big icon button (V-mark, blue):** > is only visible when a file is uploaded. Look at 'Extra non-visible design-info' for more info on where this leads when tapped
