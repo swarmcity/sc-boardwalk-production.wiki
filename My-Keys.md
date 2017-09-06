@@ -17,9 +17,8 @@ This page contains:
 * **txt (small-light, grey4) :** "Your public key"
 * **public key (body-bold, grey4)**
 * **(CLICKABLE) link (blue):** "copy public key" > clicking this link will add the public jey to your clipboard
-* **QR Code:** > image: Generate QR code Image
-* Horizontally ruled line (#9B9B9B, 20% opacity)
-
+* **QR Code:** > image: Generate QR code public key
+* **Horizontally ruled line (#9B9B9B, 20% opacity)**
 * **txt (small-light, grey4) :** "Your public key"
 * **txt (body-default, grey4):** "Be careful in displaying your private key. It's the only thing needed to steal your funds."
 * **(CLICKABLE) link (blue):** "show private key"
