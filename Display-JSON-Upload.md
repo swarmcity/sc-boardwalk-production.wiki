@@ -1,7 +1,9 @@
 **When no file is selected:**
+
 ![Display JSON - no file selected](https://i.imgur.com/YW3vFrv.png)
 
 **When a file is selected:**
+
 ![Display JSON - file selected](https://i.imgur.com/CsxexMZ.png)
 
 ***
