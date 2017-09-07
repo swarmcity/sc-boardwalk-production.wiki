@@ -1,4 +1,4 @@
-The page notify the user that the email is succesfully send. It then allows the user to choose to enter or to convert ARC.
+The page notifies the user that the email is successfully send. It then allows the user to choose to enter swarm city or to convert ARC.
 
 * **_Route:_ /email-success**
 * **File Name: email-success.html**
