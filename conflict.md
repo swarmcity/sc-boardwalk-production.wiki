@@ -1,4 +1,4 @@
-![](http://i.imgur.com/lxhev51.png)
+![](http://i.imgur.com/JTsc1jE.png)
 
 * [Start conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/Start-conflict)
 * [Cancel conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-conflict)
@@ -8,3 +8,4 @@
 * [Conflict chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-chat)
 * [Conflict Resolve](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-resolve)
 * [Resolve processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/resolve-processing)
+* [Resolve conflict detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/resolve-conflict-detail)
