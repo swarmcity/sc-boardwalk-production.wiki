@@ -1,7 +1,3 @@
-### STATUS:
-- **UX / UI:** done on 08.25.2017
-- **Tech / data:** in progress
-***
 This page is the first page a user will see when going to http://swarm.city. It exists of 3 big parts/sections: YELLOW (for actually entering Swarm City), WHITE (extra information about Swarm City), and GREY (links to Swarm City on different platforms and social media sites).
 
 * **File Name: page-welcome.html**
@@ -49,3 +45,25 @@ Extra non-visible design-info:
 When hitting the 'enter-here' button with the next screen not ready yet, the button disappears and has a loading animation (3 dots) on the place where the button was.
 
 On desktop, the elements in the yellow part are not centered: the logo+titles are aligned left and the button is aligned right. Display-language-selected is still in the same position. In the white part, the links are inline positioned.
+
+***
+Page transitions:
+
+#### Welcome > /htg-view-list (3 animations)
+* (_Welcome-page_) yellow part slide-up:
+    * from: {top:0};
+    * to:  {top:-500px};
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+* (_Welcome-page_) white part slide-down:
+    * from: 
+    * to: 
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+*  (_/htg-view-list-page_) general fade-in of all elements:
+    * from: 
+    * to: 
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
