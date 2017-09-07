@@ -284,3 +284,25 @@ And now we can specify the keyframes
     100%  {opacity:100;}
 }
 ```
+
+### Page specific transitions:
+#### Start > /htg-view-list (3 animations)
+On Start-page
+* yellow part slide-up
+    * from: current Ypos
+    * to: -500px Ypos
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+* white part slide-down
+    * from: 
+    * to: 
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+On /htg-view-list-page
+* general fade-in (all elements)
+    * from: 
+    * to: 
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
