@@ -33,7 +33,7 @@ This page contains:
 * **(CLICKABLE) Link (blue):** "scan QR code" > leads to QR code scanner on device
     * _Routing_: t.b.d.
 * **(CLICKABLE) Icon button (V-mark, blue):** is disabled until a valid private key is entered
-     * Route: [Choose-Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
+     * Route: [Choose-Avatar-and-Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-avatar-and-Username)
 ***
 
 Extra non-visible design-info:
