@@ -17,7 +17,7 @@ This page contains:
 * **Title (main-title1, white):** "You must be new here"
 * **Subtitle (small-light, white):** "No account was found. When you restore or create a new account, it is stored locally on your device."
 * **Big text button:* "create account"
-     * Route: [choose-username/](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-username)
+     * Route: [choose-avatar-and-username/](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-avatar-and-username)
 * **Big text button:* "restore account"
      * Route: [restore-account/](https://github.com/swarmcity/sc-boardwalk-production/wiki/Restore-Account)
 
