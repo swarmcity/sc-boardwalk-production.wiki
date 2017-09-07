@@ -50,15 +50,15 @@ On desktop, the elements in the yellow part are not centered: the logo+titles ar
 Page transitions:
 
 #### Welcome > /htg-view-list (3 animations)
-* (_Welcome-page_) yellow part slide-up:
+* (_Welcome-page_) The yellow part should slide up:
     * from: {top:0};
     * to:  {top:-500px};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
-* (_Welcome-page_) white part slide-down:
-    * from: 
-    * to: 
+* (_Welcome-page_) The white part should slide down:
+    * from: {bottom:0}; **> don't know how this should be defined?** 
+    * to:  {bottom:0};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
