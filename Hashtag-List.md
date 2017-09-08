@@ -54,3 +54,35 @@ Extra non-visible design-information
 * Sticky header. Contains of `<display-my-info>`, the logout-icon and `<display-filter-list>`. Header has the same bg as the total page. `<display-hashtag-list>` is 100% width, scrolls "under the header"
 * `<display-hashtag-list>` has a desktop-specific styling > more info on the [display-hashtag-list component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-List)
 * distance `<display-my-info>` to `<display-filter-list>`: mobile: 50px - desktop: 100px
+
+***
+
+Page specific transitions:
+
+#### Expand filter-list (2 animations)
+* (_page hashtag list_) The menu should slide down:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag list_) The opacity of the hashtag-list itself should reduce to 20%:
+    * from: {opacity:100%};
+    * to: {opacity:20%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+
+#### Collapse filter-list (2 animations)
+* (_page hashtag list_) The menu should slide down:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag list_) The opacity of the hashtag-list itself should increase to 100%:
+    * from: {opacity:20%};
+    * to: {opacity:100%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
