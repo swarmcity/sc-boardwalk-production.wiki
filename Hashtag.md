@@ -85,63 +85,6 @@ Extra non-visible design-information
 
 Page specific transitions:
 
-#### Expand filter-deals (2 animations)
-* (_page hashtag_) The menu should slide down:
-    * from:
-    * to:  
-    * duration: 200ms
-    * bezier curve: bezier(0.42,0,0.177,0.751)
-
-* (_page hashtag_) The opacity of the hashtag-list itself should reduce to 20%:
-    * from: {opacity:100%};
-    * to: {opacity:20%};
-    * duration: 100ms
-    * bezier curve: bezier(0.42,0,0.177,0.751)
-
-
-#### Collapse filter-deals (2 animations)
-* (_page hashtag_) The menu should slide up:
-    * from:
-    * to:  
-    * duration: 200ms
-    * bezier curve: bezier(0.42,0,0.177,0.751)
-
-* (_page hashtag_) The opacity of the hashtag-list itself should increase to 100%:
-    * from: {opacity:20%};
-    * to: {opacity:100%};
-    * duration: 100ms
-    * bezier curve: bezier(0.42,0,0.177,0.751)
-
-
-#### Expand hashtag-about (2 animations)
-* (_page hashtag_) The menu should slide down:
-    * from:
-    * to:  
-    * duration: 200ms
-    * bezier curve: bezier(0.42,0,0.177,0.751)
-
-* (_page hashtag_) The opacity of the hashtag-list itself should reduce to 20%:
-    * from: {opacity:100%};
-    * to: {opacity:20%};
-    * duration: 100ms
-    * bezier curve: bezier(0.42,0,0.177,0.751)
-
-
-#### Expand hashtag-about (2 animations) > if filter is open, then it should collaps when expanding the hashtag-about
-* (_page hashtag_) The menu should slide up:
-    * from:
-    * to:  
-    * duration: 200ms
-    * bezier curve: bezier(0.42,0,0.177,0.751)
-
-* (_page hashtag_) The opacity of the hashtag-list itself should increase to 100%:
-    * from: {opacity:20%};
-    * to: {opacity:100%};
-    * duration: 100ms
-    * bezier curve: bezier(0.42,0,0.177,0.751)
-
-[Youtube-link t.b.d.](yesyes)
-
 #### Hashtag > Hashtag List (8 animations in total)
 * (_Hashtag List_) The words 'Filter-list' should appear:
     * check [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
@@ -230,5 +173,66 @@ Page specific transitions:
     * to:  {X position as designed};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
+
+[Youtube-link t.b.d.](yesyes)
+
+#### Expand filter-deals (2 animations)
+* (_page hashtag_) The menu should slide down:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag_) The opacity of the hashtag-list itself should reduce to 20%:
+    * from: {opacity:100%};
+    * to: {opacity:20%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+[Youtube-link t.b.d.](yesyes)
+
+
+#### Collapse filter-deals (2 animations)
+* (_page hashtag_) The menu should slide up:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag_) The opacity of the hashtag-list itself should increase to 100%:
+    * from: {opacity:20%};
+    * to: {opacity:100%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+[Youtube-link t.b.d.](yesyes)
+
+#### Expand hashtag-about (2 animations)
+* (_page hashtag_) The menu should slide down:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag_) The opacity of the hashtag-list itself should reduce to 20%:
+    * from: {opacity:100%};
+    * to: {opacity:20%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+[Youtube-link t.b.d.](yesyes)
+
+
+#### Expand hashtag-about (2 animations) > if filter is open, then it should collaps when expanding the hashtag-about
+* (_page hashtag_) The menu should slide up:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag_) The opacity of the hashtag-list itself should increase to 100%:
+    * from: {opacity:20%};
+    * to: {opacity:100%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
 
 [Youtube-link t.b.d.](yesyes)
