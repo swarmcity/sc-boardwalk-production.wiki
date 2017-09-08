@@ -140,6 +140,7 @@ Page specific transitions:
     * duration: 100ms
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
+[Youtube-link t.b.d.](yesyes)
 
 #### Hashtag List > Hashtag (7 animations in total)
 * (_Hashtag List_) The words 'Filter-list' should disappear:
@@ -178,6 +179,5 @@ Page specific transitions:
     * to:  {X position as designed};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
-
 
 [Youtube-link t.b.d.](yesyes)
