@@ -24,3 +24,38 @@ Extra non-visible design-info:
 * Sticky header. Contains of the x-mark and the bodytext. Header has the same bg as the total page.
 * On desktop, align all elements towards the left
 * `<display-language buttons>` is 100% width, but in the component itself, the btns should have a width of 80vw, and a maxwidth of 375px.
+
+***
+
+Page specific transitions:
+
+#### Welcome > Language  (2 animations)
+*  (_Language_) slide over of language-bg:
+    * from: {normal Y position -100vh};
+    * to:  {normal Y position};
+    * duration: 300
+    * bezier curve: bezier(0.177,0,0.086,1)
+
+*  (_Language_) slide over and fade-in of elements on language-page:
+    * from: {normal Y position -50vh, opacity:0 };
+    * to:  {normal Y position, opacity:1 };
+    * duration: 300
+    * bezier curve: bezier(0.177,0,0.086,1)
+
+[Youtube-link t.b.d.](yesyes)
+
+
+#### Language > Welcome  (2 animations)
+*  (_Language_) slide out of language-bg:
+    * from: {normal Y position};
+    * to:  {normal Y position -100vh};
+    * duration: 300
+    * bezier curve: bezier(0.177,0,0.086,1)
+
+*  (_Language_) slide out and fade-in of elements on language-page:
+    * from: {normal Y position, opacity:1 };
+    * to:  {normal Y position -50vh, opacity:0 };
+    * duration: 300
+    * bezier curve: bezier(0.177,0,0.086,1)
+
+[Youtube-link t.b.d.](yesyes)
