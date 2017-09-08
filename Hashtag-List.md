@@ -57,7 +57,22 @@ Extra non-visible design-information
 
 ***
 
-Page specific transitions:
+Page transitions:
+
+#### Welcome > /htg-view-list (3 animations)
+* (_Welcome-page_) The yellow part should slide up:
+    * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
+
+* (_Welcome-page_) The white part should slide down:
+    * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
+
+*  (_/htg-view-list-page_) general fade-in of all elements:
+    * from: {opacity:0};
+    * to:  {opacity:1};
+    * duration: 300
+    * delay: 150
+    * bezier curve: bezier(0.42,0,0.58,1)
+
 
 #### Expand filter-list (2 animations)
 * (_page hashtag list_) The menu should slide down:
@@ -67,8 +82,8 @@ Page specific transitions:
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 * (_page hashtag list_) The opacity of the hashtag-list itself should reduce to 20%:
-    * from: {opacity:100%};
-    * to: {opacity:20%};
+    * from: {opacity:1};
+    * to: {opacity:0.2};
     * duration: 100ms
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
@@ -81,8 +96,8 @@ Page specific transitions:
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 * (_page hashtag list_) The opacity of the hashtag-list itself should increase to 100%:
-    * from: {opacity:20%};
-    * to: {opacity:100%};
+    * from: {opacity:0.2};
+    * to: {opacity:1};
     * duration: 100ms
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
