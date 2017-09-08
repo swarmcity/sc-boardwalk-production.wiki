@@ -142,7 +142,7 @@ Page specific transitions:
 
 [Youtube-link t.b.d.](yesyes)
 
-#### Hashtag > Hashtag List (7 animations in total)
+#### Hashtag > Hashtag List (8 animations in total)
 * (_Hashtag List_) The words 'Filter-list' should appear:
     * check [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
 
@@ -152,6 +152,11 @@ Page specific transitions:
 *  (_Hashtag List_) All the hashtags in hashtaglist should come from the left and move right in of the view-port:
     * check [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
 
+* (_Hashtag_) The +button should appear and move down a little:
+    * from: { Y position as designed -30px};
+    * to:  { Y position as designed };
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
 
 * (_Hashtag_) The left-arrow icon should move out of viewport to the right:
     * from: { X position as designed };
@@ -183,7 +188,7 @@ Page specific transitions:
 [Youtube-link t.b.d.](yesyes)
 
 
-#### Hashtag List > Hashtag (7 animations in total)
+#### Hashtag List > Hashtag (8 animations in total)
 * (_Hashtag List_) The words 'Filter-list' should disappear:
     * check [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
 
@@ -195,6 +200,11 @@ Page specific transitions:
 *  (_Hashtag List_) All the hashtags in hashtaglist should move left out of the view-port:
     * check [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
 
+* (_Hashtag_) The +button should disappear and move up a little:
+    * from: { Y position as designed};
+    * to:  { Y position as designed -30px };
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
 
 * (_Hashtag_) The left-arrow icon should move in from the right:
     * from: { X position : 50px outside of the viewport on the right };
