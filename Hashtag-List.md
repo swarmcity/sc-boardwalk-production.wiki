@@ -74,7 +74,7 @@ Page specific transitions:
 
 
 #### Collapse filter-list (2 animations)
-* (_page hashtag list_) The menu should slide down:
+* (_page hashtag list_) The menu should slide up:
     * from:
     * to:  
     * duration: 200ms
