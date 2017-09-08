@@ -11,4 +11,4 @@ Nitifications presents the list of unread notifications.
 
 ***
 
-[notifications triggered](http://i.imgur.com/DNMUQ2x.png)
+![notifications triggered](http://i.imgur.com/DNMUQ2x.png)
