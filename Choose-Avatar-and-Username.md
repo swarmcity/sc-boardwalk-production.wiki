@@ -1,7 +1,7 @@
 The page allows the  user to choose an avatar and a a username or cancel the account creation process.
 
-* **_Route:_ /choose-avatar-and-username** (doublecheck?)
-* **File Name: choose-avatar-and-username.html** (doublecheck?)
+* **_Route:_ /choose-avatar-and-username**
+* **File Name: choose-avatar-and-username.html**
 
 ![Choose avatar and username - mobile](https://i.imgur.com/MaMxoxW.png)
 ![Choose avatar and username - desktop](https://i.imgur.com/lgoDXKc.png)
