@@ -12,7 +12,7 @@ This page is used to display the deals on a certain hashtag. The deals can be fi
 
 #### No deals 
 ![Hashtag no deals - mobile](http://i.imgur.com/TNKdRjZ.png)
-![Hashtag no deals - desktop(http://i.imgur.com/f3lUtoc.png)
+![Hashtag no deals - desktop](http://i.imgur.com/f3lUtoc.png)
 
 #### With account
 ![Hashtaglist with account - mobile](http://i.imgur.com/bO0c1Zk.png)
