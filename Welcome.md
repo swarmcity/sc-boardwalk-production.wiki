@@ -63,7 +63,4 @@ Page transitions:
     * bezier curve: bezier(0.42,0,0.58,1)
 
 *  (_/htg-view-list-page_) general fade-in of all elements:
-    * from: 
-    * to: 
-    * duration: 300
-    * bezier curve: bezier(0.42,0,0.58,1)
+    * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
