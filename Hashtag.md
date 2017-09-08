@@ -81,7 +81,7 @@ Extra non-visible design-information
 * Sticky header. Contains of `<display-my-info>`, the arrowleft-icon (on the upper row), the big hashtag, `<display-hashtag-about>` and `<display-filter-deals>` (on the lower row). Header has the same bg as the total page. `<display-hashtag-deals>` is 100% width, scrolls "under the header"
 * `<display-hashtag-deals>` has a desktop-specific styling > more info on the [display-hashtag-deals component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-Deals)
 
-
+***
 
 Page specific transitions:
 
