@@ -59,7 +59,7 @@ Extra non-visible design-information
 
 Page transitions:
 
-#### Welcome > /htg-view-list (3 animations)
+#### Welcome > Hashtag List (3 animations)
 * (_Welcome-page_) The yellow part should slide up:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
@@ -74,6 +74,24 @@ Page transitions:
     * bezier curve: bezier(0.42,0,0.58,1)
 
 [Youtube-link t.b.d.](yesyes)
+
+
+#### Hashtag List > Welcome (3 animations)
+* (_Welcome-page_) The yellow part should slide up:
+    * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
+
+* (_Welcome-page_) The white part should slide down:
+    * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
+
+*  (_/htg-view-list-page_) general fade-out of all elements:
+    * from: {opacity:1};
+    * to:  {opacity:0};
+    * duration: 300
+    * delay: 150
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+[Youtube-link t.b.d.](yesyes)
+
 
 #### Hashtag List > Hashtag (8 animations in total)
 * (_Hashtag List_) The words 'Filter-list' should disappear:
