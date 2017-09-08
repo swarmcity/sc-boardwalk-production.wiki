@@ -80,3 +80,63 @@ This page contains:
 Extra non-visible design-information
 * Sticky header. Contains of `<display-my-info>`, the arrowleft-icon (on the upper row), the big hashtag, `<display-hashtag-about>` and `<display-filter-deals>` (on the lower row). Header has the same bg as the total page. `<display-hashtag-deals>` is 100% width, scrolls "under the header"
 * `<display-hashtag-deals>` has a desktop-specific styling > more info on the [display-hashtag-deals component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Hashtag-Deals)
+
+
+
+Page specific transitions:
+
+#### Expand filter-deals (2 animations)
+* (_page hashtag_) The menu should slide down:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag_) The opacity of the hashtag-list itself should reduce to 20%:
+    * from: {opacity:100%};
+    * to: {opacity:20%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+
+#### Collapse filter-deals (2 animations)
+* (_page hashtag_) The menu should slide up:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag_) The opacity of the hashtag-list itself should increase to 100%:
+    * from: {opacity:20%};
+    * to: {opacity:100%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+
+#### Expand hashtag-about (2 animations)
+* (_page hashtag_) The menu should slide down:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag_) The opacity of the hashtag-list itself should reduce to 20%:
+    * from: {opacity:100%};
+    * to: {opacity:20%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+
+#### Expand hashtag-about (2 animations) > if filter is open, then it should collaps when expanding the hashtag-about
+* (_page hashtag_) The menu should slide up:
+    * from:
+    * to:  
+    * duration: 200ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_page hashtag_) The opacity of the hashtag-list itself should increase to 100%:
+    * from: {opacity:20%};
+    * to: {opacity:100%};
+    * duration: 100ms
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
