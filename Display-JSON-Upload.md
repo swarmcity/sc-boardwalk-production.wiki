@@ -30,5 +30,5 @@ Extra non-visible design-info:
 * On desktop, all elements align to the left > See the component in the [JSON upload page](https://github.com/swarmcity/sc-boardwalk-production/wiki/JSON-File) to see how it aligns
 * Big icon button with blue V-mark - Routing (By Will):
      * if geth standard wallet is detected: Route:[Choose Avatar and Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-avatar-and-Username)
-     * if arc-wallet is detected: Route:[Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) user logged in, account locked
-     * if sc account file is detected: Route:[Hashtag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) user logged in, account locked 
+     * if arc-wallet is detected: Route: user goes back to where he entered the new account flow, user logged in, account locked
+     * if sc account file is detected: Route: user goes back to where he entered the new account flow, user logged in, account locked 
