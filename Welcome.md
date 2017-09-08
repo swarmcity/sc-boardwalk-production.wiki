@@ -49,7 +49,7 @@ On desktop, the elements in the yellow part are not centered: the logo+titles ar
 ***
 Page transitions:
 
-#### Welcome > /htg-view-list (3 animations)
+#### Welcome > Hashtag List (3 animations)
 * (_Welcome-page_) The yellow part should slide up:
     * from: {top:0};
     * to:  {top:-500px};
@@ -64,3 +64,31 @@ Page transitions:
 
 *  (_/htg-view-list-page_) general fade-in of all elements:
     * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
+
+[Youtube-link t.b.d.](yesyes)
+
+#### Hashtag List > Welcome  (3 animations)
+* (_Welcome-page_) The yellow part should slide down:
+    * from: {top:-500px};
+    * to:  {top:0px};
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+* (_Welcome-page_) The white part should slide up:
+    * from: {bottom:0};
+    * to:  {bottom:0}; **> don't know how this should be defined?** 
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+*  (_/htg-view-list-page_) general fade-in of all elements:
+    * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
+
+[Youtube-link t.b.d.](yesyes)
+
+#### Welcome > Language  (2 animations)
+*  (_Language_) slide over of language-bg:
+    * check [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language) for this animation
+*  (_Language_) slide over and fade-in of elements on language-page:
+    * check [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language) for this animation
+
+[Youtube-link t.b.d.](yesyes)
