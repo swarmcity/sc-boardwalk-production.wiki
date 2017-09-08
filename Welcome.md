@@ -92,3 +92,12 @@ Page transitions:
     * check [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language) for this animation
 
 [Youtube-link t.b.d.](yesyes)
+
+
+#### Language > Welcome  (2 animations)
+*  (_Language_) slide out of language-bg:
+    * check [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language) for this animation
+*  (_Language_) slide out and fade-in of elements on language-page:
+    * check [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language) for this animation
+
+[Youtube-link t.b.d.](yesyes)
