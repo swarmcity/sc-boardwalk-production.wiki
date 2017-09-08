@@ -75,7 +75,7 @@ Page transitions:
 
 [Youtube-link t.b.d.](yesyes)
 
-#### Hashtag List > Hashtag (7 animations in total)
+#### Hashtag List > Hashtag (8 animations in total)
 * (_Hashtag List_) The words 'Filter-list' should disappear:
     * from: {opacity:1};
     * to:  {opacity:0};
@@ -94,6 +94,9 @@ Page transitions:
     * duration: 300
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
+* (_Hashtag_) The +button should appear and move down a little:
+    * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
+
 * (_Hashtag_) The left-arrow icon should move in from the right:
     * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
 
@@ -108,7 +111,7 @@ Page transitions:
 
 [Youtube-link t.b.d.](yesyes)
 
-#### Hashtag > Hashtag List (7 animations in total)
+#### Hashtag > Hashtag List (8 animations in total)
 * (_Hashtag List_) The words 'Filter-list' should appear:
     * from: {opacity:0};
     * to:  {opacity:1};
@@ -126,6 +129,9 @@ Page transitions:
     * to:  {X position +100vw}; **> I don't know if this is a real thing :)**
     * duration: 300
     * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_Hashtag_) The +button should disappear and move up a little:
+    * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
 
 * (_Hashtag_) The left-arrow icon should move out of viewport to the right:
     * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
