@@ -3,7 +3,7 @@ Similar page as [My Keys](https://github.com/swarmcity/sc-boardwalk-production/w
 * **_Route:_ /show-private-key**
 * **File Name: show-private-key.html**
 
-![Show Private Key - mobile](https://i.imgur.com/BmkCnTR.png)
+![Show Private Key - mobile](http://i.imgur.com/8myuAh7.png)
 ![Show Private Key - desktop](https://i.imgur.com/GLOt0hE.png)
 
 [> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956778/preview)
