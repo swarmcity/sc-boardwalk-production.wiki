@@ -123,6 +123,9 @@ Page transitions:
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 
+[Youtube-link t.b.d.](yesyes)
+
+
 #### Collapse filter-list (2 animations)
 * (_page hashtag list_) The menu should slide up:
     * from:
@@ -136,3 +139,38 @@ Page transitions:
     * duration: 100ms
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
+[Youtube-link t.b.d.](yesyes)
+
+
+#### Hashtag > Hashtag List (7 animations in total)
+* (_Hashtag List_) The words 'Filter-list' should appear:
+    * from: {opacity:0};
+    * to:  {opacity:1};
+    * duration: 100
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_Hashtag List_) The Logout-icon appears while moving down a little:
+    * from: {opacity:0, current Y position};
+    * to:  {opacity:1,  current Y position +30px};
+    * duration: 100
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+*  (_Hashtag List_) All the hashtags in hashtaglist should come from the left and move right in of the view-port:
+    * from: {current X position};
+    * to:  {X position +100vw}; **> I don't know if this is a real thing :)**
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.177,0.751)
+
+* (_Hashtag_) The left-arrow icon should move out of viewport to the right:
+    * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
+
+* (_Hashtag_) The hashtag and hashtag-about should move out of viewport to the right:
+    * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
+
+* (_Hashtag_) The filter-deals should move out of viewport to the right:
+    * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
+
+* (_Hashtag_) The deals should move out of viewport to the right:
+    * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
+
+[Youtube-link t.b.d.](yesyes)
