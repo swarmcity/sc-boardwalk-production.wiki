@@ -59,7 +59,7 @@ Extra non-visible design-information
 
 Page transitions:
 
-#### Welcome > Hashtag List (3 animations - 4 if account is found)
+#### Welcome > Hashtag List (5 animations - 6 if account is found)
 * (_Welcome-page_) The yellow part should slide up:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
@@ -73,9 +73,25 @@ Page transitions:
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
+
+*  (_/htg-view-list-page_) fade-in of logouticon:
+    * from: {opacity:0};
+    * to:  {opacity:1};
+    * duration: 200
+    * delay: 100
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+*  (_/htg-view-list-page_) fade-in of filter list:
+    * from: {opacity:0};
+    * to:  {opacity:1};
+    * duration: 200
+    * delay: 100
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+
 *  (_/htg-view-list-page_) if account is found, the display-my-info should appear and move down:
-    * from: {opacity:0; original Y-position};
-    * to:  {opacity:1; original Y-position-50px };
+    * from: {opacity:0; original Y-position-50px};
+    * to:  {opacity:1; original Y-position};
     * duration: 200
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
@@ -83,18 +99,40 @@ Page transitions:
 [Youtube-link t.b.d.](yesyes)
 
 
-#### Hashtag List > Welcome (3 animations)
+#### Hashtag List > Welcome (5 animations, 6 if account is found)
 * (_Welcome-page_) The yellow part should slide up:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
 * (_Welcome-page_) The white part should slide down:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
-*  (_/htg-view-list-page_) general fade-out of all elements:
+
+*  *  (_/htg-view-list-page_) fade-out and move-down of hashtaglist:
     * from: {opacity:1};
     * to:  {opacity:0};
     * duration: 300
     * delay: 150
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+*  (_/htg-view-list-page_) fade-out of logouticon:
+    * from: {opacity:1};
+    * to:  {opacity:0};
+    * duration: 200
+    * delay: 100
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+*  (_/htg-view-list-page_) fade-out of filter list:
+    * from: {opacity:1};
+    * to:  {opacity:0};
+    * duration: 200
+    * delay: 100
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+*  (_/htg-view-list-page_) if account is found, the display-my-info should disappear and move up:
+    * from: {opacity:1; original Y-position};
+    * to:  {opacity:0; original Y-position-50px };
+    * duration: 200
+    * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
 [Youtube-link t.b.d.](yesyes)
