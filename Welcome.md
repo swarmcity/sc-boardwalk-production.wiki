@@ -62,7 +62,7 @@ Page transitions:
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
-*  (_/htg-view-list-page_) general fade-in of all elements:
+*  (_/htg-view-list-page_) fade-in and move-up of hashtaglist:
     * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
 
 [Youtube-link t.b.d.](yesyes)
