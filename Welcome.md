@@ -75,7 +75,7 @@ Page transitions:
     * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
 
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the animation-video!](https://youtu.be/B5BohAIGvKw)
 
 #### Hashtag List > Welcome  (5 animations, 6 if account was found)
 * (_Welcome-page_) The yellow part should slide down:
