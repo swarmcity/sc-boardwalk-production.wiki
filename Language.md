@@ -37,7 +37,7 @@ Page specific transitions:
     * bezier curve: bezier(0.177,0,0.086,1)
 
 *  (_Language_) slide over and fade-in of elements on language-page:
-    * from: {normal Y position -50vh, opacity:0 };
+    * from: {normal Y position -20vh, opacity:0 };
     * to:  {normal Y position, opacity:1 };
     * duration: 300
     * bezier curve: bezier(0.177,0,0.086,1)
