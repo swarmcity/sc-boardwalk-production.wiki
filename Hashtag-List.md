@@ -96,7 +96,8 @@ Page transitions:
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: Welcome to Hashtaglist'](https://youtu.be/B5BohAIGvKw)
+
 
 
 #### Hashtag List > Welcome (5 animations, 6 if account is found)
@@ -135,7 +136,8 @@ Page transitions:
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: Welcome to Hashtaglist'](https://youtu.be/B5BohAIGvKw)
+
 
 
 #### Hashtag List > Hashtag (8 animations in total)
