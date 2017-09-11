@@ -49,7 +49,7 @@ On desktop, the elements in the yellow part are not centered: the logo+titles ar
 ***
 Page transitions:
 
-#### Welcome > Hashtag List (3 animations)
+#### Welcome > Hashtag List (5 animations, 6 if account is found)
 * (_Welcome-page_) The yellow part should slide up:
     * from: {top:0};
     * to:  {top:-500px};
@@ -65,9 +65,19 @@ Page transitions:
 *  (_/htg-view-list-page_) fade-in and move-up of hashtaglist:
     * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
 
+*  (_/htg-view-list-page_) fade-in of logouticon:
+    * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
+
+*  (_/htg-view-list-page_) fade-in of filter list:
+    * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
+
+*  (_/htg-view-list-page_) if account is found, the display-my-info should appear and move down:
+    * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
+
+
 [Youtube-link t.b.d.](yesyes)
 
-#### Hashtag List > Welcome  (3 animations)
+#### Hashtag List > Welcome  (5 animations, 6 if account was found)
 * (_Welcome-page_) The yellow part should slide down:
     * from: {top:-500px};
     * to:  {top:0px};
@@ -80,8 +90,19 @@ Page transitions:
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
-*  (_/htg-view-list-page_) general fade-in of all elements:
+
+*  (_/htg-view-list-page_) fade-out and move-down of hashtaglist:
     * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
+
+*  (_/htg-view-list-page_) fade-out of logouticon:
+    * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
+
+*  (_/htg-view-list-page_) fade-out of filter list:
+    * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
+
+*  (_/htg-view-list-page_) if account is found, the display-my-info should disappear and move up:
+    * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
+
 
 [Youtube-link t.b.d.](yesyes)
 
