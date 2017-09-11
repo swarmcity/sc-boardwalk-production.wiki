@@ -42,7 +42,7 @@ Page specific transitions:
     * duration: 300
     * bezier curve: bezier(0.177,0,0.086,1)
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/yj54R6TLczg)
 
 
 #### Language > Welcome  (2 animations)
@@ -54,8 +54,8 @@ Page specific transitions:
 
 *  (_Language_) slide out and fade-in of elements on language-page:
     * from: {normal Y position, opacity:1 };
-    * to:  {normal Y position -50vh, opacity:0 };
+    * to:  {normal Y position -20vh, opacity:0 };
     * duration: 300
     * bezier curve: bezier(0.177,0,0.086,1)
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/yj54R6TLczg)
