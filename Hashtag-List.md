@@ -59,18 +59,25 @@ Extra non-visible design-information
 
 Page transitions:
 
-#### Welcome > Hashtag List (3 animations)
+#### Welcome > Hashtag List (3 animations - 4 if account is found)
 * (_Welcome-page_) The yellow part should slide up:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
 * (_Welcome-page_) The white part should slide down:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
-*  (_/htg-view-list-page_) general fade-in of all elements:
-    * from: {opacity:0};
-    * to:  {opacity:1};
-    * duration: 300
-    * delay: 150
+*  (_/htg-view-list-page_) fade-in and move-up of hashtaglist:
+    * from: {opacity:0; original Y-position};
+    * to:  {opacity:1; original Y-position+100px };
+    * duration: 200
+    * delay: 100
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+*  (_/htg-view-list-page_) if account is found, the display-my-info should appear and move down:
+    * from: {opacity:0; original Y-position};
+    * to:  {opacity:1; original Y-position-50px };
+    * duration: 200
+    * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
 [Youtube-link t.b.d.](yesyes)
