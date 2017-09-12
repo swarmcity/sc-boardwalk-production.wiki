@@ -49,18 +49,25 @@ On desktop, the elements in the yellow part are not centered: the logo+titles ar
 ***
 Page transitions:
 
-#### Welcome > Hashtag List (5 animations, 6 if account is found)
+#### Welcome > Hashtag List (6 animations, 7 if account is found)
 * (_Welcome-page_) The yellow part should slide up:
-    * from: {top:0};
-    * to:  {top:-500px};
+    * from: {'transform': 'translate(0)'};
+    * to:  {'transform': 'translateY(-100%)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
 * (_Welcome-page_) The white part should slide down:
-    * from: {bottom:0}; **> don't know how this should be defined?** 
-    * to:  {bottom:0};
+    * from: {'transform': 'translate(0)'};
+    * to:  {'transform': 'translateY(300%)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
+
+* (_Welcome-page_) The grey part should slide down as well (not visible but just in case):
+    * from: {'transform': 'translate(0)'};
+    * to:  {'transform': 'translateY(300%)'};
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
+
 
 *  (_/htg-view-list-page_) fade-in and move-up of hashtaglist:
     * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
@@ -77,16 +84,22 @@ Page transitions:
 
 [Check out the video: 'Animation: Welcome to Hashtaglist'](https://youtu.be/B5BohAIGvKw)
 
-#### Hashtag List > Welcome  (5 animations, 6 if account was found)
+#### Hashtag List > Welcome  (6 animations, 7 if account was found)
 * (_Welcome-page_) The yellow part should slide down:
-    * from: {top:-500px};
-    * to:  {top:0px};
+    * from: {'transform': 'translateY(-100%)'};
+    * to:  {'transform': 'translate(0%)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
 * (_Welcome-page_) The white part should slide up:
-    * from: {bottom:0};
-    * to:  {bottom:0}; **> don't know how this should be defined?** 
+    * from: {'transform': 'translateY(300%)'};
+    * to:  {'transform': 'translate(0)'};
+    * duration: 300
+    * bezier curve: bezier(0.42,0,0.58,1)
+
+* (_Welcome-page_) The grey part should slide up as well (not visible but just in case):
+    * from: {'transform': 'translateY(300%)'};
+    * to:  {'transform': 'translate(0)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
@@ -102,7 +115,6 @@ Page transitions:
 
 *  (_/htg-view-list-page_) if account is found, the display-my-info should disappear and move up:
     * check [Hash Tag List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
-
 
 [Check out the video: 'Animation: Welcome to Hashtaglist'](https://youtu.be/B5BohAIGvKw)
 
