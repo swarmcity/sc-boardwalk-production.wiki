@@ -96,39 +96,38 @@ Page specific transitions:
     * check [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
 
 * (_Hashtag_) The +button should appear and move down a little:
-    * from: { Y position as designed -30px};
-    * to:  { Y position as designed };
+    * from: {'opacity':'0'; 'transform':'translate(0)'};
+    * to:  {'opacity':'1'; 'transform':'translateY(30px)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
 * (_Hashtag_) The left-arrow icon should move out of viewport to the right:
-    * from: { X position as designed };
-    * to:  {X position: 50px outside of the viewport to the right};
+    * from: {'transform':'translate(0)'};
+    * to:  {'transform':'translateX(100px)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
 * (_Hashtag_) The hashtag and hashtag-about should move out of viewport to the right:
-    * from: {current X position};
-    * to:  {X position: 50px outside of the viewport to the right};
+    * from: {'transform':'translate(0)'};
+    * to:  {'transform':'translateX(110%)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 
 * (_Hashtag_) The filter-deals should move out of viewport to the right:
-    * from: {current X position};
-    * to:  {X position +100vw};
+    * from: {'transform':'translate(0)'};
+    * to:  {'transform':'translateX(100px)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 
 * (_Hashtag_) The deals should move out of viewport to the right:
-    * from: {current X position};
-    * to:  {X position +100vw};
+    * from: {'transform':'translate(0)'};
+    * to:  {'transform':'translateX(100%)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
-
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: Hashtaglist to Hashtag'](https://youtu.be/Omwhfi8ab-w)
 
 
 #### Hashtag List > Hashtag (8 animations in total)
@@ -144,37 +143,37 @@ Page specific transitions:
     * check [Hashtag-List](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag-List) for this animation
 
 * (_Hashtag_) The +button should disappear and move up a little:
-    * from: { Y position as designed};
-    * to:  { Y position as designed -30px };
+    * from: {'opacity':'1'; 'transform':'translate(0)'};
+    * to:  {'opacity':'0'; 'transform':'translateY(-30px)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
 * (_Hashtag_) The left-arrow icon should move in from the right:
-    * from: { X position : 50px outside of the viewport on the right };
-    * to:  {X position as designed};
+    * from: {'transform':'translateX(100px)'};
+    * to:  {'transform':'translate(0)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
 
 * (_Hashtag_) The hashtag and hashtag-about should move in from the right:
-    * from: { X position : 50px outside of the viewport on the right };
-    * to:  {X position as designed};
+    * from: {'transform':'translateX(100%)'};
+    * to:  {'transform':'translate(0)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
 * (_Hashtag_) The filter-deals should move in from the right:
-    * from: { X position : 90vw outside of the viewport on the right };
-    * to:  {X position as designed};
+    * from: {'transform':'translateX(100%)'};
+    * to:  {'transform':'translate(0)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
 * (_Hashtag_) The deals should move in from the right (further then the rest):
-    * from: { X position : 100vw outside of the viewport on the right };
-    * to:  {X position as designed};
+    * from: {'transform':'translateX(200%)'};
+    * to:  {'transform':'translate(0)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.58,1)
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: Hashtaglist to Hashtag'](https://youtu.be/Omwhfi8ab-w)
 
 #### Expand filter-deals (2 animations)
 * (_page hashtag_) The menu should slide down:
@@ -189,7 +188,7 @@ Page specific transitions:
     * duration: 100ms
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: display-filter-deals toggle'](https://youtu.be/unyL07Fven0)
 
 
 #### Collapse filter-deals (2 animations)
@@ -205,7 +204,7 @@ Page specific transitions:
     * duration: 100ms
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: display-filter-deals toggle'](https://youtu.be/unyL07Fven0)
 
 #### Expand hashtag-about (2 animations)
 * (_page hashtag_) The menu should slide down:
