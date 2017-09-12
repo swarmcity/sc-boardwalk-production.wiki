@@ -70,31 +70,31 @@ Page transitions:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
 *  (_/htg-view-list-page_) fade-in and move-up of hashtaglist:
-    * from: {opacity:0; original Y-position};
-    * to:  {opacity:1; original Y-position+100px };
+    * from: {'opacity':'0'; 'transform':'translate(0)'};
+    * to:  {'opacity':'1'; 'transform':'translateY(-100px)'};
     * duration: 200
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
 
 *  (_/htg-view-list-page_) fade-in of logouticon:
-    * from: {opacity:0};
-    * to:  {opacity:1};
+    * from: {'opacity':'0'};
+    * to:  {'opacity':'1'};
     * duration: 200
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
 *  (_/htg-view-list-page_) fade-in of filter list:
-    * from: {opacity:0};
-    * to:  {opacity:1};
+    * from: {'opacity':'0'};
+    * to:  {'opacity':'1'};
     * duration: 200
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
 
 *  (_/htg-view-list-page_) if account is found, the display-my-info should appear and move down:
-    * from: {opacity:0; original Y-position-50px};
-    * to:  {opacity:1; original Y-position};
+    * from: {'opacity':'0'; 'transform':'translate(0)'};
+    * to:  {'opacity':'1'; 'transform':'translateY(30px)'};
     * duration: 200
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
@@ -114,29 +114,29 @@ Page transitions:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
 *  *  (_/htg-view-list-page_) fade-out and move-down of hashtaglist:
-    * from: {opacity:1};
-    * to:  {opacity:0};
+    * from: {'opacity':'1'};
+    * to:  {'opacity':'0'};
     * duration: 300
     * delay: 150
     * bezier curve: bezier(0.42,0,0.58,1)
 
 *  (_/htg-view-list-page_) fade-out of logouticon:
-    * from: {opacity:1};
-    * to:  {opacity:0};
+    * from: {'opacity':'1'};
+    * to:  {'opacity':'0'};
     * duration: 200
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
 *  (_/htg-view-list-page_) fade-out of filter list:
-    * from: {opacity:1};
-    * to:  {opacity:0};
+    * from: {'opacity':'1'};
+    * to:  {'opacity':'0'};
     * duration: 200
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
 
 *  (_/htg-view-list-page_) if account is found, the display-my-info should disappear and move up:
-    * from: {opacity:1; original Y-position};
-    * to:  {opacity:0; original Y-position-50px };
+    * from: {'opacity':'1'; 'translate':'transform(0)'};
+    * to:  {'opacity':'0';  'translate':'transformY(-50px)'};
     * duration: 200
     * delay: 100
     * bezier curve: bezier(0.42,0,0.58,1)
@@ -144,23 +144,22 @@ Page transitions:
 [Check out the video: 'Animation: Welcome to Hashtaglist'](https://youtu.be/B5BohAIGvKw)
 
 
-
 #### Hashtag List > Hashtag (8 animations in total)
 * (_Hashtag List_) The words 'Filter-list' should disappear:
-    * from: {opacity:1};
-    * to:  {opacity:0};
+    * from: {'opacity':'1'};
+    * to:  {'opacity':'0'};
     * duration: 100
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 * (_Hashtag List_) The Logout-icon disappears while moving up a little:
-    * from: {opacity:1, current Y position};
-    * to:  {opacity:0,  current Y position -30px};
+    * from: {'opacity':'1'; 'transform':'translate(0)'};
+    * to:  {'opacity':'0'; 'transform':'translateY(-30px)'};
     * duration: 100
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 *  (_Hashtag List_) All the hashtags in hashtaglist should move left out of the view-port:
-    * from: {current X position};
-    * to:  {X position -100vw}; ** > I don't know if this is a real thing :)**
+    * from: {'transform':'translate(0)'};
+    * to:  {'transform':'translateX(-100%)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
@@ -179,24 +178,26 @@ Page transitions:
 * (_Hashtag_) The deals should move in from the right (further then the rest):
     * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: Hashtaglist to Hashtag'](https://youtu.be/Omwhfi8ab-w)
+
+
 
 #### Hashtag > Hashtag List (8 animations in total)
 * (_Hashtag List_) The words 'Filter-list' should appear:
-    * from: {opacity:0};
-    * to:  {opacity:1};
+    * from: {'opacity':'0'};
+    * to:  {'opacity':'1'};
     * duration: 100
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 * (_Hashtag List_) The Logout-icon appears while moving down a little:
-    * from: {opacity:0, current Y position};
-    * to:  {opacity:1,  current Y position +30px};
+    * from: {'opacity':'0'; 'transform':'translate(0)'};
+    * to:  {'opacity':'1',  'transform':'translateY(30px)'};
     * duration: 100
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 *  (_Hashtag List_) All the hashtags in hashtaglist should come from the left and move right in of the view-port:
-    * from: {current X position};
-    * to:  {X position +100vw}; **> I don't know if this is a real thing :)**
+    * from: {'transform':'translateX(-100%)'};
+    * to:  {'transform':'translate(0)'};
     * duration: 300
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
@@ -215,7 +216,7 @@ Page transitions:
 * (_Hashtag_) The deals should move out of viewport to the right:
     * check [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag) for this animation
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: Hashtaglist to Hashtag'](https://youtu.be/Omwhfi8ab-w)
 
 
 #### Expand filter-list (2 animations)
@@ -231,8 +232,7 @@ Page transitions:
     * duration: 100ms
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
-
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: display-filter-deals toggle'](https://youtu.be/iVN0T2N9haU)
 
 
 #### Collapse filter-list (2 animations)
@@ -248,5 +248,5 @@ Page transitions:
     * duration: 100ms
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
-[Youtube-link t.b.d.](yesyes)
+[Check out the video: 'Animation: display-filter-deals toggle'](https://youtu.be/iVN0T2N9haU)
 
