@@ -59,11 +59,14 @@ Extra non-visible design-information
 
 Page transitions:
 
-#### Welcome > Hashtag List (5 animations - 6 if account is found)
+#### Welcome > Hashtag List (6 animations - 7 if account is found)
 * (_Welcome-page_) The yellow part should slide up:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
 * (_Welcome-page_) The white part should slide down:
+    * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
+
+* (_Welcome-page_) The grey part should slide down as well (not visible but just in case):
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
 *  (_/htg-view-list-page_) fade-in and move-up of hashtaglist:
@@ -100,13 +103,15 @@ Page transitions:
 
 
 
-#### Hashtag List > Welcome (5 animations, 6 if account is found)
+#### Hashtag List > Welcome (6 animations, 7 if account is found)
 * (_Welcome-page_) The yellow part should slide up:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
 * (_Welcome-page_) The white part should slide down:
     * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
+* (_Welcome-page_) The grey part should slide up as well (not visible but just in case):
+    * check [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/Welcome) for this animation
 
 *  *  (_/htg-view-list-page_) fade-out and move-down of hashtaglist:
     * from: {opacity:1};
