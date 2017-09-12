@@ -124,7 +124,7 @@ Page transitions:
 *  (_Language_) slide over and fade-in of elements on language-page:
     * check [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language) for this animation
 
-[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/yj54R6TLczg)
+[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/6m-jKn0P3OA)
 
 
 #### Language > Welcome  (2 animations)
@@ -133,4 +133,4 @@ Page transitions:
 *  (_Language_) slide out and fade-in of elements on language-page:
     * check [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language) for this animation
 
-[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/yj54R6TLczg)
+[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/6m-jKn0P3OA)
