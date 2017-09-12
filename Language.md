@@ -31,31 +31,31 @@ Page specific transitions:
 
 #### Welcome > Language  (2 animations)
 *  (_Language_) slide over of language-bg:
-    * from: {normal Y position -100vh};
-    * to:  {normal Y position};
+    * from: {'translateY':'-100%'};
+    * to:  {'translate':'0'};
     * duration: 300
     * bezier curve: bezier(0.177,0,0.086,1)
 
 *  (_Language_) slide over and fade-in of elements on language-page:
-    * from: {normal Y position -20vh, opacity:0 };
-    * to:  {normal Y position, opacity:1 };
+    * from: {'translateY':'-25%'; 'opacity':'0' };
+    * to:  {'translate':'0'; 'opacity':'1' };
     * duration: 300
     * bezier curve: bezier(0.177,0,0.086,1)
 
-[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/yj54R6TLczg)
+[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/6m-jKn0P3OA)
 
 
 #### Language > Welcome  (2 animations)
 *  (_Language_) slide out of language-bg:
-    * from: {normal Y position};
-    * to:  {normal Y position -100vh};
+    * from: {'translate':'0'};
+    * to:  {'translateY':'-100%'};
     * duration: 300
     * bezier curve: bezier(0.177,0,0.086,1)
 
 *  (_Language_) slide out and fade-in of elements on language-page:
-    * from: {normal Y position, opacity:1 };
-    * to:  {normal Y position -20vh, opacity:0 };
+    * from: {'translate':'0'; 'opacity':'1' };
+    * to:  {'translateY':'-25%'; 'opacity':'0' };
     * duration: 300
     * bezier curve: bezier(0.177,0,0.086,1)
 
-[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/yj54R6TLczg)
+[Check out the video: 'Animation: Welcome to Language'](https://youtu.be/6m-jKn0P3OA)
