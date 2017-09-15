@@ -31,8 +31,8 @@ Page specific transitions:
 
 #### Welcome > Language  (2 animations)
 *  (_Language_) slide over of language-bg:
-    * from: {'translateY':'-100%'};
-    * to:  {'translate':'0'};
+    * from: {'transform':'translateY(-100%)'};
+    * to:  {'transform':'translate(0)'};
     * duration: 300
     * bezier curve: bezier(0.177,0,0.086,1)
 
