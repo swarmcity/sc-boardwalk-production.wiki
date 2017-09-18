@@ -18,7 +18,7 @@ This page contains:
 * **txt (small-bold, grey4):** On mobile: "Pinch to zoom - drag to move", on desktop: "Scroll to zoom - drag to move" 
 ORDER DEPENDEND ON VIEWPORT:
 ----Mobile:
-* **(CLICKABLE) Icon (X-mark, grey4, normal):**
+* **(CLICKABLE) Icon (X-mark, grey4, small):**
      * _Route:_ [Choose avatar and username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Avatar-and-Username)
 * **(CLICKABLE) Big icon button (V-mark, blue, normal):**
      * _Route:_ [Choose avatar and username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Avatar-and-Username)
@@ -26,7 +26,7 @@ ORDER DEPENDEND ON VIEWPORT:
 
 ----Desktop:
 * **(CLICKABLE) link (blue):** "choose another file" > clicking opens the browser-window again
-* **(CLICKABLE) Icon (X-mark, grey4, normal):**
+* **(CLICKABLE) Icon (X-mark, grey4, small):**
      * _Route:_ [Choose avatar and username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Avatar-and-Username)
 * **(CLICKABLE) Big icon button (V-mark, blue, normal):**
      * _Route:_ [Choose avatar and username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Avatar-and-Username)
