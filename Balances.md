@@ -1,4 +1,4 @@
-This page shows the users balances (ETH, ARC, SWT). When balances are incomplete, the user gets the option to refresh and make the app check the balances again. When balances are good to go, the user gets the option to start the conversion.
+This page shows the users balances (ETH, ARC, SWT). When balances are incomplete, the user gets the option to refresh and make the app check the balances again. When balances are good to go, the user gets the option to start the conversion. Since this is a complex page, please check the [Convert ARC to SWT-video](https://youtu.be/iwmocBW0BzE) on how this page behaves.
 
 * **_Route:_ /balances**
 * **File Name: balances.html**
@@ -49,7 +49,7 @@ This page contains:
 *** 
 
 Extra non-visible design-info:
-* Please check the video to know how this page should behave!
+* Please check the [Convert ARC to SWT-video](https://youtu.be/iwmocBW0BzE) to know how this page should behave!
 * on desktop, align all elements to the left
 * on desktop, the refresh-btn will appear next to the balance, instead of below
 
