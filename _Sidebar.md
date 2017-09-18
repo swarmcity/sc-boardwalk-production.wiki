@@ -51,8 +51,6 @@
 * [`<display-json-upload>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-JSON-Upload)
 
 ### [Convert ARC](https://github.com/swarmcity/sc-boardwalk-production/wiki/Convert-ARC)
-* [Send ARC](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-ARC)
-* [Send ETH](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-ETH)
 * [Balances](https://github.com/swarmcity/sc-boardwalk-production/wiki/Balances)
 * [Conversion](https://github.com/swarmcity/sc-boardwalk-production/wiki/Conversion)
 * [Conversion processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/Conversion-processing)
