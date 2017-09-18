@@ -13,9 +13,9 @@ The page asks the user to confirm the transaction.
 
 This page contains:
 
-* **Title:** "You're about to convert 50 ARC to 50 SWT."
+* **Title (main-title1,white):** "You're about to convert 50 ARC to 50 SWT."
 
-* **Sub Title**: "This transaction will cost 0.002 ETH."
+* **Sub Title (small-light,white) **: "This transaction will cost 0.002 ETH."
 
 * **(CLICKABLE) X-mark:**
      * _Route:_ [Stop Converting](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-converting)
