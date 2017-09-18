@@ -23,7 +23,7 @@ This page contains:
      * **Bodytext (body-bold, grey4):** "There are no central servers on which accounts are stored.  This means you are responsible for your own account at all times. Your backup is encrypted with your current password."
 
 
-* **(CLICKABLE)Big Text Button (blue, full white bg):** "email my account file"
+* **(CLICKABLE)Big Text Button (blue, full white bg):** "email my file"
      * Action: creates a mailto with file attachment, the user is taken to their email client
      * _Route:_ [email Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Email-Success)
 
