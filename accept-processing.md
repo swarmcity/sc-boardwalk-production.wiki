@@ -1,0 +1,1 @@
+when the money from the provider goes to the escrow, and it doesn't match the amount the seeker put in escrow, a screen pops up at the seekers end where he is being asked to put the remaining share on the escrow, or gets a notification that the leftover amount is payed back (fe when the offer was for 5SWT, and the provider did a counteroffer of 4 SWT that the seeker accepted)
