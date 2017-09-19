@@ -16,3 +16,11 @@ V-button:
 * route: [password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-unlock)
 when unlocked with password:
 * route: [Request processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/request-processing)
+
+Text : 
+* Budget: The amount of SWT you are willing to 
+* Looking For: What are you looking for 
+
+Hidden:
+* Location: Geo Hash
+* Hashtag Id: The ID of the hashtag that this request belongs to
