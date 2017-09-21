@@ -3,8 +3,8 @@ This page is the place where the user can find all information/options involving
 * **_Route:_ /my-profile**
 * **File Name: my-profile.html**
 
-![MyProfile - mobile](https://i.imgur.com/2IGoDX2.png)
-![MyProfile - Desktop](https://i.imgur.com/ui9r641.png)
+![MyProfile - mobile](https://i.imgur.com/r5BbOMA.png)
+![MyProfile - Desktop](https://i.imgur.com/MrrDrez.png)
 
 [invision](https://projects.invisionapp.com/d/main#/console/11599889/244956770/preview)
 
