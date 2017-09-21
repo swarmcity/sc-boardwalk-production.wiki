@@ -1,4 +1,4 @@
-The page allows the  user to resize or rotate the picture he just uploaded as a new avatar. It also gives the option of uploading another picture.
+The page is identical to [resize avatar page](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar). It allows the user to resize or rotate the picture he just uploaded as a new avatar. It also gives the option of uploading another picture.
 
 * **_Route:_ /resize-avatar**
 * **File Name: page-resize-avatar.html**
