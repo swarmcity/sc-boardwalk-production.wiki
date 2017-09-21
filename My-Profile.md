@@ -20,7 +20,7 @@ This page contains:
 * **(CLICKABLE) link (blue):** "show my keys" > clicking this will trigger the action of showing the keys > more info in 'Extra Non-visible Design-info'
 * **(CLICKABLE) notifications-box:** > shows the number of notifications in a box (grey4 bg, rounded edges) with white txt (small-light, white). When they're no notifications, the box is #DADADA (no sc-color!) and the txt is grey4.
      * _Route:_ [Notifications](https://github.com/swarmcity/sc-boardwalk-production/wiki/notifications)
-* **(CLICKABLE) `display-profile-swr`:** > more info on the [component-page of display-profile-swr](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-profile-swr/)
+* **(CLICKABLE) `<display-profile-swr>`:** > more info on the [component-page of display-profile-swr](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-profile-swr/)
 
 ***
 
