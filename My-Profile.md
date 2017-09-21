@@ -14,7 +14,7 @@ This page contains:
 * **X-mark - Esc (grey2)**
      * _Routing:_ back where you came from
 * **(CLICKABLE) Avatar (size= 90x90px) and upload icon (Arrow up, white, small, blue background):**
-     * _Route:_ [Resize avatar from profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar-from-profile)
+     * _Route:_ [Resize avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar)
 * **(SELECTABLE) Inputfield:** label: username - value: username
 * **(CLICKABLE) Pubkey abbreviation (small-light, grey3):** > this pubkey has a maxwidth of 75px. With the mixin no-wrap (css ellipsis) this results in the 3 dots on overflow. Clicking this will does the same action as clicking 'show my keys': showing the full keys
 * **(CLICKABLE) link (blue):** "show my keys" > clicking this will trigger the action of showing the keys > more info in 'Extra Non-visible Design-info'
