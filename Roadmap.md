@@ -96,7 +96,7 @@ contextual reputation in commerce
 #### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
 
 
-## Hashtag creation and management
+## Hashtag creation 
 creation of more contexts
 #### [Create hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/create-hastag)
 
