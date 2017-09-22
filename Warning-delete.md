@@ -12,9 +12,9 @@ This page is a warning before deleting the account from device, gives the user t
 
 This page contains:
 
-* **Title:** "Do you want to delete this account from this device?"
+* **Title (main-title1, white):** "Do you want to delete this account from this device?"
 
-* **Sub Title**: "You can restore this account with your backup."
+* **Sub title (small-light, white):** "You can restore this account with your backup."
 
 * **(CLICKABLE) X-mark:**
      * _Route_: back to previous pag: [My Profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Profile)
