@@ -34,4 +34,5 @@ This page contains:
 
 Extra non-visible design-info:
 * On desktop, align all elements differently. Check the screenshots for details.
-
+* Check the video on My Profile to see the behaviour of the 'show my keys'-link
+* Check the component-page of `<display-profile-swr>` or the video on My Profile to see the behaviour of `<display-profile-swr>`
