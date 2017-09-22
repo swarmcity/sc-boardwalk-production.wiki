@@ -23,33 +23,15 @@ This page contains:
 * **A repeater of `<display-profile-swr>`'s:** for each hashtag that this user has a SWR for, a `<display-profile-swr>` is shown > more info on the `<display-profile-swr>` on the [component-page of display-profile-swr](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-profile-swr/)
 * **(CLICKABLE) Big txt btn (grey4):** "Logout this user" > logs out the user
      * _Route:_ [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/welcome)
-* **(CLICKABLE) Big txt btn (grey4):** "Backup this user" > logs out the user
-     * _Route:_ [Backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/backup)
+* **(CLICKABLE) Big txt btn (grey4):** "Backup this user" > leads to a page where the user can choose and option to create a backup
+     * _Route:_ [Make Backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Make-backup)
+
+* **(CLICKABLE) Big txt btn (red):** "Delete this user" > leads to a page where the user is asked to confirm his action of deleting the user from this device
+     * _Route:_ [Warning Delete](https://github.com/swarmcity/sc-boardwalk-production/wiki/warning-delete)
+
 
 ***
 
 Extra non-visible design-info:
+* On desktop, align all elements differently. Check the screenshots for details.
 
-
-
-
-
-
-
-
-
-
-
-### Edit Image
-
-### User Name
-
-### Public Key
-
-### Notifications
-
-### Done Deals
-
-### Logout
-
-### Delete Account
