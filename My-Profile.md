@@ -21,6 +21,10 @@ This page contains:
 * **(CLICKABLE) notifications-box:** > shows the number of notifications in a box (grey4 bg, rounded edges) with white txt (small-light, white). When they're no notifications, the box is #DADADA (no sc-color!) and the txt is grey4.
      * _Route:_ [Notifications](https://github.com/swarmcity/sc-boardwalk-production/wiki/notifications)
 * **A repeater of `<display-profile-swr>`'s:** for each hashtag that this user has a SWR for, a `<display-profile-swr>` is shown > more info on the `<display-profile-swr>` on the [component-page of display-profile-swr](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-profile-swr/)
+* **(CLICKABLE) Big txt btn (grey4):** "Logout this user" > logs out the user
+     * _Route:_ [Welcome](https://github.com/swarmcity/sc-boardwalk-production/wiki/welcome)
+* **(CLICKABLE) Big txt btn (grey4):** "Backup this user" > logs out the user
+     * _Route:_ [Backup](https://github.com/swarmcity/sc-boardwalk-production/wiki/backup)
 
 ***
 
