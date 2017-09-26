@@ -231,6 +231,7 @@ Below you'll find the **coordinates** of each icon on 'SwarmCity-Sprite-normal.p
 
 ### Chat
 * **blue (normal)** x:-216px | y:-108px
+* **blue (small)** x:-288px | y:-108px
 
 ### Eyeball
 * **grey4 (small)** x:-180px | y:-162px
