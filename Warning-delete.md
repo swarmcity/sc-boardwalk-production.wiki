@@ -3,10 +3,8 @@ This page is a warning before deleting the account from device, gives the user t
 * **_Route_: /warning-delete**
 * **File Name: warning-delete.html**
 
-
-
-![](http://i.imgur.com/07Q8jmV.png)
-
+![Warning delete - mobile](https://i.imgur.com/fBiABgx.png)
+![Warning delete - desktop](https://i.imgur.com/DZUVqrz.png)
 ***
 
 
