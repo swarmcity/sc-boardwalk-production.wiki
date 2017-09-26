@@ -64,7 +64,7 @@
 * [Make Backup profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/make-backup-profile)
 * [Download success profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/download-success-profile)
 * [Email success profile](https://github.com/swarmcity/sc-boardwalk-production/wiki/email-success-profile)
-* [Warning delete !](https://github.com/swarmcity/sc-boardwalk-production/wiki/warning-delete)
+* [Warning delete](https://github.com/swarmcity/sc-boardwalk-production/wiki/warning-delete)
 * [Notifications !](https://github.com/swarmcity/sc-boardwalk-production/wiki/notifications)
 * [`<display-profile-swr>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-profile-swr)
 
