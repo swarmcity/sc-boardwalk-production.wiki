@@ -3,10 +3,9 @@ Nitifications presents the list of unread notifications.
 * **File Name: notifications.html**
 * **_Route_: /Notifications**
 
-***
+![Notifications - mobile](https://i.imgur.com/mulnA49.png)
+![Notifications - dekstop](https://i.imgur.com/W4jHMTi.png)
 
-![Notifications - mobile](https://i.imgur.com/W4jHMTi.png)
-![Notifications - desktop](https://i.imgur.com/mulnA49.png)
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956811/preview)
 
 
