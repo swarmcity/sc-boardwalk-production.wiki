@@ -1,4 +1,4 @@
-Nitifications presents the list of unread notifications.
+Notifications presents the list of unread notifications. It is separated in two lists: a chat
 
 * **File Name: notifications.html**
 * **_Route_: /Notifications**
