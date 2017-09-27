@@ -10,8 +10,8 @@ This component has two functions: send SWT to another user/pubkey OR show a temp
 This component has 8 states and each of them contain an speficic set of elements.
 
 * **default:**
-     * txt big button (grey4): "send SWT"
-     * txt big button (grey4): "shortcode"
+     * txt big button (grey4): "send SWT": _Route: > back to **sending-one**_
+     * txt big button (grey4): "shortcode": _Route: > back to **show-shortcode**_
 * **show-shortcode:**
      * txt (body-default,grey4): "Your temporary shortcode"
      * shortcode (main-title3,grey4)
@@ -21,7 +21,11 @@ This component has 8 states and each of them contain an speficic set of elements
 * **received:**
      * t
 * **sending-one:**
-     * t
+     * txt (body-default, grey4): "You’re receiving {{amount}} from {{username}}".
+     * loading dots (grey4): > the loading dots are described under 'Process-item, In progress' on the [Conversion Process Page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Conversion-processing).
+     * txt big button (grey4): "send SWT": _Route: > back to **sending-one**_
+     * txt big button (grey4): "shortcode": _Route: > back to **show-shortcode**_
+
 * **sending-two:**
      * t
 * **sending-three:**
