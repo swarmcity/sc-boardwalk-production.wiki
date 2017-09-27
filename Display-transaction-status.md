@@ -30,7 +30,7 @@ This component has 8 states and each of them contain an speficic set of elements
      * inputfield: label 'Amount'
      * inputfield: label 'Receiver’s shortcode or public key'
      * (CLICKABLE) X-mark (normal,grey4): _Route: > back to **default**_
-     * (CLICKABLE) Big icon button (next, blue): _to password unlock_
+     * (CLICKABLE) Big icon button (next, blue): _> to password unlock_
 * **sending-two:**
      * txt (body-default, grey4): "Looking for receiver…"
      * (CLICKABLE) X-mark (normal,grey4): _Route: > back to **default**_
