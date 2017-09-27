@@ -27,3 +27,4 @@ This page contains:
 Extra non-visible design-info:
 * On desktop, align all elements to the left
 * `<display-transaction-status>` carries a lot of functionality of this page, check [the component page display-transaction-status](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-transaction-status/)
+* Tapping the pubkey or the link "show my keys" will change the view: it will show the full public key, an X-mark, and a link(grey4) that says "Show private key". If you tap the X-mark, this view closes again and goes back to the default view (as seen on the screenshots). If you tap the link  "Show private key", the full private key is also visible (as well as the full public key, which was already visible), and the X-mark is still visible to close the keys. Video t.b.d.
