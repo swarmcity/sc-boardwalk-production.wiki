@@ -1,7 +1,4 @@
-This component has several functions regarding your balances. A use can:
-     * Check SWT balance, ETH balance, and the estimated value in dollar
-     * Send SWT to another user or to a pubkey
-     * Show temporary shortcode
+This component has two functions: send SWT to another user or to a pubkey. A user can show his temporary shortcode
 
 * **File Name: display-transaction-status.html**
 * **Appears on: [Wallet-view](https://github.com/swarmcity/sc-boardwalk-production/wiki/Wallet-view)**
