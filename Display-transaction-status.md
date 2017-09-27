@@ -10,13 +10,22 @@ This component has two functions: send SWT to another user/pubkey OR show a temp
 This component has 8 states and each of them contain an speficic set of elements.
 
 * **default:**
-     * 2 txt big buttons: "send SWT" and "shortcode"
-
+     * txt big button (grey4): "send SWT"
+     * txt big button (grey4): "shortcode"
 * **show-shortcode:**
+     * txt (body-default,grey4): "Your temporary shortcode"
+     * shortcode (main-title3,grey4)
+     * (CLICKABLE) X-mark (50x50px, grey3): _Route: back to **default**_
 * **receiving:**
+     * t
 * **received:**
+     * t
 * **sending-one:**
+     * t
 * **sending-two:**
+     * t
 * **sending-three:**
+     * t
 * **sending-four:**
+     * t
 
