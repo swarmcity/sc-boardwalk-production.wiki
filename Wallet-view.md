@@ -11,10 +11,19 @@ This page is the place where the user can find all information/options involving
 ***
 This page contains:
 
-* **X-mark - Esc (grey2)**
+* **(CLICKABLE) X-mark - Esc (grey2)**
      * _Routing:_ back where you came from
+* **SWT balance (main-title1,yellow)**
+* **Dollar comparison (body-bold,yellow)**
+* **ETH balance (body-detail,grey3)**
+* **line**
+* `<display-transaction-status>`
+* **line**
+* **(CLICKABLE) pubkey (small-light, grey3)** > tapping this will show the keys, see Extra Non-visible Design info for more
+* **(CLICKABLE) link (blue):** "show my keys" > tapping this will show the keys, see Extra Non-visible Design info for more
 
 ***
 
 Extra non-visible design-info:
-* On desktop, align all elements differently. Check the screenshots for details.
+* On desktop, align all elements to the left
+* `<display-transaction-status>` has a lot of impact on the page, check [the component page display-transaction-status](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-transaction-status/)
