@@ -26,4 +26,4 @@ This page contains:
 
 Extra non-visible design-info:
 * On desktop, align all elements to the left
-* `<display-transaction-status>` has a lot of impact on the page, check [the component page display-transaction-status](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-transaction-status/)
+* `<display-transaction-status>` carries a lot of functionality of this page, check [the component page display-transaction-status](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-transaction-status/)
