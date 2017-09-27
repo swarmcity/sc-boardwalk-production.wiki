@@ -1,4 +1,4 @@
-This component has two functions: send SWT to another user or to a pubkey. A user can show his temporary shortcode
+This component has two functions: send SWT to another user/pubkey OR show a temporary shortcode.
 
 * **File Name: display-transaction-status.html**
 * **Appears on: [Wallet-view](https://github.com/swarmcity/sc-boardwalk-production/wiki/Wallet-view)**
@@ -7,8 +7,8 @@ This component has two functions: send SWT to another user or to a pubkey. A use
 
 ***
 
-This component contains several states:
+This component contains several states (default | show-shortcode | receiving | received | sending | ):
      * default: 2 big txt btns: "send SWT" and "Shortcode"
-     * Show shortcode: txt (body-default, grey4) "Your temporary shortcode", shortcode (main-title2, grey4), X-mark (grey3, normal)
+     * show-shortcode: txt (body-default, grey4) "Your temporary shortcode", shortcode (main-title2, grey4), X-mark (grey3, normal)
 
 
