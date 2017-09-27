@@ -71,7 +71,7 @@
 
 
 ### [SWT Wallet](https://github.com/swarmcity/sc-boardwalk-production/wiki/swt-transfer)
-* [Wallet view !](https://github.com/swarmcity/sc-boardwalk-production/wiki/wallet-view)
+* [Wallet view](https://github.com/swarmcity/sc-boardwalk-production/wiki/wallet-view)
 * [Shortcode !](https://github.com/swarmcity/sc-boardwalk-production/wiki/shortcode)
 * [Send SWT !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-swt)
 * [Searching peer !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Searching-peer)
@@ -80,8 +80,7 @@
 * [Awaiting transaction !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Awaiting-transaction)
 * [Receiving success !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Receiving-success)
 * [Sending success !](https://github.com/swarmcity/sc-boardwalk-production/wiki/sending-success)
-* [Top-up !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Top-up)
-
+* [`<display-transaction-status>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-transaction-status)
 ___
 
 ### [Deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/deals)
