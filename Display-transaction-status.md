@@ -15,7 +15,7 @@ This component has 8 states and each of them contain an speficic set of elements
 * **show-shortcode:**
      * txt (body-default,grey4): "Your temporary shortcode"
      * shortcode (main-title3,grey4)
-     * (CLICKABLE) X-mark (50x50px, grey3): _Route: back to **default**_
+     * (CLICKABLE) X-mark (50x50px, grey3): _Route: > back to **default**_
 * **receiving:**
      * t
 * **received:**
