@@ -9,12 +9,12 @@ This component has two functions: send SWT to another user/pubkey OR show a temp
 
 This component has 8 states and each of them contain an speficic set of elements.
 
-* default
-* show-shortcode
-* receiving
-* received
-* sending-one
-* sending-two
-* sending-three
-* sending-four
+*** default**
+*** show-shortcode**
+*** receiving**
+*** received**
+*** sending-one**
+*** sending-two**
+*** sending-three**
+*** sending-four**
 
