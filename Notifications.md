@@ -3,8 +3,8 @@ Notifications presents the list of unread notifications. It is separated in two 
 * **File Name: notifications.html**
 * **_Route_: /Notifications**
 
-![Notifications - mobile](https://i.imgur.com/Cw84Ijc.png)
-![Notifications - dekstop](https://i.imgur.com/mulnA49.png)
+![Notifications - mobile](https://i.imgur.com/ml0M5cv.png)
+![Notifications - dekstop](https://i.imgur.com/6YpEpzd.png)
 
 [Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956811/preview)
 
