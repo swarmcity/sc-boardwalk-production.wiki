@@ -3,8 +3,8 @@ This page is the place where the user can find all information/options involving
 * **_Route:_ /my-wallet**
 * **File Name: my-wallet.html**
 
-![Walletview - mobile](https://i.imgur.com/ESjjCin.png)
-![Walletview - Desktop](https://i.imgur.com/CAap4Nx.png)
+![Walletview - mobile](https://i.imgur.com/CAap4Nx.png)
+![Walletview - desktop](https://i.imgur.com/ESjjCin.png)
 
 [> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/255494581/preview)
 
