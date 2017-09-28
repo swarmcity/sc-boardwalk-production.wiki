@@ -1,6 +1,6 @@
 The page allows the user to abort the conversion process.
 
-* **_Route:_ /stop converting**
+* **_Route:_ /stop-converting**
 * **File Name: stop-converting.html**
 
 ![Stop conversion - mobile](https://i.imgur.com/A4YD3zN.png)
