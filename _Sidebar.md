@@ -72,15 +72,9 @@
 
 ### [SWT Wallet](https://github.com/swarmcity/sc-boardwalk-production/wiki/swt-transfer)
 * [Wallet view](https://github.com/swarmcity/sc-boardwalk-production/wiki/wallet-view)
-* [Shortcode !](https://github.com/swarmcity/sc-boardwalk-production/wiki/shortcode)
-* [Send SWT !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-swt)
-* [Searching peer !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Searching-peer)
-* [Awaiting confirmation !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Awaiting-confirmation)
-* [Confirm Sending !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Confirm-sending)
-* [Awaiting transaction !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Awaiting-transaction)
-* [Receiving success !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Receiving-success)
-* [Sending success !](https://github.com/swarmcity/sc-boardwalk-production/wiki/sending-success)
-* [`<display-transaction-status>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-transaction-status)
+* [Confirm sending](https://github.com/swarmcity/sc-boardwalk-production/wiki/Confirm-sending)
+* [Transaction processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/Transaction-processing)
+* [`<display-transaction-status>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-transaction-status)
 ___
 
 ### [Deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/deals)
