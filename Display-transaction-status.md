@@ -18,7 +18,7 @@ This component has 8 states and each of them contain an speficic set of elements
      * (CLICKABLE) X-mark (50x50px, grey3): _Route: > back to **default**_
 * **receiving:**
      * txt (body-default, grey4): "You’re receiving {{amount}} from {{username}}".
-     * loading dots (grey4): > the loading dots are described on the [conversion process-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Conversion-processing) under the section 'Extra non-visible design-info' > 'Process-item' > 'In progress'.
+     * loading dots (grey4): we see 3 white dots. The dots are by default 4x4 px, 0.5 opacity and each dot has a right margin of 8px. Each dot in its turn does a small animation, starting with the first, then the second, then the third, then the first again, second, third... looping until the step is completed. The small animation = the dot growing to 6x6 px and getting full opacity. > the loading dots are also described on the [conversion process-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Conversion-processing) under the section 'Extra non-visible design-info' > 'Process-item' > 'In progress'.
      * (CLICKABLE) txt big button (grey4): "send SWT": _Route: > to **sending-one**_
      * (CLICKABLE) txt big button (grey4): "shortcode": _Route: > to **show-shortcode**_
 * **received:**
