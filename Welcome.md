@@ -134,3 +134,8 @@ Page transitions:
     * check [Language](https://github.com/swarmcity/sc-boardwalk-production/wiki/Language) for this animation
 
 [Check out the video: 'Animation: Welcome to Language'](https://youtu.be/6m-jKn0P3OA)
+
+---
+Socket:
+
+https://github.com/swarmcity/sc-protocol-docs#connected
