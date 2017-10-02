@@ -138,7 +138,16 @@ Page transitions:
 ---
 ### Worker:
 
-https://github.com/swarmcity/sc-protocol-docs#connected
+## <a name="connected"></a>Connected
+Connecting to socket.io, listen to event "Connected"
+
+Returns:
+
+```
+{ 
+	version: <String>
+}
+```
 
 **Expects:**
 
