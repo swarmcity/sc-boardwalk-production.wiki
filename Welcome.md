@@ -136,7 +136,7 @@ Page transitions:
 [Check out the video: 'Animation: Welcome to Language'](https://youtu.be/6m-jKn0P3OA)
 
 ---
-Socket:
+### Worker:
 
 https://github.com/swarmcity/sc-protocol-docs#connected
 
