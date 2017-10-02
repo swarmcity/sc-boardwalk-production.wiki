@@ -250,3 +250,24 @@ Page transitions:
 
 [Check out the video: 'Animation: display-filter-deals toggle'](https://youtu.be/iVN0T2N9haU)
 
+
+---
+
+### Worker call:
+
+## <a name="getHashtagList"></a> getHashtagList
+
+**Expects:**
+
+**Returns:**
+
+
+### Worker subscription:
+
+## <a name="Hashtags"></a> Hashtags
+
+**Topic:**
+
+**Returns:**
+
+
