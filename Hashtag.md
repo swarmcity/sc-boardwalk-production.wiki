@@ -235,3 +235,29 @@ Page specific transitions:
     * bezier curve: bezier(0.42,0,0.177,0.751)
 
 [Youtube-link t.b.d.](yesyes)
+
+
+---
+### Worker call:
+
+## <a name="getDealList"></a>getDealList
+
+**Expects:**
+
+hashtag 0x...
+
+**Returns:**
+
+---
+
+### Worker subscription:
+
+## <a name="Deals"></a>Deals
+
+**Expects:**
+
+hashtag 0x...
+
+**Returns:**
+
+
