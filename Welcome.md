@@ -139,11 +139,12 @@ Page transitions:
 Socket:
 
 https://github.com/swarmcity/sc-protocol-docs#connected
-Expects:
+
+**Expects:**
 
 Nothing
 
-Returns: 
+**Returns:**
 
 ```
 Success: <Boolean>
