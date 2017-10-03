@@ -139,6 +139,8 @@ Page transitions:
 ### Worker:
 
 ## <a name="connected"></a>Connected
+
+```
 /**
  * Represents a socket connection
  * @response
@@ -149,3 +151,4 @@ Page transitions:
     success: <Boolean>, 
     version: <String>
 }
+```
