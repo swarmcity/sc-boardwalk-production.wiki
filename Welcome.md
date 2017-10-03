@@ -139,22 +139,13 @@ Page transitions:
 ### Worker:
 
 ## <a name="connected"></a>Connected
-Connecting to socket.io, listen to event "Connected"
-
-Returns:
-
-```
+/**
+ * Represents a socket connection
+ * @response
+ * @param {boolean} success - If the request was successful or not
+ * @param {string} version - The version of the protocol running on the node
+ */
 { 
-	version: <String>
+    success: <Boolean>, 
+    version: <String>
 }
-```
-
-**Expects:**
-
-Nothing
-
-**Returns:**
-
-```
-Success: <Boolean>
-```
