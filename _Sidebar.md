@@ -75,7 +75,7 @@
 * [Confirm sending](https://github.com/swarmcity/sc-boardwalk-production/wiki/Confirm-sending)
 * [Transaction processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/Transaction-processing)
 * [`<display-transaction-status>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-transaction-status)
-* [`<display-transaction-history>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-transaction-history)
+* [`<display-transaction-history>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-transaction-history)
 ___
 
 ### [Deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/deals)
