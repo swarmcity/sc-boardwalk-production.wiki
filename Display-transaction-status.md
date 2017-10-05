@@ -3,7 +3,17 @@ This component has two functions: send SWT to another user/pubkey OR show a temp
 * **File Name: display-transaction-status.html**
 * **Appears on: [Wallet-view](https://github.com/swarmcity/sc-boardwalk-production/wiki/Wallet-view)**
 
-![Display transaction status - Mobile](https://i.imgur.com/V51rVnJ.png)
+![Display transaction status, State: default - Mobile](https://i.imgur.com/AQMQNK4.png)
+
+![Display transaction status, State: Show shortcode - Mobile](https://i.imgur.com/0F25Z5p.png)
+
+![Display transaction status, State: Send One - Mobile](https://i.imgur.com/gWqvL9J.png)
+
+![Display transaction status, State: Send Two - Mobile](https://i.imgur.com/FOIGqgf.png)
+
+![Display transaction status, State: Send Three - Mobile](https://i.imgur.com/dnOwQyj.png)
+
+
 
 [Check out the component-video of 'display-transaction-status'](https://youtu.be/w4BlSh6agn0)
 
