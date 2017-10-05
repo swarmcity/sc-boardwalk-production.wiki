@@ -3,8 +3,7 @@ This page is the place where the user can find all information/options involving
 * **_Route:_ /my-wallet**
 * **File Name: my-wallet.html**
 
-![Walletview - mobile](https://i.imgur.com/CAap4Nx.png)
-![Walletview - desktop](https://i.imgur.com/ESjjCin.png)
+![Walletview - mobile](https://i.imgur.com/VBL9t79.png)
 
 [> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/255494581/preview)
 
@@ -19,6 +18,8 @@ This page contains:
 * **line**
 * `<display-transaction-status>`
 * **line**
+* `<display-transaction-history>`
+* **line**
 * **(CLICKABLE) pubkey (small-light, grey3)** > tapping this will show the keys, see Extra Non-visible Design info for more
 * **(CLICKABLE) link (blue):** "show my keys" > tapping this will show the keys, see Extra Non-visible Design info for more
 
@@ -27,4 +28,5 @@ This page contains:
 Extra non-visible design-info:
 * On desktop, align all elements to the left
 * `<display-transaction-status>` carries a lot of functionality of this page, check [the component page display-transaction-status](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-transaction-status/)
+* Check [the component page display-transaction-status](https://github.com/swarmcity/sc-boardwalk-production/wiki/display-transaction-history/) for more info on `<display-transaction-history>`
 * Tapping the pubkey or the link "show my keys" will change the view: it will show the full public key, an X-mark, and a link(grey4) that says "Show private key". If you tap the X-mark, this view closes again and goes back to the default view (as seen on the screenshots). If you tap the link  "Show private key", the full private key is also visible (as well as the full public key, which was already visible), and the X-mark is still visible to close the keys. Video t.b.d.
