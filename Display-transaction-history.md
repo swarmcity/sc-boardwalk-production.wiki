@@ -3,7 +3,20 @@ This component shows a log of all the transactions a user has done (both sending
 * **File Name: display-transaction-history.html**
 * **Appears on: [Wallet-view](https://github.com/swarmcity/sc-boardwalk-production/wiki/Wallet-view)**
 
-![Display transaction history - Mobile]()
+
+**Transaction state: log**
+
+![Display transaction History, State: log - Mobile](https://i.imgur.com/X7ZQxqM.png)
+
+
+**Transaction state: pending**
+
+![Display transaction History, State: pending - Mobile](https://i.imgur.com/NmsDRA8.png)
+
+
+**Transaction state: Complete**
+
+![Display transaction History, State: complete - Mobile](https://i.imgur.com/m6E5Mjd.png)
 
 ***
 
