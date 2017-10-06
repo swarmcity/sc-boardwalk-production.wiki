@@ -1,6 +1,6 @@
 Flow Chart
-![](http://i.imgur.com/9gXyHSh.png)
-![](http://i.imgur.com/FtWOHgy.png)
+![](https://i.imgur.com/IG4Gr2l.png)
+![](https://i.imgur.com/sn2cb7T.png)
 
 * [New Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request)
 * [Password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-unlock)
