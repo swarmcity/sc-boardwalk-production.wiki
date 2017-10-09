@@ -9,13 +9,13 @@ On this page, the user can write down his request and the amount of SWT he wants
 
 
 ***
-**X-mark (small, grey3):
-     * _Route:_ [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+This page contains:
 
-V-button:
-* route: [password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-unlock)
-when unlocked with password:
-* route: [Request processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/request-processing)
+* **X-mark (normal, grey4):**
+*   * _Route:_ [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+* **Icon button - V-mark (normal, blue):**
+*   * tapping this will show the password-unlock
+
 
 Text : 
 * Budget: The amount of SWT you are willing to 
