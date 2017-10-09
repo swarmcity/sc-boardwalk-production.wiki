@@ -79,13 +79,14 @@
 ___
 
 ### [Deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/deals)
-* [New Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request)
-* [New Request Processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request-processing)
-* [Open request detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/open-request-detail)
-* [Cancel request](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
-* [Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
-* [Confirm Payout](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
-* [Payout processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-processing)
+* [New Request !](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request)
+* [New Request Processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request-processing)
+* [Open request detail !](https://github.com/swarmcity/sc-boardwalk-production/wiki/open-request-detail)
+* [Cancel request !](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
+* [Chat !](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
+* [Confirm Payout !](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
+* [Payout processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-processing)
+* [`<display-dealstate-detail>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Dealstate-Detail)
 
 
 ### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
