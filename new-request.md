@@ -9,8 +9,8 @@ On this page, the user can write down his request and the amount of SWT he wants
 
 
 ***
-X-button:
-* route: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+**X-mark (small, grey3):
+     * _Route:_ [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 
 V-button:
 * route: [password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-unlock)
