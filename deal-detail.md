@@ -30,5 +30,13 @@ This page contains:
 * **dealoffer (main-title3, yellow)**
 * **link (grey):** "shareable link"
 * **line**
-* **`<display-dealstate-detail>` (determines dealstate and renders accordingly):** > more info on the [display-dealstate-detail component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-dealstate-detail)
+* **`<display-dealstate-detail>` (if {{am-i-owner}} = false):** > more info on the [display-dealstate-detail component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-dealstate-detail)
+* **`<display-dealstate-mydetail>` (if {{am-i-owner}} = true):** > more info on the [display-dealstate-mydetail component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-dealstate-mydetail)
 
+*** 
+
+### {{am-i-owner}}
+
+To determine which of the two displays should be shown, the question is answered: "Is the current user the seeker (=owner of the request)?". This will be answered by comparing the pubkey of the seeker with the pubkey of the current user. If this variable is false, (this means the current user is not the seeker of this request/deal) > the `<display-dealstate-detail>` is rendered. If this variable is true, (this means the current user IS the seeker of this request/deal) > the `<display-dealstate-mydetail>` is rendered. 
+
+***
