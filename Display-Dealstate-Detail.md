@@ -2,7 +2,19 @@ This component will determine the state of a deal and render itself accordingly.
 
 * **File Name: display-dealstate-detail.html**
 * **Appears on: [Detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/detail)**
+***
 
+**openrequest-noreplies:**
+![dealstate - open request no replies](https://i.imgur.com/a2H8Qal.png)
+
+**openrequest-withreplies:**
+![dealstate - open request with replies](https://i.imgur.com/puAP89g.png)
+
+**openrequest-replying:**
+![dealstate - open request replying]()
+
+**openrequest-replying:**
+![dealstate - open request replying]()
 
 ***
 
@@ -28,7 +40,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 * blabla
 
 ### openrequest-replying:
-1. yes/no | 2. no | 3. no | 4. no | 5. no | 6. no > this state is shown when the reply-btn is stapped in one of the two previous states.
+1. yes/no | 2. no | 3. no | 4. no | 5. no | 6. no > this state is shown when the reply-btn is stapped in one of the two previous states. It will always be the result of the clicking-action, the interface never has to show this state based just on the questions.
 * blabla
 * blabla
 
