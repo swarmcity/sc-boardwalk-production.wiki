@@ -5,16 +5,25 @@ This component will determine the state of a deal and render itself accordingly.
 ***
 
 **openrequest-noreplies:**
+
 ![dealstate - open request no replies](https://i.imgur.com/a2H8Qal.png)
 
 **openrequest-withreplies:**
+
 ![dealstate - open request with replies](https://i.imgur.com/puAP89g.png)
 
 **openrequest-replying:**
+
 ![dealstate - open request replying]()
 
-**openrequest-replying:**
+**openrequest-ireplied:**
+
 ![dealstate - open request replying]()
+
+
+**providerselected-improvider:**
+
+![dealstate - provider selected - i'm provider]()
 
 ***
 
