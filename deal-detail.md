@@ -32,18 +32,3 @@ This page contains:
 * **line**
 * **`<display-dealstate-detail>` (determines dealstate and renders accordingly):** > more info on the [display-dealstate-detail component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-dealstate-detail)
 
-***
-
-Dealstate-detail Data:
-
-The component `<display-dealstate-detail>` will render according to in what state the deal is in: we can determine this state by answering these questions:
-
-* Is the current user the seeker (=owner of the request)? _(pubkey seeker = pubkey current user)_
-* Did the current user reply on this deal? _(pubkey current user = pubkey of one of the replier)_
-* Is a provider selected? _(pubkey provider is present)_
-* Is the current user the provider? _(pubkey provider = pubkey current user)_
-* Did the provider accept the deal? _(tx-hash of provider-funds on escrow is present)_
-* Did the seeker payout the deal? _(tx-hash of payout is present)_
-
-
-***
