@@ -87,7 +87,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - providerselected-imnotprovider](https://i.imgur.com/5xbHMhl.png)
 
 1. yes | 2. yes | 3. yes | 4. no | 5. no | 6. no
-* **txt (body-default, grey4):** {{seeker}} selected a provider. (body-bold) It's not you. 
+* **txt (body-default, grey4):** "{{seeker}} selected a provider. (body-bold) It's not you."
 
 ////// 
 ### providerselected-dealinprogress:
@@ -95,7 +95,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - providerselected-dealinprogress](https://i.imgur.com/1WcWSf4.png)
 
 1. yes | 2. no | 3. yes | 4. no | 5. no | 6. no
-* **txt (body-default, grey4):** {{seeker}} already selected a provider for this request. 
+* **txt (body-default, grey4):** "{{seeker}} already selected a provider for this request." 
 
 
 ////// 
