@@ -1,7 +1,7 @@
 This page shows the detail of a deal. 
 
-* **File Name: page-deal-detail.html**
-* **_Route_: /deal/{{dealid}}**
+* **File Name: page-detail.html**
+* **_Route_: /detail/{{dealid}}**
 
 ***
 ### With account
