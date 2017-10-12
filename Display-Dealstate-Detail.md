@@ -135,7 +135,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - dealpayed](https://i.imgur.com/xAjcdZI.png)
 
 1. yes | 2. yes/no | 3. yes | 4. yes/no | 5. yes | 6. yes > When a deal is payed out, it will always look the same. It doesn't matter in this fase if the current user replied or not or if he was the selected provider or not. 
-* **timestamp (small-light, grey4):**
+* **timestamp (small-light, grey4):** > when deal was payed out
 * **txt (body-bold, grey4):** "This deal has been completed."
 * **seeker-avatar (40x40px)**
 * **txt (body-default, grey4):** "{{seeker}} paid {{amount}} SWT to you. Sally Singer gained 5 SWR on {{current hashtag}}."
