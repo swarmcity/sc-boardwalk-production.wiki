@@ -14,15 +14,15 @@ This component will render according to in what state the deal is in: we can det
 
 Based on the answers a state is determined. Each state contains each own specific set of elements:
 
-### openrequest-noreplies:
+### STATE: openrequest-noreplies:
 1. no | 2. no | 3. no | 4. no | 5. no | 6. no
 
-![dealstate - open request no replies](https://i.imgur.com/a2H8Qal.png)
+![dealstate - open request no replies](https://i.imgur.com/puAP89g.png)
 
 * **txt (small-light, grey2):** "No replies yet"
 * **(CLICKABLE) Icon button (reply, blue):** tapping this button will lead to 'openrequest-replying'
 
-### openrequest-withreplies:
+### STATE: openrequest-withreplies:
 
 ![dealstate - open request with replies](https://i.imgur.com/a2H8Qal.png)
 
