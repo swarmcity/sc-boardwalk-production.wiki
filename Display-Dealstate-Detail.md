@@ -1,30 +1,3 @@
-This component will determine the state of a deal and render itself accordingly.
-
-* **File Name: display-dealstate-detail.html**
-* **Appears on: [Detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/detail)**
-***
-
-**openrequest-noreplies:**
-
-
-**openrequest-withreplies:**
-
-
-**openrequest-replying:**
-
-![dealstate - open request replying]()
-
-**openrequest-ireplied:**
-
-![dealstate - open request replying]()
-
-
-**providerselected-improvider:**
-
-![dealstate - provider selected - i'm provider]()
-
-***
-
 This component will render according to in what state the deal is in: we can determine this state by answering these questions:
 
 1. Are there replies on this request? _(array of replies is present)_
@@ -33,6 +6,11 @@ This component will render according to in what state the deal is in: we can det
 4. Is the current user the selected provider? _(pubkey provider = pubkey current user)_
 5. Did the provider accept the deal? _(tx-hash of provider-funds on escrow is present)_
 6. Did the seeker payout the deal? _(tx-hash of payout is present)_
+
+* **File Name: display-dealstate-detail.html**
+* **Appears on: [Detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/detail)**
+
+***
 
 Based on the answers a state is determined. Each state contains each own specific set of elements:
 
@@ -46,7 +24,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 
 ### openrequest-withreplies:
 
-![dealstate - open request with replies](https://i.imgur.com/puAP89g.png)
+![dealstate - open request with replies](https://i.imgur.com/a2H8Qal.png)
 
 1. yes | 2. no | 3. no | 4. no | 5. no | 6. no
 * **repeater of replies:** > Each reply contains:
