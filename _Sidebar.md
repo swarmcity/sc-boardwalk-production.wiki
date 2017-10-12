@@ -81,12 +81,16 @@ ___
 ### [Deals](https://github.com/swarmcity/sc-boardwalk-production/wiki/deals)
 * [New Request !](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request)
 * [New Request Processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request-processing)
-* [Deal detail !](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-detail)
+* [Detail !](https://github.com/swarmcity/sc-boardwalk-production/wiki/detail)
 * [Cancel request !](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
-* [Chat !](https://github.com/swarmcity/sc-boardwalk-production/wiki/chat)
+* [Deal Chat !](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-chat)
 * [Confirm Payout !](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
 * [Payout processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-processing)
+* [Confirm Deal Accept !](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-deal-accept)
+* [Stop Deal Accept !](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-deal-accept)
+* [Deal Accept processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-accept-processing)
 * [`<display-dealstate-detail>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Dealstate-Detail)
+* [`<display-dealstate-mydetail>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Dealstate-Mydetail)
 
 
 ### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
