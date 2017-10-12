@@ -16,9 +16,10 @@ Based on the answers a state is determined. Each state contains each own specifi
 
 ////// 
 ### STATE: openrequest-noreplies:
-1. no | 2. no | 3. no | 4. no | 5. no | 6. no
 
 ![dealstate - open request no replies](https://i.imgur.com/ri9K1gu.png)
+
+1. no | 2. no | 3. no | 4. no | 5. no | 6. no
 
 * **txt (small-light, grey2):** "No replies yet"
 * **(CLICKABLE) Icon button (reply, blue):** tapping this button will lead to 'openrequest-replying'
