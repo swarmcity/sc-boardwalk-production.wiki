@@ -40,13 +40,17 @@ Based on the answers a state is determined. Each state contains each own specifi
 
 ### openrequest-noreplies:
 1. no | 2. no | 3. no | 4. no | 5. no | 6. no
-* blabla
-* blabla
+* **txt (small-light, grey2):** "No replies yet"
+* **(CLICKABLE) Icon button (reply, blue):** tapping this button will lead to 'openrequest-replying'
 
 ### openrequest-withreplies:
 1. yes | 2. no | 3. no | 4. no | 5. no | 6. no
-* blabla
-* blabla
+* **repeater of replies:** > Each reply contains:
+    * avatar of replier
+    * timestap of reply (small-light, grey2)
+    * Username + SWR of the current hashtag (small-bold, blue)
+    * Reply-msg (small-light, grey4) + txt "for" (small-bold, grey4) + counteroffer (small-bold, grey4) 
+* **(CLICKABLE) Icon button (reply, blue):** tapping this button will lead to 'openrequest-replying'
 
 ### openrequest-replying:
 1. yes/no | 2. no | 3. no | 4. no | 5. no | 6. no > this state is shown when the reply-btn is stapped in one of the two previous states. It will always be the result of the clicking-action, the interface never has to show this state based just on the questions.
