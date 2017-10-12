@@ -118,7 +118,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - providerselected-imnotprovider](https://i.imgur.com/5xbHMhl.png)
 
 1. yes | 2. yes | 3. yes | 4. no | 5. yes | 6. no
-* **txt (body-default, grey4):** {{seeker}} selected a provider. (body-bold) It's not you. 
+* **txt (body-default, grey4):** "{{seeker}} selected a provider. (body-bold) It's not you."
 
 ////// 
 ### provideraccepted-dealinprogress:
@@ -126,7 +126,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - provideraccepted-dealinprogress](https://i.imgur.com/1WcWSf4.png)
 
 1. yes | 2. no | 3. yes | 4. no | 5. yes | 6. no
-* **txt (body-default, grey4):** {{seeker}} already selected a provider for this request. 
+* **txt (body-default, grey4):** "{{seeker}} already selected a provider for this request."
 
 
 ////// 
@@ -135,8 +135,12 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - dealpayed](https://i.imgur.com/xAjcdZI.png)
 
 1. yes | 2. yes/no | 3. yes | 4. yes/no | 5. yes | 6. yes > When a deal is payed out, it will always look the same. It doesn't matter in this fase if the current user replied or not or if he was the selected provider or not. 
-* blabla
-* blabla
-
+* **timestamp (small-light, grey4):**
+* **txt (body-bold, grey4):** "This deal has been completed."
+* **seeker-avatar (40x40px)**
+* **txt (body-default, grey4):** "{{seeker}} paid {{amount}} SWT to you. Sally Singer gained 5 SWR on {{current hashtag}}."
+* **provider-avatar (40x40px)**
+* **txt (body-default, grey4):** "{{provider}} received 1 SWT. {{provider}} gained 5 SWR on {{current hashtag}}."
+* **(CLICKABLE) link (blue):** "see this on etherplorer"
 
 ***
