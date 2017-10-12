@@ -70,8 +70,16 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - providerselected-improvider](https://i.imgur.com/AkuoVdP.png)
 
 1. yes | 2. yes | 3. yes | 4. yes | 5. no | 6. no
-* **txt (body-default, grey4):** {{seeker}} selected a provider. It's not you. 
 
+* **Reply of current user:**
+    * avatar of current user
+    * timestap of reply (small-light, grey2)
+    * Username of current user + SWR of the current hashtag (small-bold, blue) of current user
+    * Reply-msg (small-light, grey4) + txt "for" (small-bold, grey4) + counteroffer (small-bold, grey4) 
+* **blue area:**
+    * txt (body-bold, white): "{{seeker}} Sally Singer selected you to make a deal. Do you accept? "
+    * (CLICKABLE) X-mark (normal, grey4): > _Route:_ [Stop Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-deal-accept)
+    * (CLICKABLE) Icon-button (V-mark, blue): > _Route:_ [Confirm Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-deal-accept)
 
 ////// 
 ### providerselected-imnotprovider:
@@ -97,14 +105,14 @@ Based on the answers a state is determined. Each state contains each own specifi
 
 1. yes | 2. yes | 3. yes | 4. yes | 5. yes | 6. no
 
-* **Reply of current user:
+* **Reply of current user:**
     * avatar of current user
     * timestap of reply (small-light, grey2)
     * Username of current user + SWR of the current hashtag (small-bold, blue) of current user
     * Reply-msg (small-light, grey4) + txt "for" (small-bold, grey4) + counteroffer (small-bold, grey4) 
 * **blue area containing:**
     * txt (body-bold, white): "{{seeker}} Sally Singer selected you to make a deal. Do you accept? "
-    * * **(CLICKABLE) X-mark (normal, grey4):** > _Route:_ [Stop Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-deal-accept)
+    * (CLICKABLE) X-mark (normal, grey4): > _Route:_ [Stop Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-deal-accept)
     * (CLICKABLE) Icon-button (V-mark, blue): > _Route:_ [Confirm Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-deal-accept)
 
 ////// 
