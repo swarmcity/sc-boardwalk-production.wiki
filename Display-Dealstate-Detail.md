@@ -44,11 +44,18 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - openrequest - replying](https://i.imgur.com/QBJ8wqQ.png)
 
 1. yes/no | 2. no | 3. no | 4. no | 5. no | 6. no > this state is shown when the reply-btn is stapped in one of the two previous states. It will always be the result of the clicking-action, the interface never has to show this state based just on the questions.
-* blabla
-* blabla
+* **avatar current user**
+* **inputfield:** label 'Your reply?'
+* **inputfield:** label 'Your amount?' > will be changed later
+* **(CLICKABLE) X-mark (normal, grey4):** > when this is tapped, the inputs are cleared and return to previous state
+* **(CLICKABLE) Icon-button (V-mark, blue):** > when this is tapped, the reply is process and added to the request (> to state "openrequest-ireplied")
+
 
 ////// 
 ### openrequest-ireplied:
+
+![dealstate - openrequest-ireplied](https://i.imgur.com/YCqaI1Y.png)
+
 1. yes | 2. yes | 3. no | 4. no | 5. no | 6. no
 * **repeater of replies:** > Each reply contains:
     * avatar of replier
@@ -63,8 +70,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - providerselected-improvider](https://i.imgur.com/AkuoVdP.png)
 
 1. yes | 2. yes | 3. yes | 4. yes | 5. no | 6. no
-* blabla
-* blabla
+* **txt (body-default, grey4):** {{seeker}} selected a provider. It's not you. 
+
 
 ////// 
 ### providerselected-imnotprovider:
@@ -72,12 +79,12 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate - providerselected-imnotprovider](https://i.imgur.com/5xbHMhl.png)
 
 1. yes | 2. yes | 3. yes | 4. no | 5. no | 6. no
-* **txt (body-default, grey4):** {{seeker}} already selected a provider for this request. 
+* **txt (body-default, grey4):** {{seeker}} selected a provider. (body-bold) It's not you. 
 
 ////// 
 ### providerselected-dealinprogress:
 
-![dealstate - providerselected-imnotprovider](https://i.imgur.com/1WcWSf4.png)
+![dealstate - providerselected-dealinprogress](https://i.imgur.com/1WcWSf4.png)
 
 1. yes | 2. no | 3. yes | 4. no | 5. no | 6. no
 * **txt (body-default, grey4):** {{seeker}} already selected a provider for this request. 
@@ -85,24 +92,43 @@ Based on the answers a state is determined. Each state contains each own specifi
 
 ////// 
 ### provideraccepted-improvider:
+
+![dealstate - provideraccepted-improvider](https://i.imgur.com/h51C5D6.png)
+
 1. yes | 2. yes | 3. yes | 4. yes | 5. yes | 6. no
-* blabla
-* blabla
+
+* **Reply of current user:
+    * avatar of current user
+    * timestap of reply (small-light, grey2)
+    * Username of current user + SWR of the current hashtag (small-bold, blue) of current user
+    * Reply-msg (small-light, grey4) + txt "for" (small-bold, grey4) + counteroffer (small-bold, grey4) 
+* **blue area containing:**
+    * txt (body-bold, white): "{{seeker}} Sally Singer selected you to make a deal. Do you accept? "
+    * * **(CLICKABLE) X-mark (normal, grey4):** > when this is tapped, return to state "openrequest-noreplies" or "openrequest-withreplies"
+    * (CLICKABLE) Icon-button (V-mark, blue): > _Route:_ [Confirm Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-deal-accept)
 
 ////// 
 ### provideraccepted-imnotprovider:
+
+![dealstate - providerselected-imnotprovider](https://i.imgur.com/5xbHMhl.png)
+
 1. yes | 2. yes | 3. yes | 4. no | 5. yes | 6. no
-* blabla
-* blabla
+* **txt (body-default, grey4):** {{seeker}} selected a provider. (body-bold) It's not you. 
 
 ////// 
 ### provideraccepted-dealinprogress:
+
+![dealstate - provideraccepted-dealinprogress](https://i.imgur.com/1WcWSf4.png)
+
 1. yes | 2. no | 3. yes | 4. no | 5. yes | 6. no
-* blabla
-* blabla
+* **txt (body-default, grey4):** {{seeker}} already selected a provider for this request. 
+
 
 ////// 
 ### dealpayed:
+
+![dealstate - dealpayed](https://i.imgur.com/xAjcdZI.png)
+
 1. yes | 2. yes/no | 3. yes | 4. yes/no | 5. yes | 6. yes > When a deal is payed out, it will always look the same. It doesn't matter in this fase if the current user replied or not or if he was the selected provider or not. 
 * blabla
 * blabla
