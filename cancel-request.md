@@ -5,8 +5,8 @@ On this page, the seeker confirms he wants to cancel his request.
 
 [Check out the clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956728/preview)
 
-![cancel request - Mobile]()
-![cancel request - Desktop]()
+![cancel request - Mobile](https://i.imgur.com/hfru2Is.png)
+![cancel request - Desktop](https://i.imgur.com/3lhQKog.png)
 
 ***
 
