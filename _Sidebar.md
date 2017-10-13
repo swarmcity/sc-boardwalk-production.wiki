@@ -84,7 +84,7 @@ ___
 * [Detail !](https://github.com/swarmcity/sc-boardwalk-production/wiki/detail)
 * [Cancel request](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
 * [Deal Chat !](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-chat)
-* [Confirm Payout !](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
+* [Confirm Payout](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
 * [Payout processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-processing)
 * [Confirm Deal Accept !](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-deal-accept)
 * [Stop Deal Accept !](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-deal-accept)
