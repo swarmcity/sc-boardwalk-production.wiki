@@ -7,12 +7,20 @@ On this page, the seeker confirms he wants to cancel his request.
 
 ![cancel request Mobile](http://i.imgur.com/boW530g.png)
 
-
 ***
-X-button: 
-* Route: back to the page where the cancel request button was hit.
 
-V -button:
-* route: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+(This page is similar in build-up to [Warning Delete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Warning-delete) )
+
+This page contains:
+
+* **Title (main-title1, white):** "Do you want to cancel the deal '{{deal-msg}}'?"
+
+* **Sub title (small-light, white):** "This can not be undone."
+
+* **(CLICKABLE) X-mark:**
+     * _Route_: back to the page where the cancel request button was hit
+* **(CLICKABLE) Icon Button Big, V-mark:**
+     * _Route_: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+
 
 
