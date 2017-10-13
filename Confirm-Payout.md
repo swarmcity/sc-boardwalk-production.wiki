@@ -3,7 +3,8 @@ On this page the seeker can confirm or cancel the payout of this deal.
 * **File Name: confirm-payout.html**
 * **_Route_: /confirm-payout**
 
-![Payout detail - Mobile](http://i.imgur.com/G3buU7Z.png)
+![Payout confirm - Mobile](https://i.imgur.com/75OqreV.png)
+![Payout confirm - Desktop](https://i.imgur.com/Cnr21vQ.png)
 
 [clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956731/preview)
 
