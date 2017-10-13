@@ -82,7 +82,7 @@ ___
 * [New Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request)
 * [New Request Processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request-processing)
 * [Detail !](https://github.com/swarmcity/sc-boardwalk-production/wiki/detail)
-* [Cancel request !](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
+* [Cancel request](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
 * [Deal Chat !](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-chat)
 * [Confirm Payout !](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
 * [Payout processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/payout-processing)
