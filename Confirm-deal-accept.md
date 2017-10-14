@@ -3,8 +3,8 @@ On this page the provider can accept or decline the deal offered by the seeker.
 * **File Name: confirm-deal-accept.html**
 * **_Route_: /confirm-deal-accept**
 
-![Confirm deal accept - Mobile]()
-![Confirm deal accept - Desktop]()
+![Confirm deal accept - Mobile](https://i.imgur.com/SuPrDD9.png)
+![Confirm deal accept - Desktop](https://i.imgur.com/uNMtmxs.png)
 
 [clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956731/preview)
 
