@@ -3,8 +3,8 @@ This page shows the progress of the payout process.
 * **File Name: payout-processing.html**
 * **_Route_: /payout-processing**
 
-![Transaction process - mobile]()
-![Transaction process - desktop]()
+![Transaction process - mobile](https://i.imgur.com/1fCI1BP.png)
+![Transaction process - desktop](https://i.imgur.com/0IYjYYJ.png)
 
 [> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/255494572/preview)
 
