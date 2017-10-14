@@ -5,8 +5,8 @@ On this page, the provider can confirm of cancel declining the deal.
 
 [Check out the clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956728/preview)
 
-![stop-deal-accept - Mobile]()
-![stop-deal-accept - Desktop]()
+![stop-deal-accept - Mobile](https://i.imgur.com/UBXEwa9.png)
+![stop-deal-accept - Desktop](https://i.imgur.com/gze7Aq8.png)
 
 ***
 
