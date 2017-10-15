@@ -13,26 +13,25 @@ We can determine this state by answering these questions:
 6. Did the seeker payout the deal? _(tx-hash of payout is present)_
 
 This can result in a these possible states:
-- openrequest-noreplies
-- openrequest-withreplies
-- openrequest-replying
-- openrequest-ireplied
-- providerselected-improvider
-- providerselected-imnotprovider
-- providerselected-dealinprogress
-- provideraccepted-improvider
-- provideraccepted-imnotprovider
-- provideraccepted-dealinprogress
-- dealpayed
+- [openrequest-noreplies](#openrequest-noreplies)
+- [openrequest-withreplies](#openrequest-withreplies)
+- [openrequest-replying](#openrequest-replying)
+- [openrequest-ireplied](#openrequest-ireplied)
+- [providerselected-improvider](#providerselected-improvider)
+- [providerselected-imnotprovider](#providerselected-imnotprovider)
+- [providerselected-dealinprogress](#providerselected-dealinprogress)
+- [provideraccepted-improvider](#provideraccepted-improvider)
+- [provideraccepted-imnotprovider](#provideraccepted-imnotprovider)
+- [provideraccepted-dealinprogress](#provideraccepted-dealinprogress)
+- [dealpayed](#dealpayed)
 
-* [clickthis](#clickhere)
 
 ***
 
 Based on the answers a state is determined. Each state contains each own specific set of elements:
 
 ////// 
-### STATE: openrequest-noreplies:
+### openrequest-noreplies:
 
 ![dealstate - open request no replies - mobile](https://i.imgur.com/ri9K1gu.png)
 ![dealstate - open request no replies - desktop](https://i.imgur.com/2sF1WQE.png)
@@ -44,7 +43,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 
 
 ////// 
-### STATE: openrequest-withreplies:
+### openrequest-withreplies:
 
 ![dealstate - open request with replies - mobile](https://i.imgur.com/SVXzyRb.png)
 ![dealstate - open request with replies - desktop](https://i.imgur.com/9j7OgA0.png)
@@ -59,7 +58,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 
 
 ////// 
-### STATE: openrequest-replying:
+### openrequest-replying:
 
 ![dealstate - openrequest - replying - mobile](https://i.imgur.com/QBJ8wqQ.png)
 ![dealstate - openrequest - replying - desktop](https://i.imgur.com/pELD09n.png)
