@@ -89,7 +89,7 @@ ___
 * [Confirm Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-deal-accept)
 * [Stop Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-deal-accept)
 * [Deal Accept processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-accept-processing)
-* [`<display-dealstate-detail>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Dealstate-Detail)
+* [`<display-dealstate-detail>`](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Dealstate-Detail)
 * [`<display-dealstate-mydetail>` !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-Dealstate-Mydetail)
 
 
