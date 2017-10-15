@@ -17,7 +17,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### STATE: openrequest-noreplies:
 
-![dealstate - open request no replies](https://i.imgur.com/ri9K1gu.png)
+![dealstate - open request no replies - mobile](https://i.imgur.com/ri9K1gu.png)
+![dealstate - open request no replies - desktop](https://i.imgur.com/2sF1WQE.png)
 
 1. no | 2. no | 3. no | 4. no | 5. no | 6. no
 
@@ -28,7 +29,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### STATE: openrequest-withreplies:
 
-![dealstate - open request with replies](https://i.imgur.com/SVXzyRb.png)
+![dealstate - open request with replies - mobile](https://i.imgur.com/SVXzyRb.png)
+![dealstate - open request with replies - desktop](https://i.imgur.com/9j7OgA0.png)
 
 1. yes | 2. no | 3. no | 4. no | 5. no | 6. no
 * **repeater of replies:** > Each reply contains:
@@ -42,7 +44,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### STATE: openrequest-replying:
 
-![dealstate - openrequest - replying](https://i.imgur.com/QBJ8wqQ.png)
+![dealstate - openrequest - replying - mobile](https://i.imgur.com/QBJ8wqQ.png)
+![dealstate - openrequest - replying - desktop](https://i.imgur.com/pELD09n.png)
 
 1. yes/no | 2. no | 3. no | 4. no | 5. no | 6. no > this state is shown when the reply-btn is stapped in one of the two previous states. It will always be the result of the clicking-action, the interface never has to show this state based just on the questions.
 * **avatar current user**
@@ -68,7 +71,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### providerselected-improvider:
 
-![dealstate - providerselected-improvider](https://i.imgur.com/AkuoVdP.png)
+![dealstate - providerselected-improvider - mobile](https://i.imgur.com/AkuoVdP.png)
+![dealstate - providerselected-improvider - desktop](https://i.imgur.com/Qw5Uzsa.png)
 
 1. yes | 2. yes | 3. yes | 4. yes | 5. no | 6. no
 
@@ -102,7 +106,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### provideraccepted-improvider:
 
-![dealstate - provideraccepted-improvider](https://i.imgur.com/h51C5D6.png)
+![dealstate - provideraccepted-improvider - mobile](https://i.imgur.com/h51C5D6.png)
+![dealstate - provideraccepted-improvider - mobile](https://i.imgur.com/2s0jHVU.png)
 
 1. yes | 2. yes | 3. yes | 4. yes | 5. yes | 6. no
 
@@ -132,7 +137,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### dealpayed:
 
-![dealstate - dealpayed](https://i.imgur.com/xAjcdZI.png)
+![dealstate - dealpayed - mobile](https://i.imgur.com/xAjcdZI.png)
+![dealstate - dealpayed - desktop](https://i.imgur.com/HIkrKUj.png)
 
 1. yes | 2. yes/no | 3. yes | 4. yes/no | 5. yes | 6. yes > When a deal is payed out, it will always look the same. It doesn't matter in this fase if the current user replied or not or if he was the selected provider or not. 
 * **timestamp (small-light, grey4):** > when deal was payed out
