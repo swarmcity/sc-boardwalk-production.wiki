@@ -105,7 +105,10 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### providerselected-imnotprovider:
 
-![dealstate - providerselected-imnotprovider](https://i.imgur.com/5xbHMhl.png)
+![dealstate - providerselected-imnotprovider - mobile](https://i.imgur.com/5xbHMhl.png)
+![dealstate - providerselected-imnotprovider - desktop](https://i.imgur.com/J1hAgSZ.png)
+
+
 
 1. yes | 2. yes | 3. yes | 4. no | 5. no | 6. no
 * **txt (body-default, grey4):** "{{seeker}} selected a provider. (body-bold) It's not you."
@@ -113,7 +116,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### providerselected-dealinprogress:
 
-![dealstate - providerselected-dealinprogress](https://i.imgur.com/1WcWSf4.png)
+![dealstate - providerselected-dealinprogress - mobile](https://i.imgur.com/1WcWSf4.png)
+![dealstate - providerselected-dealinprogress - desktop](https://i.imgur.com/kU6Oypu.png)
 
 1. yes | 2. no | 3. yes | 4. no | 5. no | 6. no
 * **txt (body-default, grey4):** "{{seeker}} already selected a provider for this request." 
@@ -137,7 +141,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### provideraccepted-imnotprovider:
 
-![dealstate - providerselected-imnotprovider](https://i.imgur.com/5xbHMhl.png)
+![dealstate - providerselected-imnotprovider - mobile](https://i.imgur.com/5xbHMhl.png)
+![dealstate - providerselected-imnotprovider - desktop](https://i.imgur.com/J1hAgSZ.png)
 
 1. yes | 2. yes | 3. yes | 4. no | 5. yes | 6. no
 * **txt (body-default, grey4):** "{{seeker}} selected a provider. (body-bold) It's not you."
@@ -145,7 +150,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### provideraccepted-dealinprogress:
 
-![dealstate - provideraccepted-dealinprogress](https://i.imgur.com/1WcWSf4.png)
+![dealstate - providerselected-dealinprogress - mobile](https://i.imgur.com/1WcWSf4.png)
+![dealstate - providerselected-dealinprogress - desktop](https://i.imgur.com/kU6Oypu.png)
 
 1. yes | 2. no | 3. yes | 4. no | 5. yes | 6. no
 * **txt (body-default, grey4):** "{{seeker}} already selected a provider for this request."
