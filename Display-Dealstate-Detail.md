@@ -1,4 +1,9 @@
-This component will render according to in what state the deal is in: we can determine this state by answering these questions:
+This component will render according to in what state the deal is in.
+
+* **File Name: display-dealstate-detail.html**
+* **Appears on: [Detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/detail)**
+
+We can determine this state by answering these questions:
 
 1. Are there replies on this request? _(array of replies is present)_
 2. Did the current user reply on this deal? _(pubkey current user = pubkey of one of the replier)_
@@ -7,8 +12,20 @@ This component will render according to in what state the deal is in: we can det
 5. Did the provider accept the deal? _(tx-hash of provider-funds on escrow is present)_
 6. Did the seeker payout the deal? _(tx-hash of payout is present)_
 
-* **File Name: display-dealstate-detail.html**
-* **Appears on: [Detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/detail)**
+This can result in a these possible states:
+- openrequest-noreplies
+- openrequest-withreplies
+- openrequest-replying
+- openrequest-ireplied
+- providerselected-improvider
+- providerselected-imnotprovider
+- providerselected-dealinprogress
+- provideraccepted-improvider
+- provideraccepted-imnotprovider
+- provideraccepted-dealinprogress
+- dealpayed
+
+* [clickthis](#STATE:openrequest-withreplies)
 
 ***
 
