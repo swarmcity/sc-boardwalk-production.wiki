@@ -25,7 +25,7 @@ This can result in a these possible states:
 - provideraccepted-dealinprogress
 - dealpayed
 
-* [clickthis](#STATE)
+* [clickthis](#clickhere)
 
 ***
 
@@ -134,6 +134,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 * **(CLICKABLE) icon babble (normal, blue)** > _Route:_ [Deal Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-chat)
 * **green area**
 
+### clickhere
 ////// 
 ### provideraccepted-imnotprovider:
 
