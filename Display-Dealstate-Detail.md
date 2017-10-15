@@ -25,7 +25,7 @@ This can result in a these possible states:
 - provideraccepted-dealinprogress
 - dealpayed
 
-* [clickthis](#STATE:openrequest-withreplies)
+* [clickthis](#STATE)
 
 ***
 
