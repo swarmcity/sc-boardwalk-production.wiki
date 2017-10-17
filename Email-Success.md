@@ -17,7 +17,7 @@ This page contains:
 * **(CLICKABLE) Big Text Button (grey4, full white bg):** "enter swarm.city"
      * _Route:_ go to page where create user was started from
 * **(CLICKABLE) link (blue):** "convert my ARC to SWT"
-     * _Route:_ [Start convert-flow](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-ARC)
+     * _Route:_ [Start convert-flow](https://github.com/swarmcity/sc-boardwalk-production/wiki/Send-ARC) ON HOLD
 
 ***
 
