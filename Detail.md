@@ -7,7 +7,7 @@ This page shows the detail of a deal/request.
 ### With account
 
 ![Request Detail with account - mobile](https://i.imgur.com/bngSl9E.png)
-![Request Detail with account - desktop](https://i.imgur.com/KkKi4Ec.png)
+![Deal Detail with account - desktop](https://i.imgur.com/KkKi4Ec.png)
 
 ### Without account
 
