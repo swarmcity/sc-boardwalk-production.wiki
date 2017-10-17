@@ -1,18 +1,18 @@
 This page shows the detail of a deal/request. 
 
 * **File Name: page-detail.html**
-* **_Route_: /detail/{{dealid}}**
+* **_Route_: /detail/{{requestid}}**
 
 ***
 ### With account
 
-![Deal Detail with account - mobile](https://i.imgur.com/bngSl9E.png)
-![Deal Detail with account - desktop](https://i.imgur.com/KkKi4Ec.png)
+![Request Detail with account - mobile](https://i.imgur.com/bngSl9E.png)
+![Request Detail with account - desktop](https://i.imgur.com/KkKi4Ec.png)
 
 ### Without account
 
-![Deal Detail without account - mobile](https://i.imgur.com/3TspsFy.png)
-![Deal Detail without account - desktop](https://i.imgur.com/HplhcAK.png)
+![Request Detail without account - mobile](https://i.imgur.com/3TspsFy.png)
+![Request Detail without account - desktop](https://i.imgur.com/HplhcAK.png)
 
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909869/preview)
 
