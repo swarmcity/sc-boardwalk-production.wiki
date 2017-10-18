@@ -4,6 +4,8 @@ This page is the place where the user can find all information/options involving
 * **File Name: my-wallet.html**
 
 ![Walletview - mobile](https://i.imgur.com/VBL9t79.png)
+![Walletview - desktop](https://i.imgur.com/BxgPGQZ.png)
+
 
 [> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/255494581/preview)
 
