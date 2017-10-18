@@ -7,12 +7,12 @@ This page shows the detail of a deal/request.
 ### With account
 
 ![Request Detail with account - mobile](https://i.imgur.com/bngSl9E.png)
-![Request Detail with account - desktop](https://i.imgur.com/KkKi4Ec.png)
+![Request Detail with account - desktop](https://i.imgur.com/4JreJ8S.png)
 
 ### Without account
 
 ![Request Detail without account - mobile](https://i.imgur.com/3TspsFy.png)
-![Request Detail without account - desktop](https://i.imgur.com/HplhcAK.png)
+![Request Detail without account - desktop](https://i.imgur.com/9j7OgA0.png)
 
 [Invision](https://projects.invisionapp.com/d/main#/console/11405131/241909869/preview)
 
