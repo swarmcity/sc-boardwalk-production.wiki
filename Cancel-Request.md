@@ -21,7 +21,7 @@ This page contains:
 * **(CLICKABLE) X-mark:**
      * _Route_: back to the page where the cancel request button was hit
 * **(CLICKABLE) Icon Button Big, V-mark:**
-     * _Route_: [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+     * _Route_: after [password unlock](https://github.com/swarmcity/sc-boardwalk-production/wiki/password-unlock) go to [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 
 
 
