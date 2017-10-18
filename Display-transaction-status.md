@@ -52,4 +52,4 @@ This component has 5 states and each of them contain an speficic set of elements
      * username receiver (small-bold,grey4)
      * pubkey receiver (small-light,grey4)
      * (CLICKABLE) X-mark (normal,grey4): _Route: > back to **default**_
-     * (CLICKABLE) Big icon button (next, blue): _to [Confirm-Transaction](https://github.com/swarmcity/sc-boardwalk-production/wiki/Confirm-transaction)_
+     * (CLICKABLE) Big icon button (next, blue): _to [Confirm-sending](https://github.com/swarmcity/sc-boardwalk-production/wiki/Confirm-sending)_
