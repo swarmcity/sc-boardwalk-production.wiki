@@ -1,5 +1,5 @@
 Flow Chart
-![](https://i.imgur.com/IG4Gr2l.png)
+![](https://i.imgur.com/rlx0caL.png)
 ![](https://i.imgur.com/sn2cb7T.png)
 
 * [New Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-request)
