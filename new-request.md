@@ -18,7 +18,7 @@ This page contains:
 * **X-mark (normal, grey4):**
 *   * _Route:_ [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
 * **Icon button - V-mark (normal, blue):**
-*   * tapping this will show the password-unlock
+*   * tapping this will show the password-unlock - after pasword unlock route to [request processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/request-processing)
 
 ***
 
