@@ -71,87 +71,75 @@ Based on the answers a state is determined. Each state contains each own specifi
 * **(CLICKABLE) Big txtbtn (grey4):** "Select " + {{username provider}} ) > tapping this arrow will unselect this provider and go back to the state it came from ('noreplies' OR 'withreplies')
 
 
-TOT HIEEEERRRR !!!!
 ////// 
-### providerselected-improvider:
+### providerselected:
 
-![dealstate - providerselected-improvider - mobile](https://i.imgur.com/AkuoVdP.png)
-![dealstate - providerselected-improvider - desktop](https://i.imgur.com/Qw5Uzsa.png)
+![dealstate mydeal - providerselected- mobile](https://i.imgur.com/m1PrVxe.png)
+![dealstate mydeal - providerselected- desktop](https://i.imgur.com/AEaKXHy.png)
 
 1. | 2. | 3. | 4. 
 
-* **Reply of current user:**
-    * avatar of current user
+* **Selected reply:**
+    * avatar of selected provider (40x40)
     * timestap of reply (small-light, grey2)
-    * Username of current user + SWR of the current hashtag (small-bold, blue) of current user
-    * Reply-msg (small-light, grey4) + txt "for" (small-bold, grey4) + counteroffer (small-bold, grey4) 
+    * Username + SWR of the current hashtag (small-bold, blue) of selected provider
+    * Reply-msg (body-default !!!, grey4) + txt "for" (body-bold !!!, grey4) + counteroffer (body-bold !!!, grey4)
 * **blue area:**
-    * txt (body-bold, white): "{{seeker}} Sally Singer selected you to make a deal. Do you accept? "
-    * (CLICKABLE) X-mark (normal, grey4): > _Route:_ [Stop Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/stop-deal-accept)
-    * (CLICKABLE) Icon-button (V-mark, blue): > _Route:_ [Confirm Deal Accept](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-deal-accept)
-
-////// 
-### providerselected-imnotprovider:
-
-![dealstate - providerselected-imnotprovider - mobile](https://i.imgur.com/5xbHMhl.png)
-![dealstate - providerselected-imnotprovider - desktop](https://i.imgur.com/J1hAgSZ.png)
-
-
-
-1. yes | 2. yes | 3. yes | 4. no | 5. no | 6. no
-* **txt (body-default, grey4):** "{{seeker}} selected a provider. (body-bold) It's not you."
-
-////// 
-### providerselected-dealinprogress:
-
-![dealstate - providerselected-dealinprogress - mobile](https://i.imgur.com/1WcWSf4.png)
-![dealstate - providerselected-dealinprogress - desktop](https://i.imgur.com/kU6Oypu.png)
-
-1. yes | 2. no | 3. yes | 4. no | 5. no | 6. no
-* **txt (body-default, grey4):** "{{seeker}} already selected a provider for this request." 
+    * txt (body-bold, white): "You selected {{provider}} to make a deal."
+    * txt (small-light, white): "Waiting for {{provider}} to respond."
+    * (CLICKABLE) Normal txt button (normal, white): "unselect {{provider}}" > _Route:_ [Unselect Provider](https://github.com/swarmcity/sc-boardwalk-production/wiki/unselect-provider)
 
 
 ////// 
-### provideraccepted-improvider:
+### providerdeclined:
 
-![dealstate - provideraccepted-improvider - mobile](https://i.imgur.com/h51C5D6.png)
-![dealstate - provideraccepted-improvider - mobile](https://i.imgur.com/2s0jHVU.png)
+![dealstate mydeal - providerdeclined - mobile](https://i.imgur.com/YS7F3iK.png)
+![dealstate mydeal - providerdeclined - desktop](https://i.imgur.com/6AGn4Db.png)
 
-1. yes | 2. yes | 3. yes | 4. yes | 5. yes | 6. no
+1. | 2. | 3. | 4. 
 
-* **txt (small-light, grey4):** "You accepted"
-* **txt (body-bold, grey4):** "You are now in a deal with {{seeker}}."
+* **(CLICKABLE) repeater of replies:** > Tapping a reply will show this reply in the next state in this component: **selectingprovider**. Each reply contains:
+    * avatar of replier (30x30)
+    * timestap of reply (small-light, grey2)
+    * Username + SWR of the current hashtag (small-bold, blue)
+    * Reply-msg (small-light, grey4) + txt "for" (small-bold, grey4) + counteroffer (small-bold, grey4) 
+    * Icon 'next' (normal, blue)
+
+* !!! Except the reply who has just declined !!! > This reply contains:
+    * avatar of replier (30x30) - OPACITY 0.5
+    * timestap of reply (small-light, grey2) - OPACITY 0.5
+    * Username + SWR of the current hashtag (small-bold, blue) - OPACITY 0.5
+    * Reply-msg (small-light, grey4) + txt "for" (small-bold, grey4) + counteroffer (small-bold, grey4)  - OPACITY 0.5
+    * txt (small-bold, grey4): "{{provider}} declined your deal."
+
+* **(CLICKABLE) Normal txtbutton (red):** "cancel this request"
+    * _Route_:[Cancel Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
+
+////// 
+### indeal:
+
+![dealstate mydeal - indeal - mobile](https://i.imgur.com/gDVrgeY.png)
+![dealstate mydeal - indeal - desktop](https://i.imgur.com/srECCwV.png)
+
+1. | 2. | 3. | 4. 
+
+* **txt (small-light, grey4):** "{{provider}} accepted"
+* **txt (body-bold, grey4):** "You are now in a deal with {{provider}}."
 * **seeker-avatar (40x40px) overlapping with current user avatar (40x40px)**
 * **(CLICKABLE) icon babble (normal, blue)** > _Route:_ [Deal Chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/deal-chat)
-* **green area**
-
-### clickhere
-////// 
-### provideraccepted-imnotprovider:
-
-![dealstate - providerselected-imnotprovider - mobile](https://i.imgur.com/5xbHMhl.png)
-![dealstate - providerselected-imnotprovider - desktop](https://i.imgur.com/J1hAgSZ.png)
-
-1. yes | 2. yes | 3. yes | 4. no | 5. yes | 6. no
-* **txt (body-default, grey4):** "{{seeker}} selected a provider. (body-bold) It's not you."
-
-////// 
-### provideraccepted-dealinprogress:
-
-![dealstate - providerselected-dealinprogress - mobile](https://i.imgur.com/1WcWSf4.png)
-![dealstate - providerselected-dealinprogress - desktop](https://i.imgur.com/kU6Oypu.png)
-
-1. yes | 2. no | 3. yes | 4. no | 5. yes | 6. no
-* **txt (body-default, grey4):** "{{seeker}} already selected a provider for this request."
+* **green area:**
+    * (CLICKABLE) Big txt button (normal, white): "payout" > _Route:_ [Confirm payout](https://github.com/swarmcity/sc-boardwalk-production/wiki/confirm-payout)
 
 
 ////// 
 ### dealpayed:
 
-![dealstate - dealpayed - mobile](https://i.imgur.com/xAjcdZI.png)
-![dealstate - dealpayed - desktop](https://i.imgur.com/HIkrKUj.png)
+![dealstate mydeal - dealpayed - mobile](https://i.imgur.com/XIYB53v.png)
+![dealstate mydeal - dealpayed - desktop](https://i.imgur.com/4n2FedW.png)
 
-1. yes | 2. yes/no | 3. yes | 4. yes/no | 5. yes | 6. yes > When a deal is payed out, it will always look the same. It doesn't matter in this fase if the current user replied or not or if he was the selected provider or not. 
+
+1. | 2. | 3. | 4.  
+
 * **timestamp (small-light, grey4):** > when deal was payed out
 * **txt (body-bold, grey4):** "This deal has been completed."
 * **seeker-avatar (40x40px)**
