@@ -23,7 +23,7 @@ This can result in a these possible states:
 - [provideraccepted-improvider](#provideraccepted-improvider)
 - [provideraccepted-imnotprovider](#provideraccepted-imnotprovider)
 - [provideraccepted-dealinprogress](#provideraccepted-dealinprogress)
-- [dealpayed](#dealpayed)
+- [dealpaid](#dealpaid)
 
 
 ***
@@ -158,13 +158,13 @@ Based on the answers a state is determined. Each state contains each own specifi
 
 
 ////// 
-### dealpayed:
+### dealpaid:
 
-![dealstate - dealpayed - mobile](https://i.imgur.com/xAjcdZI.png)
-![dealstate - dealpayed - desktop](https://i.imgur.com/HIkrKUj.png)
+![dealstate - dealpaid - mobile](https://i.imgur.com/xAjcdZI.png)
+![dealstate - dealpaid - desktop](https://i.imgur.com/HIkrKUj.png)
 
-1. yes | 2. yes/no | 3. yes | 4. yes/no | 5. yes | 6. yes > When a deal is payed out, it will always look the same. It doesn't matter in this fase if the current user replied or not or if he was the selected provider or not. 
-* **timestamp (small-light, grey4):** > when deal was payed out
+1. yes | 2. yes/no | 3. yes | 4. yes/no | 5. yes | 6. yes > When a deal is paid out, it will always look the same. It doesn't matter in this fase if the current user replied or not or if he was the selected provider or not. 
+* **timestamp (small-light, grey4):** > when deal was paid out
 * **txt (body-bold, grey4):** "This deal has been completed."
 * **seeker-avatar (40x40px)**
 * **txt (body-default, grey4):** "{{seeker}} paid {{amount}} SWT to you. Sally Singer gained 5 SWR on {{current hashtag}}."
