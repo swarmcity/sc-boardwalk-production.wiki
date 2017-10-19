@@ -30,7 +30,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate mydeal - no replies - mobile](https://i.imgur.com/uNHHSdt.png)
 ![dealstate mydeal - no replies - desktop](https://i.imgur.com/dQrDXPN.png)
 
-1. | 2. | 3. | 4. 
+1. no | 2. no | 3. no | 4. no 
 
 * **txt (small-light, grey2):** "No replies yet"
 * **(CLICKABLE) Normal txtbutton (red):** "cancel this request"
@@ -43,7 +43,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate mydeal - with replies - mobile](https://i.imgur.com/bt3BCww.png)
 ![dealstate mydeal - with replies - desktop](https://i.imgur.com/qrufbMp.png)
 
-1. | 2. | 3. | 4. 
+1. yes | 2. no | 3. no | 4. no 
 
 * **(CLICKABLE) repeater of replies:** > Tapping a reply will show this reply in the next state in this component: **selectingprovider**. Each reply contains:
     * avatar of replier (30x30)
@@ -60,7 +60,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate mydeal - selectingprovider - mobile](https://i.imgur.com/bljnRw3.png)
 ![dealstate mydeal - selectingprovider - desktop](https://i.imgur.com/i0LS2dn.png)
 
-1. | 2. | 3. | 4. 
+1. yes | 2. no | 3. no | 4. no 
 
 * **(CLICKABLE) Icon 'arrow left' (normal, grey4):** > tapping this arrow will unselect this provider and change the state back to the state it came from ('noreplies' OR 'withreplies')
 * **Selected reply:**
@@ -77,7 +77,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate mydeal - providerselected- mobile](https://i.imgur.com/m1PrVxe.png)
 ![dealstate mydeal - providerselected- desktop](https://i.imgur.com/AEaKXHy.png)
 
-1. | 2. | 3. | 4. 
+1. yes | 2. yes | 3. no | 4. no 
 
 * **Selected reply:**
     * avatar of selected provider (40x40)
@@ -96,7 +96,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate mydeal - providerdeclined - mobile](https://i.imgur.com/YS7F3iK.png)
 ![dealstate mydeal - providerdeclined - desktop](https://i.imgur.com/6AGn4Db.png)
 
-1. | 2. | 3. | 4. 
+1. yes | 2. yes | 3. no | 4. no 
 
 * **(CLICKABLE) repeater of replies:** > Tapping a reply will show this reply in the next state in this component: **selectingprovider**. Each reply contains:
     * avatar of replier (30x30)
@@ -121,7 +121,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate mydeal - indeal - mobile](https://i.imgur.com/gDVrgeY.png)
 ![dealstate mydeal - indeal - desktop](https://i.imgur.com/srECCwV.png)
 
-1. | 2. | 3. | 4. 
+1. yes | 2. yes | 3. yes | 4. no 
 
 * **txt (small-light, grey4):** "{{provider}} accepted"
 * **txt (body-bold, grey4):** "You are now in a deal with {{provider}}."
@@ -137,8 +137,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 ![dealstate mydeal - dealpayed - mobile](https://i.imgur.com/XIYB53v.png)
 ![dealstate mydeal - dealpayed - desktop](https://i.imgur.com/4n2FedW.png)
 
-
-1. | 2. | 3. | 4.  
+1. yes | 2. yes | 3. yes | 4. yes 
 
 * **timestamp (small-light, grey4):** > when deal was payed out
 * **txt (body-bold, grey4):** "This deal has been completed."
