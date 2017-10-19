@@ -1,4 +1,4 @@
-This component will render according to in what state the deal is in.
+This component will render in a certain state, according to in what state the (parent-)deal is in.
 
 * **File Name: display-dealstate-detail.html**
 * **Appears on: [Detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/detail)**
