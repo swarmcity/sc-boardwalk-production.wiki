@@ -7,8 +7,8 @@ We can determine this state by answering these questions:
 
 1. Are there replies on my request? _(array of replies is present)_
 2. Did I, the seeker, selected a provider yet? _(pubkey provider is present)_
-5. Did the provider accept the deal? _(tx-hash of provider-funds on escrow is present)_
-6. Did I, the seeker payout the deal? _(tx-hash of payout is present)_
+3. Did the provider accept the deal? _(tx-hash of provider-funds on escrow is present)_
+4. Did I, the seeker payout the deal? _(tx-hash of payout is present)_
 
 This can result in a these possible states:
 - [noreplies](#noreplies)
@@ -25,66 +25,60 @@ This can result in a these possible states:
 Based on the answers a state is determined. Each state contains each own specific set of elements:
 
 ////// 
-### openrequest-noreplies:
+### noreplies:
 
-![dealstate - open request no replies - mobile](https://i.imgur.com/ri9K1gu.png)
-![dealstate - open request no replies - desktop](https://i.imgur.com/2sF1WQE.png)
+![dealstate mydeal - no replies - mobile](https://i.imgur.com/uNHHSdt.png)
+![dealstate mydeal - no replies - desktop](https://i.imgur.com/dQrDXPN.png)
 
-1. no | 2. no | 3. no | 4. no | 5. no | 6. no
+1. | 2. | 3. | 4. 
 
 * **txt (small-light, grey2):** "No replies yet"
-* **(CLICKABLE) Icon button (reply, blue):** tapping this button will lead to 'openrequest-replying'
+* **(CLICKABLE) Normal txtbutton (red):** "cancel this request"
+    * _Route_:[Cancel Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
 
 
 ////// 
-### openrequest-withreplies:
+### withreplies:
 
-![dealstate - open request with replies - mobile](https://i.imgur.com/SVXzyRb.png)
-![dealstate - open request with replies - desktop](https://i.imgur.com/9j7OgA0.png)
+![dealstate mydeal - with replies - mobile](https://i.imgur.com/bt3BCww.png)
+![dealstate mydeal - with replies - desktop](https://i.imgur.com/qrufbMp.png)
 
-1. yes | 2. no | 3. no | 4. no | 5. no | 6. no
-* **repeater of replies:** > Each reply contains:
-    * avatar of replier
+1. | 2. | 3. | 4. 
+
+* **(CLICKABLE) repeater of replies:** > Tapping a reply will show this reply in the next state in this component: **selectingprovider**. Each reply contains:
+    * avatar of replier (30x30)
     * timestap of reply (small-light, grey2)
     * Username + SWR of the current hashtag (small-bold, blue)
     * Reply-msg (small-light, grey4) + txt "for" (small-bold, grey4) + counteroffer (small-bold, grey4) 
-* **(CLICKABLE) Icon button (reply, blue):** tapping this button will lead to 'openrequest-replying'
-
-
-////// 
-### openrequest-replying:
-
-![dealstate - openrequest - replying - mobile](https://i.imgur.com/QBJ8wqQ.png)
-![dealstate - openrequest - replying - desktop](https://i.imgur.com/pELD09n.png)
-
-1. yes/no | 2. no | 3. no | 4. no | 5. no | 6. no > this state is shown when the reply-btn is stapped in one of the two previous states. It will always be the result of the clicking-action, the interface never has to show this state based just on the questions.
-* **avatar current user**
-* **inputfield:** label 'Your reply?'
-* **inputfield:** label 'Your amount?' > will be changed later
-* **(CLICKABLE) X-mark (normal, grey4):** > when this is tapped, the inputs are cleared and return to previous state
-* **(CLICKABLE) Icon-button (V-mark, blue):** > when this is tapped, the reply is process and added to the request (> to state "openrequest-ireplied")
-
+    * Icon 'next' (normal, blue)
+* **(CLICKABLE) Normal txtbutton (red):** "cancel this request"
+    * _Route_:[Cancel Request](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-request)
 
 ////// 
-### openrequest-ireplied:
+### selectingprovider:
 
-![dealstate - openrequest-ireplied](https://i.imgur.com/YCqaI1Y.png)
+![dealstate mydeal - selectingprovider - mobile](https://i.imgur.com/bljnRw3.png)
+![dealstate mydeal - selectingprovider - desktop](https://i.imgur.com/i0LS2dn.png)
 
-1. yes | 2. yes | 3. no | 4. no | 5. no | 6. no
-* **repeater of replies:** > Each reply contains:
-    * avatar of replier
+1. | 2. | 3. | 4. 
+
+* **(CLICKABLE) Icon 'arrow left' (normal, grey4):** > tapping this arrow will unselect this provider and change the state back to the state it came from ('noreplies' OR 'withreplies')
+* **Selected reply:**
+    * avatar of selected provider (40x40)
     * timestap of reply (small-light, grey2)
-    * Username + SWR of the current hashtag (small-bold, blue)
-    * Reply-msg (small-light, grey4) + txt "for" (small-bold, grey4) + counteroffer (small-bold, grey4) 
-* **NO REPLY-BTN**
+    * Username + SWR of the current hashtag (small-bold, blue) of selected provider
+    * Reply-msg (body-default !!!, grey4) + txt "for" (body-bold !!!, grey4) + counteroffer (body-bold !!!, grey4) 
+* **(CLICKABLE) Big txtbtn (grey4):** "Select " + {{username provider}} ) > tapping this arrow will unselect this provider and go back to the state it came from ('noreplies' OR 'withreplies')
 
+
+TOT HIEEEERRRR !!!!
 ////// 
 ### providerselected-improvider:
 
 ![dealstate - providerselected-improvider - mobile](https://i.imgur.com/AkuoVdP.png)
 ![dealstate - providerselected-improvider - desktop](https://i.imgur.com/Qw5Uzsa.png)
 
-1. yes | 2. yes | 3. yes | 4. yes | 5. no | 6. no
+1. | 2. | 3. | 4. 
 
 * **Reply of current user:**
     * avatar of current user
