@@ -205,6 +205,11 @@ Below you'll find the **coordinates** of each icon on 'SwarmCity-Sprite-normal.p
 ### Arrow up (=upload)
 * **white (mini)** x:-306px | y:-180px
 
+### Arrow down 
+* **blue (small)** x: -306px | y: -72px
+
+
+
 ### Logout
 * **grey3 (normal)** x:-54px | y:-216px
 * **grey3 (small)** x:-216px | y:-198p
