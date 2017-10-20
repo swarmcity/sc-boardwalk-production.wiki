@@ -1,4 +1,4 @@
-This page shows the chat-section of a certain deal. On this page seeker and provider can chat about the deal. This page is only available when the provider accepted the deal.
+This page shows the chat-section of a certain deal. On this page seeker and provider can chat about the deal. (This page is only available when the provider has already accepted the deal.)
 
 * **File Name: page-dealchat.html**
 * **_Route_: /detail/{{requestid}}/dealchat**
