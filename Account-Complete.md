@@ -7,10 +7,12 @@ The page informs the user they completed setting up an account. The avatar, user
 ![Account complete - desktop](https://i.imgur.com/5bcww5J.png)
 
 **When tapped on pubkey (more info below):**
+
 ![Account complete pubkey shown - mobile](https://i.imgur.com/buMb9rL.png)
 ![Account complete pubkey shown - desktop](https://i.imgur.com/xXcVZ5X.png)
 
 **When tapped on "show private key":**
+
 ![Account complete private shown - mobile](https://i.imgur.com/X3KrOkn.png)
 ![Account complete private shown - desktop](https://i.imgur.com/US8Z5FJ.png)
 
