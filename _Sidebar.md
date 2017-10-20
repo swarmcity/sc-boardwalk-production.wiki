@@ -94,23 +94,23 @@ ___
 
 
 ### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
-* [Start conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/Start-conflict)
-* [Cancel conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-conflict)
-* [In Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/in-conflict)
-* [Conflict respond](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-respond)
-* [Conflict detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-detail)
-* [Conflict chat](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-chat)
-* [Conflict Resolve](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-resolve)
-* [Resolve processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/resolve-processing)
+* [Start conflict !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Start-conflict)
+* [Cancel conflict !](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-conflict)
+* [In Conflict !](https://github.com/swarmcity/sc-boardwalk-production/wiki/in-conflict)
+* [Conflict respond !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-respond)
+* [Conflict detail !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-detail)
+* [Conflict chat !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-chat)
+* [Conflict Resolve !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-resolve)
+* [Resolve processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/resolve-processing)
 ---
 ### [Create hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/create-hashtag)
-* [New hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-hashtag)
-* [Hashtag explain](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-explain)
-* [Hashtag contact](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-contact)
-* [Hashtag name](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-name)
-* [Hashtag fee](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-fee)
-* [Cancel hashtag processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-hashtag-processing)
-* [Hashtag created](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-created)
+* [New hashtag !](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-hashtag)
+* [Hashtag explain !](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-explain)
+* [Hashtag contact !](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-contact)
+* [Hashtag name !](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-name)
+* [Hashtag fee !](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-fee)
+* [Cancel hashtag processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-hashtag-processing)
+* [Hashtag created !](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag-created)
 
 
 
