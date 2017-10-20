@@ -13,10 +13,15 @@ This page shows the chat-section of a certain deal. On this page seeker and prov
 This page contains:
 
 * **`<display-my-info>` (only visible when account is found on device):** > more info on the [display-my-info component-page](https://github.com/swarmcity/sc-boardwalk-production/wiki/Display-My-Info)
+* **top-area:**
+     * **(CLICKABLE) Icon arrow down (small, blue):** > tapping this will lead you back to the detail of this specific deal > _Routing:_ [detail](https://github.com/swarmcity/sc-boardwalk-production/wiki/Detail)
+     * **Content of deal-msg (body-detail, grey4):** > to have a reference of the deal you're chatting about, the msg of this specific deal is put here again. Single line, if the msg is longer > ellips.
+     * **(CLICKABLE) Icon X-mark (small, grey4):** > tapping this will lead you back to hashtag > _Routing:_ [Hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/Hashtag)
+* **line**
 * **msg-area with chatmsgs:** > see 'Extra Non-visible Design info' for more info. Each chatmsg has:
      * **avatar of sender of the msg (30x30px)**
      * **timestamp of msg (smallest-light, grey2)**
-     * **Chat-msg (body-detail, grey4)
+     * **Chat-msg (body-detail, grey4)**
 * **msg-input-area:** > this component contains:
      * **avatar of current user(40x40px)**
      * **inputfield for chatmsg:** > no label
