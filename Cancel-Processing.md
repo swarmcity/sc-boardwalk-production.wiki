@@ -16,7 +16,7 @@ This page contains:
 * **Process-item: txt (bold-default, grey4) + V-mark (small, white)/3dots:** "Canceling deal" > Check Extra Non-visible Design-info to see how this should behave. 
 * **Process-item: txt (bold-default, grey4) + V-mark (small, white)/3dots:** "Refunding SWT" > Check Extra Non-visible Design-info to see how this should behave.
 * **(CLICKABLE) next-icon:** > is disabled until the 4 steps are completed.
-     * _Route:_ [Conversion success](https://github.com/swarmcity/sc-boardwalk-production/wiki/conversion-success)
+     * _Route:_ [hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/hashtag)
 
 ***
 
