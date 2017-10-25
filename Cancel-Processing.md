@@ -3,8 +3,8 @@ The page shows the process of canceling a request and will indicate on the state
 * **_Route:_ /cancel-processing**
 * **File Name: cancel-processing.html**
 
-![Cancel process - mobile](https://i.imgur.com/5AVteDc.png)
-![Cancel process - desktop](https://i.imgur.com/wHjrdnz.png)
+![Cancel process - mobile](https://i.imgur.com/FARuJ80.png)
+![Cancel process - desktop](https://i.imgur.com/ULYXmle.png)
 [> clickmodel in Invision](https://projects.invisionapp.com/d/main#/console/11599889/244956720/preview)
 
 ***
