@@ -95,10 +95,9 @@ ___
 
 
 ### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
-* [Conflict confirm !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-confirm)
-* [Conflict progressing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-progressing)
-* [Conflict detail !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-detail)
-* [Conflict Payout confirm !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-payout-confirm)
+* [Conflict confirm](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-confirm)
+* [Conflict progressing](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-progressing)
+* [Conflict Payout confirm](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-payout-confirm)
 * [Conflict Payout progressing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-payout-progressing)
 * [Resolve Payout confirm !](https://github.com/swarmcity/sc-boardwalk-production/wiki/resolve-payout-confirm)
 * [Resolve Payout progressing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/resolve-payout-progressing)
