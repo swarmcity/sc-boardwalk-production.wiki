@@ -1,5 +1,5 @@
-![](http://i.imgur.com/YJDZCbD.png)
-[temporary invision](https://projects.invisionapp.com/d/main#/projects/prototypes/12190342)
+![](https://i.imgur.com/Xgn7cmW.png)
+[invision](https://)
 
 * [Start conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/Start-conflict)
 * [Cancel conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-conflict)
