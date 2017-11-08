@@ -1,7 +1,7 @@
 The page asks the user to confirm that he wants to put the deal in conflict.
 
-* **_Route:_ /confirm-confirm**
-* **File Name: confirm-confirm.html**
+* **_Route:_ /confirm-conflict**
+* **File Name: confirm-conflict.html**
 
 ![Confirm Sending - mobile](https://i.imgur.com/pmOyuT8.png)
 ![Confirm Sending - desktop](https://i.imgur.com/xFq4QQM.png)
