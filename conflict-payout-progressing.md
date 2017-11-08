@@ -3,7 +3,7 @@ This page shows the progress of the deal that was in conflict being payed out.
 * **File Name: conflict-payout-processing.html**
 * **_Route_: /conflict-payout-processing**
 
-![Conflict payout process - mobile](https://i.imgur.com/IJGLU59.png)
+![Conflict payout process - mobile](https://i.imgur.com/NQZ5JG5.png)
 ![Conflict payout process - desktop](https://i.imgur.com/Kd4hgIn.png)
 
 [> clickmodel in Invision]()
