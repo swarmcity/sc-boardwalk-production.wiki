@@ -4,7 +4,7 @@ This page shows the progress of the deal going into conflict.
 * **_Route_: /conflict-processing**
 
 ![Conflict process - mobile](https://i.imgur.com/NQZ5JG5.png)
-![Conflict process - desktop](https://i.imgur.com/6CnnUzt.png)
+![Conflict process - desktop](https://i.imgur.com/Kd4hgIn.png)
 
 [> clickmodel in Invision]()
 
