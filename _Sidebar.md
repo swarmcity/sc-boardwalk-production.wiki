@@ -95,14 +95,15 @@ ___
 
 
 ### [Conflict](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict)
-* [Start conflict !](https://github.com/swarmcity/sc-boardwalk-production/wiki/Start-conflict)
-* [Cancel conflict !](https://github.com/swarmcity/sc-boardwalk-production/wiki/cancel-conflict)
-* [In Conflict !](https://github.com/swarmcity/sc-boardwalk-production/wiki/in-conflict)
-* [Conflict respond !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-respond)
+* [Conflict confirm !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-confirm)
+* [Conflict progressing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-progressing)
 * [Conflict detail !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-detail)
-* [Conflict chat !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-chat)
-* [Conflict Resolve !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-resolve)
-* [Resolve processing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/resolve-processing)
+* [Conflict Payout confirm !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-payout-confirm)
+* [Conflict Payout progressing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/conflict-payout-progressing)
+* [Resolve Payout confirm !](https://github.com/swarmcity/sc-boardwalk-production/wiki/resolve-payout-confirm)
+* [Resolve Payout progressing !](https://github.com/swarmcity/sc-boardwalk-production/wiki/resolve-payout-progressing)
+
+
 ---
 ### [Create hashtag](https://github.com/swarmcity/sc-boardwalk-production/wiki/create-hashtag)
 * [New hashtag !](https://github.com/swarmcity/sc-boardwalk-production/wiki/new-hashtag)
