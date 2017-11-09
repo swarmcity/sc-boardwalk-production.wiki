@@ -26,4 +26,14 @@ Based on the state the item is rendered. Each state contains each own specific s
 * **txt (body-bold, grey4):** > nmbrs of replies
 * **icon (reply, mini)**
 
+
+////// 
+### providerselected (user = seeker):
+![providerselected, i'm seeker - mobile](https://i.imgur.com/7ugSQud.png)
+* **avatar (30x30):** > of the seeker
+* **txt (smallest-light, grey4):** "Your request"
+* **txt (body, grey4):** > request-msg
+* **txt (body-bold, grey4):** > nmbrs of replies
+* **txt (body-bold, grey4):** "You selected {{provider}} to (blue > ) make a deal ( < blue)."
+
 ***
