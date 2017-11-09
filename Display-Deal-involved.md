@@ -53,4 +53,14 @@ Based on the state the item is rendered. Each state contains each own specific s
 * **txt (body, grey4):** > request-msg
 * **txt (body-bold, grey4):** "You're  not selected to make a deal."
 
+
+////// 
+### indeal (user = seeker):
+![indeal, i'm not seeker - mobile](https://i.imgur.com/36izlug.png)
+* **avatar (30x30):** > of the seeker
+* **avatar (30x30):** > of the provider
+* **txt (smallest-light, grey4):** "Your deal"
+* **txt (body, grey4):** > request-msg
+* **txt (body-bold, grey4):** "You're  in a (green > )deal (< green) for {{amount}} SWT."
+
 ***
