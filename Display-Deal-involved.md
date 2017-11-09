@@ -34,6 +34,7 @@ Based on the state the item is rendered. Each state contains each own specific s
 * **txt (smallest-light, grey4):** "Your request"
 * **txt (body, grey4):** > request-msg
 * **txt (body-bold, grey4):** > nmbrs of replies
+* **icon (reply, mini)**
 * **txt (body-bold, grey4):** "You selected {{provider}} to (blue > ) make a deal ( < blue)."
 
 ////// 
@@ -42,7 +43,6 @@ Based on the state the item is rendered. Each state contains each own specific s
 * **avatar (30x30):** > of the seeker
 * **txt (smallest-light, grey4):** "You replied on this request"
 * **txt (body, grey4):** > request-msg
-* **txt (body-bold, grey4):** > nmbrs of replies
 * **txt (body-bold, grey4):** "You're selected to make a (blue > )deal( < blue)."
 
 ////// 
@@ -51,7 +51,6 @@ Based on the state the item is rendered. Each state contains each own specific s
 * **avatar (30x30):** > of the seeker
 * **txt (smallest-light, grey4):** "You replied on this request"
 * **txt (body, grey4):** > request-msg
-* **txt (body-bold, grey4):** > nmbrs of replies
 * **txt (body-bold, grey4):** "You're  not selected to make a deal."
 
 ***
