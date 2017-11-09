@@ -21,7 +21,7 @@ Based on the state the item is rendered. Each state contains each own specific s
 ////// 
 ### openrequest (user = seeker):
 
-![openrequest, i'm seeker - mobile](https://i.imgur.com/zyCPZhD.png)
+![openrequest, i'm seeker - mobile](https://i.imgur.com/g4AsWFv.png)
 * **avatar (30x30):** > of the seeker
 * **txt (smallest-light, grey4):** "Your request"
 * **txt (body, grey4):** > request-msg
