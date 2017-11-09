@@ -27,7 +27,5 @@ Based on the state the item is rendered. Each state contains each own specific s
 * **txt (body, grey4):** > request-msg
 * **txt (body-bold, grey4):** > nmbrs of replies
 * **icon (reply, mini)**
-![openrequest, i'm seeker - mobile](https://i.imgur.com/g4AsWFv.png)
-
 
 ***
