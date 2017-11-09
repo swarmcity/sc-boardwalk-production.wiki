@@ -94,4 +94,16 @@ Based on the state the item is rendered. Each state contains each own specific s
 * **txt (body, grey4):** > request-msg
 * **txt (body-bold, grey4):** "This deal is (red> )in conflict (< red)."
 
+
+
+
+////// 
+### inconflict (viez for HASHTAGOWNER):
+![indeal, i'm hashtagowner - mobile](https://i.imgur.com/VKbGjUf.png)
+* **avatar (30x30):** > of the seeker
+* **avatar (30x30):** > of the provider
+* **txt (small-bold, red):** "Deal in conflict"
+* **txt (small-bold, grey4):** "for {{amount}} SWT"
+
+
 ***
