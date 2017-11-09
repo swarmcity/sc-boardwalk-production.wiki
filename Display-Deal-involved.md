@@ -56,11 +56,42 @@ Based on the state the item is rendered. Each state contains each own specific s
 
 ////// 
 ### indeal (user = seeker):
-![indeal, i'm not seeker - mobile](https://i.imgur.com/36izlug.png)
+![indeal, i'm seeker - mobile](https://i.imgur.com/36izlug.png)
 * **avatar (30x30):** > of the seeker
 * **avatar (30x30):** > of the provider
 * **txt (smallest-light, grey4):** "Your deal"
 * **txt (body, grey4):** > request-msg
 * **txt (body-bold, grey4):** "You're  in a (green > )deal (< green) for {{amount}} SWT."
+
+
+////// 
+### indeal (user = provider):
+![indeal, i'm provider - mobile](https://i.imgur.com/sWn3Aud.png)
+* **avatar (30x30):** > of the seeker
+* **avatar (30x30):** > of the provider
+* **txt (smallest-light, grey4):** "You replied on this request"
+* **txt (body, grey4):** > request-msg
+* **txt (body-bold, grey4):** "You're  in a (green > )deal (< green) for {{amount}} SWT."
+
+
+////// 
+### inconflict (user = seeker):
+![indeal, i'm seeker - mobile](https://i.imgur.com/kpoIju4.png)
+* **avatar (30x30):** > of the seeker
+* **avatar (30x30):** > of the provider
+* **txt (smallest-light, grey4):** "Your deal"
+* **txt (body, grey4):** > request-msg
+* **txt (body-bold, grey4):** "This deal is (red> )in conflict (< red)."
+
+
+
+////// 
+### inconflict (user = provider):
+![indeal, i'm provider - mobile](https://i.imgur.com/eLOd4QB.png)
+* **avatar (30x30):** > of the seeker
+* **avatar (30x30):** > of the provider
+* **txt (smallest-light, grey4):** "You replied on this request"
+* **txt (body, grey4):** > request-msg
+* **txt (body-bold, grey4):** "This deal is (red> )in conflict (< red)."
 
 ***
