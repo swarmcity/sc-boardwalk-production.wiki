@@ -47,11 +47,11 @@ Based on the state the item is rendered. Each state contains each own specific s
 
 ////// 
 ### providerselected (user = NOT provider):
-![providerselected, i'm not seeker - mobile](https://i.imgur.com/Rbr9Pkz.png)
+![providerselected, i'm not seeker - mobile](https://i.imgur.com/p2rkN57.png)
 * **avatar (30x30):** > of the seeker
 * **txt (smallest-light, grey4):** "You replied on this request"
 * **txt (body, grey4):** > request-msg
 * **txt (body-bold, grey4):** > nmbrs of replies
-* **txt (body-bold, grey4):** "You're selected to make a (blue > )deal( < blue)."
+* **txt (body-bold, grey4):** "You're  not selected to make a deal."
 
 ***
