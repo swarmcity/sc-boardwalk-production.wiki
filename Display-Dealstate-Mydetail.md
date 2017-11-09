@@ -17,7 +17,7 @@ This can result in a these possible states:
 - [providerselected](#providerselected)
 - [providerdeclined](#providerdeclined)
 - [indeal](#indeal)
-- [dealpayed](#dealpayed)
+- [dealpaid](#dealpaid)
 
 
 ***
@@ -132,7 +132,7 @@ Based on the answers a state is determined. Each state contains each own specifi
 
 
 ////// 
-### dealpayed:
+### dealpaid:
 
 ![dealstate mydeal - dealpayed - mobile](https://i.imgur.com/XIYB53v.png)
 ![dealstate mydeal - dealpayed - desktop](https://i.imgur.com/4n2FedW.png)
