@@ -37,7 +37,7 @@ Based on the state the item is rendered. Each state contains each own specific s
 * **txt (body-bold, grey4):** "You selected {{provider}} to (blue > ) make a deal ( < blue)."
 
 ////// 
-### providerselected (user = NOT seeker):
+### providerselected (user = provider):
 ![providerselected, i'm not seeker - mobile](https://i.imgur.com/Rbr9Pkz.png)
 * **avatar (30x30):** > of the seeker
 * **txt (smallest-light, grey4):** "You replied on this request"
@@ -46,7 +46,7 @@ Based on the state the item is rendered. Each state contains each own specific s
 * **txt (body-bold, grey4):** "You're selected to make a (blue > )deal( < blue)."
 
 ////// 
-### providerselected (user = NOT seeker):
+### providerselected (user = NOT provider):
 ![providerselected, i'm not seeker - mobile](https://i.imgur.com/Rbr9Pkz.png)
 * **avatar (30x30):** > of the seeker
 * **txt (smallest-light, grey4):** "You replied on this request"
