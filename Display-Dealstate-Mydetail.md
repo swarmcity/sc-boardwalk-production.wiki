@@ -134,8 +134,8 @@ Based on the answers a state is determined. Each state contains each own specifi
 ////// 
 ### dealpaid:
 
-![dealstate mydeal - dealpayed - mobile](https://i.imgur.com/XIYB53v.png)
-![dealstate mydeal - dealpayed - desktop](https://i.imgur.com/4n2FedW.png)
+![dealstate mydeal - dealpaid - mobile](https://i.imgur.com/XIYB53v.png)
+![dealstate mydeal - dealpaid - desktop](https://i.imgur.com/4n2FedW.png)
 
 1. yes | 2. yes | 3. yes | 4. yes 
 
