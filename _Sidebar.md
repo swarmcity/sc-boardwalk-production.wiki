@@ -4,14 +4,16 @@
 * [Unit Testing](https://github.com/swarmcity/sc-boardwalk-production/wiki/Unit-Testing)
 * [Infrastructure and services](https://github.com/swarmcity/sc-boardwalk-production/wiki/Infrastructure-and-services)
 
-# Infrastructure
-* [Parity Synchronization](https://github.com/swarmcity/sc-boardwalk-production/wiki/Parity-Synchronization)
+
 * [Git, Branching & PR’s](https://github.com/swarmcity/sc-boardwalk-production/wiki/Git-Branching-&-PR%E2%80%99s)
 * [Coding Styles & Standards](https://github.com/swarmcity/sc-boardwalk-production/wiki/Coding-Styles-&-Standards)
 * [Review and Kick Off Meeting Agenda](https://github.com/swarmcity/sc-boardwalk-production/wiki/Review-&-Kick-Off-Meetings)
 * [Routing Table](https://github.com/swarmcity/sc-boardwalk-production/wiki/Routing-Table)
 * [Smart Contracts](https://github.com/swarmcity/sc-boardwalk-production/wiki/Smart-Contracts)
 * [Roadmap](https://github.com/swarmcity/sc-boardwalk-production/wiki/Roadmap)
+
+# Infrastructure
+* [Parity Synchronization](https://github.com/swarmcity/sc-boardwalk-production/wiki/Parity-Synchronization)
 
 # UX UI
 * [User Experience](https://github.com/swarmcity/sc-boardwalk-production/wiki/User-Experience)
