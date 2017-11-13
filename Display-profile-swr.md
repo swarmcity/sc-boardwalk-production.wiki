@@ -1,4 +1,5 @@
 ![Display profile swr (collapsed) - Mobile](https://i.imgur.com/Q8KnpBd.png)
+
 ![Display profile swr (expanded) - Mobile](https://i.imgur.com/3sEE3Ko.png)
 
 
@@ -16,7 +17,21 @@ This component contains:
 * **txt (body-default, grey4):** > the value in SWR
 * **txt (small-light, grey4):** "You’ve earned {{value}} SWR on #{{hashtag}}."
 * **txt (small-light, grey4):** "{{nmbr of deals done}} deals done, {{nmbr of conflicts}} conflict(s > depends on amount!)."
+
+**COLLAPSED VERSION:**
 * **(CLICKABLE) link (blue):** "show deals"
+
+**EXPANDED VERSION:**
+* **repeater of items(deals/conflicts) per hashtag:** Every item is CLICKABLE and will lead to the detail of that deal. Every item has:
+  * seeker-avatar (30x30px) - provider-avatar (30x30px)
+  * seeker-username (smallest-light, grey4) + "•" + provider-username (smallest-light, grey4)
+  * deal-msg (body-default, grey4)
+  * "Deal complete." (small-bold, grey4) + icon v-mark (, green) + "+{{swr-amount earned on this deal}} SWR"
+
+
+* **(CLICKABLE) link (blue):** "hide deals"
+
+
 *** 
 
 Extra non-visible design-info:
