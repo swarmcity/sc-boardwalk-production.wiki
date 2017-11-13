@@ -29,7 +29,7 @@ This component contains:
   * In case of a completed deal: "Deal complete." (small-bold, grey4) + icon v-mark (, green) + "+{{swr-amount earned on this deal}} SWR" >  OR in case of a resolved conflict: "Conflict resolved." (small-bold, grey4) + icon v-mark (, grey4) + "+{{swr-amount earned on this deal}} SWR"
 
 
-* **(CLICKABLE) link (blue):** "hide deals"
+* **(CLICKABLE) link (blue):** "hide deals" > clicking this will collapse the item
 
 
 *** 
