@@ -27,4 +27,6 @@ Extra non-visible design-info:
 * On desktop, align all elements towards the left
 * On desktop, the title and subtitle have a maxwidth (900px) to not fill the complete screen.
 
+***
+The provider has to decrypt the unique deal ID with his private key.
 
