@@ -70,6 +70,8 @@ Based on the answers a state is determined. Each state contains each own specifi
     * Reply-msg (body-default !!!, grey4) + txt "for" (body-bold !!!, grey4) + counteroffer (body-bold !!!, grey4) 
 * **(CLICKABLE) Big txtbtn (grey4):** "Select " + {{username provider}} ) > tapping this arrow will unselect this provider and go back to the state it came from ('noreplies' OR 'withreplies')
 
+When the seeker selects the provider, the seeker sends the unique deal ID to the provider, encrypted with the public key of the provider.
+
 
 ////// 
 ### providerselected:
