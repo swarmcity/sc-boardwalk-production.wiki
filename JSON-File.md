@@ -35,8 +35,7 @@ Extra non-visible design-info:
 * On desktop, all elements align to the left
 
 ***
-
-![testwallet](http://www.filedropper.com/testwallet)
+[testwallet](http://www.filedropper.com/testwallet)
 password: kiki12345
 
 
