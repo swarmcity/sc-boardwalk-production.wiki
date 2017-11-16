@@ -202,10 +202,6 @@ Below you'll find the **coordinates** of each icon on 'SwarmCity-Sprite-normal.p
 * **grey3 (normal)** x:-54px | y:-162px
 * **grey3 (small)** x:-180px | y:-198px
 
-
-### Arrow right
-* **red (normal)** x:-252px | y:-270px
-
 ### Arrow up (=upload)
 * **white (mini)** x:-306px | y:-180px
 
@@ -234,6 +230,7 @@ Below you'll find the **coordinates** of each icon on 'SwarmCity-Sprite-normal.p
 ### Next
 * **blue (normal)** x:-216px | y:0px
 * **blue (small)** x:-252px | y:-198px
+* **red (normal)** x:-252px | y:-270px
 
 ### Image rotate
 * **blue (normal)** x:-216px | y:-54px
