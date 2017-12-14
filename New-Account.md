@@ -8,7 +8,7 @@ Flow Chart
 * [Private Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/Private-Key)
 * [JSON-File](https://github.com/swarmcity/sc-boardwalk-production/wiki/JSON-File)
 * [Stop Signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
-* [Choose username and Avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/choose-username-and-avatar)
+* [Choose avatar and username](https://github.com/swarmcity/sc-boardwalk-production/wiki/choose-avatar-and-username)
 * [Resize Avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar)
 * [Password Warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warning)
 * [Choose Password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
