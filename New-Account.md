@@ -1,6 +1,6 @@
 Flow Chart
 
-![](https://i.imgur.com/HRtv3U8.png)
+![](https://i.imgur.com/080TR77.png)
 
 
 * [New Here](https://github.com/swarmcity/sc-boardwalk-production/wiki/New-Here)
@@ -8,9 +8,8 @@ Flow Chart
 * [Private Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/Private-Key)
 * [JSON-File](https://github.com/swarmcity/sc-boardwalk-production/wiki/JSON-File)
 * [Stop Signup](https://github.com/swarmcity/sc-boardwalk-production/wiki/Stop-Signup)
-* [Choose Avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/choose-avatar)
+* [Choose username and Avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/choose-username-and-avatar)
 * [Resize Avatar](https://github.com/swarmcity/sc-boardwalk-production/wiki/resize-avatar)
-* [Choose Username](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Username)
 * [Password Warning](https://github.com/swarmcity/sc-boardwalk-production/wiki/Password-Warning)
 * [Choose Password](https://github.com/swarmcity/sc-boardwalk-production/wiki/Choose-Password)
 * [Account Complete](https://github.com/swarmcity/sc-boardwalk-production/wiki/Account-Complete)
@@ -18,4 +17,4 @@ Flow Chart
 * [My Keys](https://github.com/swarmcity/sc-boardwalk-production/wiki/My-Keys)
 * [Show private Key](https://github.com/swarmcity/sc-boardwalk-production/wiki/Show-private-key)
 * [Email Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Email-Success)
-* [Download Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/Download-success)
+* [Print Success](https://github.com/swarmcity/sc-boardwalk-production/wiki/print-success)
