@@ -20,7 +20,7 @@ This page contains:
 * **(CLICKABLE) X-mark:**
      * _Route_: back to previous pag
 * **(CLICKABLE) Icon Button Big, V-mark:**
-     * Route: [Transaction processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/Transaction-Processing)
+     * Route: after password unlock [Transaction processing](https://github.com/swarmcity/sc-boardwalk-production/wiki/Transaction-Processing)
 
 ***
 
